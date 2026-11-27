@@ -35,7 +35,8 @@ async function loadProfile(userId: string): Promise<Profile> {
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null)
   const [profile, setProfile] = useState<Profile | null>(null)
-  const [loading, setLoading] = useState(true)
+  const [authLoading, setAuthLoading] = useState(true)
+  const [profileLoading, setProfileLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
   const refreshProfile = useCallback(async () => {
     if (!session?.user.id || !isSupabaseConfigured) {
@@ -55,17 +56,23 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (!isSupabaseConfigured) {
-      setLoading(false)
+      setAuthLoading(false)
       setError('Supabase is not configured. Copy .env.example to .env and add your project credentials.')
       return
     }
 
     const supabase = getSupabaseClient()
     let active = true
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, nextSession) => {
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, nextSession) => {
       if (active) {
         setSession(nextSession)
         setError(null)
+        if (event === 'INITIAL_SESSION' || event === 'SIGNED_IN') {
+          setProfileLoading(Boolean(nextSession))
+        } else if (event === 'SIGNED_OUT') {
+          setProfile(null)
+          setProfileLoading(false)
+        }
       }
     })
 
@@ -75,10 +82,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (!active) return
         if (sessionError) throw sessionError
         setSession(data.session)
+        setProfileLoading(Boolean(data.session))
       } catch (sessionError) {
-        if (active) setError(sessionError instanceof Error ? sessionError.message : 'Unable to read your session.')
+        if (active) {
+          setSession(null)
+          setProfileLoading(false)
+          setError(sessionError instanceof Error ? sessionError.message : 'Unable to read your session.')
+        }
       } finally {
-        if (active) setLoading(false)
+        if (active) setAuthLoading(false)
       }
     })()
 
@@ -91,11 +103,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!session?.user.id || !isSupabaseConfigured) {
       setProfile(null)
+      setProfileLoading(false)
       return
     }
 
     let active = true
-    setLoading(true)
+    setProfileLoading(true)
     void (async () => {
       try {
         const data = await loadProfile(session.user.id)
@@ -107,7 +120,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setProfile(null)
         setError(profileError instanceof Error ? profileError.message : 'Unable to load your profile.')
       } finally {
-        if (active) setLoading(false)
+        if (active) setProfileLoading(false)
       }
     })()
 
@@ -116,6 +129,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   }, [session?.user.id])
 
+  const loading = authLoading || profileLoading
   const value = useMemo<AuthContextValue>(() => ({
     session,
     user: session?.user ?? null,
