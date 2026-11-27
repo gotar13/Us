@@ -12,6 +12,8 @@ export function SignupPage() {
   const [error, setError] = useState<string | null>(null)
   const [sent, setSent] = useState(false)
   const [busy, setBusy] = useState(false)
+  const [resending, setResending] = useState(false)
+  const [resendMessage, setResendMessage] = useState<string | null>(null)
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -49,10 +51,38 @@ export function SignupPage() {
     }
   }
 
+  async function resendConfirmation() {
+    setError(null)
+    setResendMessage(null)
+    setResending(true)
+    try {
+      const { error: resendError } = await getSupabaseClient().auth.resend({
+        type: 'signup',
+        email: email.trim(),
+        options: { emailRedirectTo: `${window.location.origin}/setup` },
+      })
+      if (resendError) throw resendError
+      setResendMessage('If this address still needs confirmation, a new link has been sent.')
+    } catch (resendError) {
+      setError(resendError instanceof Error ? resendError.message : 'Unable to resend the confirmation email.')
+    } finally {
+      setResending(false)
+    }
+  }
+
   return (
     <AuthCard eyebrow="Start your shared space" title={sent ? 'Check your inbox.' : 'A little closer starts here.'}>
       {sent ? (
-        <p className="text-center text-sm leading-6 text-muted">We sent a confirmation link to <strong className="text-ink dark:text-warm-100">{email}</strong>. Open it to finish creating your account.</p>
+        <div className="space-y-4 text-center">
+          <p className="text-sm leading-6 text-muted">If this address can be confirmed, a link will arrive at <strong className="text-ink dark:text-warm-100">{email}</strong>. Check your spam folder too.</p>
+          <p className="text-xs leading-5 text-muted">Email delivery is handled by Supabase. If nothing arrives, make sure Email is enabled and SMTP is configured in your Supabase project.</p>
+          {error && <p className="rounded-xl bg-red-50 p-3 text-left text-sm text-red-800" role="alert">{error}</p>}
+          {resendMessage && <p className="rounded-xl bg-sage/10 p-3 text-left text-sm text-ink dark:text-warm-100" role="status">{resendMessage}</p>}
+          <Button busy={resending} className="w-full" onClick={() => void resendConfirmation()} type="button" variant="secondary">
+            Resend confirmation email
+          </Button>
+          <p className="text-sm text-muted">Already confirmed? <Link className="font-semibold text-accent" to="/login">Log in</Link></p>
+        </div>
       ) : (
         <>
           <form className="space-y-4" onSubmit={handleSubmit}>
