@@ -14,6 +14,24 @@ interface AuthContextValue {
 
 export const AuthContext = createContext<AuthContextValue | null>(null)
 
+async function loadProfile(userId: string): Promise<Profile> {
+  const controller = new AbortController()
+  const timeout = window.setTimeout(() => controller.abort(), 15000)
+  try {
+    const { data, error } = await getSupabaseClient()
+      .from('profiles').select('*').eq('id', userId).abortSignal(controller.signal).single()
+    if (error) throw error
+    return data
+  } catch (error) {
+    if (controller.signal.aborted) {
+      throw new Error('Loading your profile timed out. Check your connection and Supabase settings, then try again.')
+    }
+    throw error
+  } finally {
+    window.clearTimeout(timeout)
+  }
+}
+
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null)
   const [profile, setProfile] = useState<Profile | null>(null)
@@ -25,12 +43,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
 
     try {
-      const { data, error: profileError } = await getSupabaseClient()
-        .from('profiles').select('*').eq('id', session.user.id).single()
-      if (profileError) throw profileError
-      setProfile(data)
+      const nextProfile = await loadProfile(session.user.id)
+      setProfile(nextProfile)
       setError(null)
-      return data
+      return nextProfile
     } catch (profileError) {
       setError(profileError instanceof Error ? profileError.message : 'Unable to load your profile.')
       throw profileError
@@ -82,10 +98,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setLoading(true)
     void (async () => {
       try {
-        const { data, error: profileError } = await getSupabaseClient()
-          .from('profiles').select('*').eq('id', session.user.id).single()
+        const data = await loadProfile(session.user.id)
         if (!active) return
-        if (profileError) throw profileError
         setProfile(data)
         setError(null)
       } catch (profileError) {
