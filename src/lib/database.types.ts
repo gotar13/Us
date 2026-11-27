@@ -93,6 +93,7 @@ export interface Database {
     Views: Record<string, never>
     Functions: {
       accept_partner_request: { Args: { request_id: string }; Returns: string }
+      cancel_empty_couple_space: { Args: {}; Returns: undefined }
       create_couple_space: { Args: {}; Returns: string }
       current_user_couple_id: { Args: {}; Returns: string | null }
       join_couple_by_code: { Args: { code: string }; Returns: string }

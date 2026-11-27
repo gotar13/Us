@@ -35,7 +35,7 @@ export function PendingRequests() {
         ? await supabase.rpc('accept_partner_request', { request_id: request.id })
         : await supabase.from('partner_requests').update({ status: action === 'decline' ? 'declined' : 'cancelled' }).eq('id', request.id)
       if (response.error) throw response.error
-      if (action === 'accept') refreshProfile()
+      if (action === 'accept') await refreshProfile()
       invalidate()
       showToast(action === 'accept' ? 'You’re connected. Welcome to your shared space!' : 'Request updated.')
     } catch (responseError) {

@@ -52,7 +52,7 @@ export function ProfileSetupPage() {
         timezone: timezone.trim(),
       }).eq('id', user.id)
       if (saveError) throw saveError
-      refreshProfile()
+      await refreshProfile()
       navigate('/pair', { replace: true })
     } catch (saveError) {
       setError(saveError instanceof Error ? saveError.message : 'Unable to save your profile.')

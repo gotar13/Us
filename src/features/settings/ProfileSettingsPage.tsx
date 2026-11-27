@@ -64,7 +64,7 @@ export function ProfileSettingsPage() {
         quiet_hours_end: quietEnd || null,
       }).eq('id', user.id)
       if (error) throw error
-      refreshProfile()
+      await refreshProfile()
       showToast('Your profile is saved.')
     } catch (saveError) {
       showToast(saveError instanceof Error ? saveError.message : 'Unable to save your profile.', 'error')
@@ -78,7 +78,7 @@ export function ProfileSettingsPage() {
     try {
       const { error } = await getSupabaseClient().rpc('unpair_couple')
       if (error) throw error
-      refreshProfile()
+      await refreshProfile()
       showToast('Your shared space has been dissolved.')
       navigate('/pair', { replace: true })
     } catch (unpairError) {

@@ -9,7 +9,7 @@ interface AuthContextValue {
   profile: Profile | null
   loading: boolean
   error: string | null
-  refreshProfile: () => void
+  refreshProfile: () => Promise<Profile>
 }
 
 export const AuthContext = createContext<AuthContextValue | null>(null)
@@ -19,9 +19,23 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [profile, setProfile] = useState<Profile | null>(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
-  const [refreshVersion, setRefreshVersion] = useState(0)
+  const refreshProfile = useCallback(async () => {
+    if (!session?.user.id || !isSupabaseConfigured) {
+      throw new Error('You must be signed in to refresh your profile.')
+    }
 
-  const refreshProfile = useCallback(() => setRefreshVersion((version) => version + 1), [])
+    try {
+      const { data, error: profileError } = await getSupabaseClient()
+        .from('profiles').select('*').eq('id', session.user.id).single()
+      if (profileError) throw profileError
+      setProfile(data)
+      setError(null)
+      return data
+    } catch (profileError) {
+      setError(profileError instanceof Error ? profileError.message : 'Unable to load your profile.')
+      throw profileError
+    }
+  }, [session?.user.id])
 
   useEffect(() => {
     if (!isSupabaseConfigured) {
@@ -86,7 +100,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => {
       active = false
     }
-  }, [session?.user.id, refreshVersion])
+  }, [session?.user.id])
 
   const value = useMemo<AuthContextValue>(() => ({
     session,

@@ -11,12 +11,13 @@ import { getSupabaseClient } from '../../lib/supabase'
 
 export function InviteCodeCard() {
   const { profile, refreshProfile } = useAuth()
-  const { data: coupleData, refetch } = useCouple()
+  const { data: coupleData } = useCouple()
   const { showToast } = useToast()
   const [code, setCode] = useState('')
   const [busy, setBusy] = useState(false)
   const [copied, setCopied] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [switchingToCode, setSwitchingToCode] = useState(false)
   const navigate = useNavigate()
 
   async function createSpace() {
@@ -25,8 +26,7 @@ export function InviteCodeCard() {
     try {
       const { error: createError } = await getSupabaseClient().rpc('create_couple_space')
       if (createError) throw createError
-      refreshProfile()
-      await refetch()
+      await refreshProfile()
     } catch (createError) {
       const message = createError instanceof Error ? createError.message : 'Unable to create your space.'
       setError(message)
@@ -42,10 +42,25 @@ export function InviteCodeCard() {
     try {
       const { error: joinError } = await getSupabaseClient().rpc('join_couple_by_code', { code: code.trim().toUpperCase() })
       if (joinError) throw joinError
-      refreshProfile()
+      await refreshProfile()
       navigate('/app/home')
     } catch (joinError) {
       setError(joinError instanceof Error ? joinError.message : 'Unable to join this space.')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function switchToAnotherCode() {
+    setBusy(true)
+    setError(null)
+    try {
+      const { error: cancelError } = await getSupabaseClient().rpc('cancel_empty_couple_space')
+      if (cancelError) throw cancelError
+      await refreshProfile()
+      setSwitchingToCode(true)
+    } catch (cancelError) {
+      setError(cancelError instanceof Error ? cancelError.message : 'Unable to cancel this invite.')
     } finally {
       setBusy(false)
     }
@@ -73,7 +88,7 @@ export function InviteCodeCard() {
         </div>
       </div>
 
-      {coupleData?.couple ? (
+      {coupleData?.couple && !switchingToCode ? (
         <div className="rounded-2xl bg-app p-4">
           <p className="text-sm font-medium text-muted">Your invite code</p>
           <div className="mt-2 flex items-center justify-between gap-3">
@@ -87,6 +102,11 @@ export function InviteCodeCard() {
             <UsersRound className="h-4 w-4 text-sage" />
             {coupleData.partner ? `Connected with ${coupleData.partner.display_name}.` : 'Waiting for your person to join…'}
           </p>
+          {!coupleData.partner && (
+            <Button busy={busy} className="mt-3 w-full" onClick={() => void switchToAnotherCode()} type="button" variant="ghost">
+              Use a different invite code
+            </Button>
+          )}
         </div>
       ) : (
         <div className="space-y-4">

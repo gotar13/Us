@@ -3,8 +3,8 @@
 ## 1. Supabase
 
 1. Create a Supabase project and open **SQL Editor**.
-2. Run [`supabase/migrations/001_initial_schema.sql`](./supabase/migrations/001_initial_schema.sql).
-   It creates the tables, signup profile trigger, pairing/search RPCs, RLS policies, and adds `pings` and `partner_requests` to the Realtime publication.
+2. On a new project, run [`supabase/migrations/001_initial_schema.sql`](./supabase/migrations/001_initial_schema.sql), then [`supabase/migrations/002_cancel_empty_invite.sql`](./supabase/migrations/002_cancel_empty_invite.sql). If migration 001 is already installed, run only migration 002.
+   They create the tables, signup profile trigger, pairing/search RPCs, RLS policies, and add `pings` and `partner_requests` to the Realtime publication. The second migration lets you safely replace an unused invite; it refuses if another person has joined.
 3. In **Database → Publications**, confirm `pings` and `partner_requests` are enabled under `supabase_realtime`.
 4. In **Authentication → URL Configuration**, set the Site URL to your Vercel domain. Add these Redirect URLs:
    - `https://your-domain.example/setup`
@@ -54,7 +54,8 @@
    VITE_SUPABASE_ANON_KEY=your-anon-key
    ```
 
-   Never use the service-role key in the frontend.
+   For older projects, `VITE_SUPABASE_ANON_KEY` is also supported. Use only a publishable/anon key in the frontend; never use the service-role key.
+7. In **Authentication → Providers**, ensure Email is enabled. If email confirmation is on, complete signup through the confirmation link. For reliable public signups, configure a custom SMTP provider in **Project Settings → Authentication → SMTP Settings**; Supabase’s default mailer is rate-limited.
 
 ## 2. Run locally
 

@@ -13,11 +13,16 @@ export function UsernameSearch() {
   const [busy, setBusy] = useState(false)
   const [requested, setRequested] = useState<string[]>([])
   const [error, setError] = useState<string | null>(null)
+  const [searched, setSearched] = useState(false)
   const { showToast } = useToast()
 
   async function search(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setError(null)
+    if (term.trim().replace(/^@/, '').length < 2) {
+      setError('Enter at least 2 characters to search.')
+      return
+    }
     setBusy(true)
     try {
       const { data, error: searchError } = await getSupabaseClient().rpc('search_profiles', {
@@ -25,7 +30,7 @@ export function UsernameSearch() {
       })
       if (searchError) throw searchError
       setResults(data ?? [])
-      if (!data?.length) showToast('No available profiles matched that username.', 'error')
+      setSearched(true)
     } catch (searchError) {
       setError(searchError instanceof Error ? searchError.message : 'Unable to search right now.')
     } finally {
@@ -62,6 +67,11 @@ export function UsernameSearch() {
         <Button aria-label="Search users" busy={busy} className="shrink-0 px-4" type="submit"><Search className="h-4 w-4" /></Button>
       </form>
       {error && <p className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-800" role="alert">{error}</p>}
+      {searched && results.length === 0 && (
+        <p className="mt-4 rounded-2xl bg-app p-4 text-sm leading-6 text-muted">
+          No available match yet. Search only shows people who have finished profile setup and are not already paired. Ask your person to complete setup, then try their username again.
+        </p>
+      )}
       {results.length > 0 && (
         <ul className="mt-4 divide-y divide-black/5 dark:divide-white/10">
           {results.map((person) => (
