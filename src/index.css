@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #433d38;
+  background: #f7f1e8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --app-bg: #f7f1e8;
+  --card-bg: #fffdf9;
+  --ink: #433d38;
+  --muted: #827a73;
+  --warm-100: #fffaf3;
+  --accent: #bd705d;
+}
+
+:root[data-accent="rose"] { --accent: #c77c86; }
+:root[data-accent="sage"] { --accent: #6f9275; }
+:root[data-preset="winter"] { --app-bg: #f0efec; --card-bg: #fffdfa; }
+:root[data-preset="spring"] { --app-bg: #f0f3eb; --card-bg: #fffefa; }
+:root[data-theme="dark"] {
+  color: #f8efe2;
+  background: #29252b;
+  --app-bg: #29252b;
+  --card-bg: #39313b;
+  --ink: #f8efe2;
+  --muted: #b9aeb6;
+  --warm-100: #fffaf3;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--app-bg); }
+button, input { font: inherit; }
+button { -webkit-tap-highlight-color: transparent; }
+::selection { background: rgb(189 112 93 / 20%); }
+.font-display { font-family: Georgia, "Times New Roman", serif; }
+.bg-app { background-color: var(--app-bg); }
+.bg-card { background-color: var(--card-bg); }
+.text-ink { color: var(--ink); }
+.text-muted { color: var(--muted); }
+.text-accent { color: var(--accent); }
+.bg-accent { background-color: var(--accent); }
+.ring-accent { --tw-ring-color: var(--accent); }
+.border-accent { border-color: var(--accent); }
+.focus\:border-accent:focus { border-color: var(--accent); }
+.focus\:ring-accent\/15:focus { --tw-ring-color: color-mix(in srgb, var(--accent) 15%, transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

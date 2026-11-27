@@ -1,0 +1,54 @@
+import { Navigate, Route, Routes } from 'react-router-dom'
+import { AppShell } from './components/layout/AppShell'
+import { AuthGuard, GuestGuard } from './components/layout/AuthGuard'
+import { useCouple } from './hooks/useCouple'
+import { useAuth } from './hooks/useAuth'
+import { DailyPage } from './features/daily/DailyPage'
+import { ForgotPasswordPage } from './features/auth/ForgotPasswordPage'
+import { LandingPage } from './features/auth/LandingPage'
+import { LoginPage } from './features/auth/LoginPage'
+import { ProfileSetupPage } from './features/auth/ProfileSetupPage'
+import { ResetPasswordPage } from './features/auth/ResetPasswordPage'
+import { SignupPage } from './features/auth/SignupPage'
+import { PartnerLobby } from './features/pairing/PartnerLobby'
+import { GamesPage } from './features/games/GamesPage'
+import { MemoriesPage } from './features/memories/MemoriesPage'
+import { RelationshipPage } from './features/relationship/RelationshipPage'
+
+function PairedGuard() {
+  const { profile } = useAuth()
+  const couple = useCouple()
+  if (couple.isLoading || !profile?.couple_id) return <div className="grid min-h-dvh place-items-center text-sm text-muted">Finding your person…</div>
+  if (couple.error) return <div className="grid min-h-dvh place-items-center p-6 text-sm text-red-800">{couple.error.message}</div>
+  if (!couple.data?.partner) return <Navigate replace to="/pair" />
+  return <AppShell />
+}
+
+function PairingGuard() {
+  const { profile } = useAuth()
+  const couple = useCouple()
+  if (profile?.couple_id && couple.data?.partner) return <Navigate replace to="/app/home" />
+  return <PartnerLobby />
+}
+
+export function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<GuestGuard><LandingPage /></GuestGuard>} />
+      <Route path="/login" element={<GuestGuard><LoginPage /></GuestGuard>} />
+      <Route path="/signup" element={<GuestGuard><SignupPage /></GuestGuard>} />
+      <Route path="/forgot-password" element={<GuestGuard><ForgotPasswordPage /></GuestGuard>} />
+      <Route path="/reset-password" element={<ResetPasswordPage />} />
+      <Route path="/setup" element={<AuthGuard allowIncompleteProfile><ProfileSetupPage /></AuthGuard>} />
+      <Route path="/pair" element={<AuthGuard><PairingGuard /></AuthGuard>} />
+      <Route path="/app" element={<AuthGuard requireCouple><PairedGuard /></AuthGuard>}>
+        <Route index element={<Navigate replace to="home" />} />
+        <Route path="home" element={<DailyPage />} />
+        <Route path="games" element={<GamesPage />} />
+        <Route path="memories" element={<MemoriesPage />} />
+        <Route path="us" element={<RelationshipPage />} />
+      </Route>
+      <Route path="*" element={<Navigate replace to="/" />} />
+    </Routes>
+  )
+}
