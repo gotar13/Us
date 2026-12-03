@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { motion } from 'framer-motion'
 import {
+  CalendarPlus,
   Hourglass,
   Lock,
   MailOpen,
@@ -18,8 +19,10 @@ import { Card } from '../../components/ui/Card'
 import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
+import { makeCapsuleUnlockEvent, type CalendarEventItem } from '../../lib/calendar'
 import type { InsideJoke, TimeCapsule } from '../../lib/database.types'
 import { getSupabaseClient } from '../../lib/supabase'
+import { AddEventToCalendarModal } from './CalendarSyncModal'
 import {
   formatAuthor,
   formatCalendarDate,
@@ -88,6 +91,7 @@ export function JokesAndCapsulesSection({
   const [openingId, setOpeningId] = useState<string | null>(null)
   const [readingCapsule, setReadingCapsule] = useState<TimeCapsule | null>(null)
   const [deletingCapsule, setDeletingCapsule] = useState<TimeCapsule | null>(null)
+  const [calendarEvent, setCalendarEvent] = useState<CalendarEventItem | null>(null)
   const [deleting, setDeleting] = useState(false)
 
   useEffect(() => {
@@ -568,14 +572,24 @@ export function JokesAndCapsulesSection({
                             </p>
                           </div>
                         </div>
-                        <button
-                          aria-label={`Delete "${capsule.title}"`}
-                          className="shrink-0 rounded-full p-2 text-muted hover:bg-red-500/10 hover:text-red-700 dark:hover:text-red-300"
-                          onClick={() => setDeletingCapsule(capsule)}
-                          type="button"
-                        >
-                          <Trash2 className="h-4 w-4" />
-                        </button>
+                        <div className="flex shrink-0 items-center gap-1">
+                          <button
+                            aria-label={`Add "${capsule.title}" unlock date to calendar`}
+                            className="rounded-full p-2 text-muted hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100"
+                            onClick={() => setCalendarEvent(makeCapsuleUnlockEvent(capsule))}
+                            type="button"
+                          >
+                            <CalendarPlus className="h-4 w-4" />
+                          </button>
+                          <button
+                            aria-label={`Delete "${capsule.title}"`}
+                            className="rounded-full p-2 text-muted hover:bg-red-500/10 hover:text-red-700 dark:hover:text-red-300"
+                            onClick={() => setDeletingCapsule(capsule)}
+                            type="button"
+                          >
+                            <Trash2 className="h-4 w-4" />
+                          </button>
+                        </div>
                       </Card>
                     )
                   })}
@@ -833,6 +847,8 @@ export function JokesAndCapsulesSection({
           </Button>
         </div>
       </Modal>
+
+      <AddEventToCalendarModal event={calendarEvent} onClose={() => setCalendarEvent(null)} />
     </div>
   )
 }

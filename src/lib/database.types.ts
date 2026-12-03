@@ -30,6 +30,7 @@ export type Couple = {
   anniversary_date: string | null
   next_reunion_at: string | null
   theme_preset: string
+  calendar_token?: string | null
   created_at: string
 }
 
@@ -126,7 +127,7 @@ export interface Database {
     Tables: {
       couples: {
         Row: Couple
-        Insert: { id?: string; invite_code: string; anniversary_date?: string | null; next_reunion_at?: string | null; theme_preset?: string; created_at?: string }
+        Insert: { id?: string; invite_code: string; anniversary_date?: string | null; next_reunion_at?: string | null; theme_preset?: string; calendar_token?: string; created_at?: string }
         Update: Partial<Database['public']['Tables']['couples']['Insert']>
         Relationships: []
       }
@@ -191,9 +192,11 @@ export interface Database {
       cancel_empty_couple_space: { Args: {}; Returns: undefined }
       create_couple_space: { Args: {}; Returns: string }
       current_user_couple_id: { Args: {}; Returns: string | null }
+      get_calendar_feed: { Args: { feed_token: string }; Returns: Json }
       join_couple_by_code: { Args: { code: string }; Returns: string }
       list_partner_requests: { Args: {}; Returns: PartnerRequestWithProfiles[] }
       open_time_capsule: { Args: { capsule_id: string }; Returns: TimeCapsule }
+      regenerate_calendar_token: { Args: {}; Returns: string }
       search_profiles: { Args: { search_term: string }; Returns: Array<Pick<Profile, 'id' | 'username' | 'display_name' | 'avatar_url'>> }
       send_partner_request: { Args: { receiver_id: string }; Returns: string }
       unpair_couple: { Args: {}; Returns: undefined }

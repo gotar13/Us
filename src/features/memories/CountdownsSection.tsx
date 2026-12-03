@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import {
+  CalendarCheck2,
   CalendarHeart,
+  CalendarPlus,
   Clock3,
   Heart,
   Pencil,
@@ -17,8 +19,15 @@ import { Card } from '../../components/ui/Card'
 import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
-import type { Couple, Milestone, MilestoneCategory, MilestoneKind } from '../../lib/database.types'
+import {
+  makeAnniversaryEvent,
+  makeMilestoneEvent,
+  makeReunionEvent,
+  type CalendarEventItem,
+} from '../../lib/calendar'
+import type { Couple, Milestone, MilestoneCategory, MilestoneKind, TimeCapsule } from '../../lib/database.types'
 import { getSupabaseClient } from '../../lib/supabase'
+import { AddEventToCalendarModal, CalendarSyncModal } from './CalendarSyncModal'
 import {
   daysBetweenDates,
   formatAuthor,
@@ -37,6 +46,7 @@ interface CountdownsSectionProps {
   userId: string
   partnerName?: string
   milestones: Milestone[]
+  capsules: TimeCapsule[]
   isLoading: boolean
   error: Error | null
 }
@@ -56,6 +66,7 @@ export function CountdownsSection({
   userId,
   partnerName,
   milestones,
+  capsules,
   isLoading,
   error,
 }: CountdownsSectionProps) {
@@ -90,6 +101,10 @@ export function CountdownsSection({
   // Delete confirmation
   const [deletingMilestone, setDeletingMilestone] = useState<Milestone | null>(null)
   const [deleting, setDeleting] = useState(false)
+
+  // Calendar sync & single-event add modals
+  const [syncOpen, setSyncOpen] = useState(false)
+  const [calendarEvent, setCalendarEvent] = useState<CalendarEventItem | null>(null)
 
   useEffect(() => {
     if (!couple.next_reunion_at) return
@@ -303,14 +318,26 @@ export function CountdownsSection({
                   : 'When do you see each other next?'}
             </h3>
           </div>
-          <button
-            aria-label="Edit next hello"
-            className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-card/80 text-muted ring-1 ring-black/5 transition hover:text-ink dark:ring-white/10 dark:hover:text-warm-100"
-            onClick={openReunionModal}
-            type="button"
-          >
-            <Pencil className="h-4 w-4" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1.5">
+            {couple.next_reunion_at && (
+              <button
+                aria-label="Add next hello to calendar"
+                className="grid h-9 w-9 place-items-center rounded-full bg-card/80 text-muted ring-1 ring-black/5 transition hover:text-ink dark:ring-white/10 dark:hover:text-warm-100"
+                onClick={() => setCalendarEvent(makeReunionEvent(couple))}
+                type="button"
+              >
+                <CalendarPlus className="h-4 w-4" />
+              </button>
+            )}
+            <button
+              aria-label="Edit next hello"
+              className="grid h-9 w-9 place-items-center rounded-full bg-card/80 text-muted ring-1 ring-black/5 transition hover:text-ink dark:ring-white/10 dark:hover:text-warm-100"
+              onClick={openReunionModal}
+              type="button"
+            >
+              <Pencil className="h-4 w-4" />
+            </button>
+          </div>
         </div>
 
         {reunionParts && !reunionParts.isPast ? (
@@ -383,9 +410,21 @@ export function CountdownsSection({
             )}
           </div>
         </div>
-        <Button onClick={openAnniversaryModal} type="button" variant="secondary">
-          {couple.anniversary_date ? 'Edit date' : 'Set date'}
-        </Button>
+        <div className="flex shrink-0 items-center gap-2">
+          {couple.anniversary_date && (
+            <button
+              aria-label="Add anniversary to calendar"
+              className="grid h-12 w-12 place-items-center rounded-2xl bg-black/[0.04] text-muted transition hover:text-ink dark:bg-white/10 dark:hover:text-warm-100"
+              onClick={() => setCalendarEvent(makeAnniversaryEvent(couple))}
+              type="button"
+            >
+              <CalendarPlus className="h-4 w-4" />
+            </button>
+          )}
+          <Button onClick={openAnniversaryModal} type="button" variant="secondary">
+            {couple.anniversary_date ? 'Edit date' : 'Set date'}
+          </Button>
+        </div>
       </Card>
 
       {/* Custom Countdowns & Milestones */}
@@ -412,9 +451,19 @@ export function CountdownsSection({
             </button>
           ))}
         </div>
-        <Button className="min-h-10 px-4 py-2 text-xs" onClick={openAddModal} type="button">
-          <Plus className="h-4 w-4" /> Add date
-        </Button>
+        <div className="flex items-center gap-2">
+          <Button
+            className="min-h-10 px-3.5 py-2 text-xs"
+            onClick={() => setSyncOpen(true)}
+            type="button"
+            variant="secondary"
+          >
+            <CalendarCheck2 className="h-4 w-4 text-sage" /> Sync calendars
+          </Button>
+          <Button className="min-h-10 px-4 py-2 text-xs" onClick={openAddModal} type="button">
+            <Plus className="h-4 w-4" /> Add date
+          </Button>
+        </div>
       </div>
 
       {error && (
@@ -495,6 +544,14 @@ export function CountdownsSection({
                   </div>
                 </div>
                 <div className="flex shrink-0 items-center gap-1">
+                  <button
+                    aria-label={`Add ${item.title} to calendar`}
+                    className="rounded-full p-2 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100"
+                    onClick={() => setCalendarEvent(makeMilestoneEvent(item))}
+                    type="button"
+                  >
+                    <CalendarPlus className="h-4 w-4" />
+                  </button>
                   <button
                     aria-label={`Edit ${item.title}`}
                     className="rounded-full p-2 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100"
@@ -685,6 +742,16 @@ export function CountdownsSection({
           </Button>
         </div>
       </Modal>
+
+      {/* Calendar Sync & Per-Event Add Modals */}
+      <CalendarSyncModal
+        capsules={capsules}
+        couple={couple}
+        milestones={milestones}
+        onClose={() => setSyncOpen(false)}
+        open={syncOpen}
+      />
+      <AddEventToCalendarModal event={calendarEvent} onClose={() => setCalendarEvent(null)} />
     </div>
   )
 }

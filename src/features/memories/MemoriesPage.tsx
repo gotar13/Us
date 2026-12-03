@@ -199,6 +199,7 @@ export function MemoriesPage() {
       >
         {activeTab === 'countdowns' && (
           <CountdownsSection
+            capsules={capsules}
             couple={couple}
             error={milestonesQuery.error}
             isLoading={milestonesQuery.isLoading}

@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react'
-import { LogOut, Moon, Sun, Unlink, UserRound } from 'lucide-react'
+import { CalendarCheck2, LogOut, Moon, Sun, Unlink, UserRound } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { Button } from '../../components/ui/Button'
 import { Card } from '../../components/ui/Card'
@@ -7,12 +7,19 @@ import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
 import { useAuth } from '../../hooks/useAuth'
+import { useCouple } from '../../hooks/useCouple'
 import { useTheme } from '../../hooks/useTheme'
 import type { ThemeMode } from '../../providers/ThemeProvider'
 import { getSupabaseClient } from '../../lib/supabase'
+import { CalendarSyncModal } from '../memories/CalendarSyncModal'
+import { useMilestones, useTimeCapsules } from '../memories/useMemories'
 
 export function ProfileSettingsPage() {
   const { user, profile, refreshProfile } = useAuth()
+  const coupleQuery = useCouple()
+  const couple = coupleQuery.data?.couple
+  const milestonesQuery = useMilestones(couple?.id)
+  const capsulesQuery = useTimeCapsules(couple?.id)
   const { mode, accent, preset, setMode, setAccent, setPreset } = useTheme()
   const { showToast } = useToast()
   const navigate = useNavigate()
@@ -24,6 +31,7 @@ export function ProfileSettingsPage() {
   const [quietEnd, setQuietEnd] = useState('')
   const [busy, setBusy] = useState(false)
   const [unpairOpen, setUnpairOpen] = useState(false)
+  const [calendarOpen, setCalendarOpen] = useState(false)
 
   useEffect(() => {
     if (!profile) return
@@ -158,11 +166,38 @@ export function ProfileSettingsPage() {
         </div>
       </Card>
 
+      {couple && (
+        <Card className="space-y-3">
+          <div className="flex items-center gap-3">
+            <span className="grid h-11 w-11 place-items-center rounded-2xl bg-sage/15 text-sage">
+              <CalendarCheck2 className="h-5 w-5" />
+            </span>
+            <div>
+              <h2 className="font-display text-xl font-semibold text-ink dark:text-warm-100">Calendar sync</h2>
+              <p className="text-sm text-muted">Connect Apple Calendar & Google Calendar to your shared dates.</p>
+            </div>
+          </div>
+          <Button className="w-full" onClick={() => setCalendarOpen(true)} type="button" variant="secondary">
+            <CalendarCheck2 className="h-4 w-4 text-sage" /> Connect Apple & Google Calendar
+          </Button>
+        </Card>
+      )}
+
       <Card className="space-y-3">
         <h2 className="font-display text-xl font-semibold text-ink dark:text-warm-100">Account</h2>
         <Button className="w-full" onClick={() => setUnpairOpen(true)} type="button" variant="secondary"><Unlink className="h-4 w-4" /> Unpair</Button>
         <Button className="w-full" onClick={() => void logout()} type="button" variant="ghost"><LogOut className="h-4 w-4" /> Log out</Button>
       </Card>
+
+      {couple && (
+        <CalendarSyncModal
+          capsules={capsulesQuery.data ?? []}
+          couple={couple}
+          milestones={milestonesQuery.data ?? []}
+          onClose={() => setCalendarOpen(false)}
+          open={calendarOpen}
+        />
+      )}
 
       <Modal onClose={() => setUnpairOpen(false)} open={unpairOpen} title="Dissolve your shared space?">
         <p className="text-sm leading-6 text-muted">Both of you will be unpaired and the shared space will be removed. This can’t be undone.</p>
