@@ -33,9 +33,17 @@
 }
 
 * { box-sizing: border-box; }
-html, body { overflow-x: clip; }
+html, body {
+  overflow-x: clip;
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--app-bg); }
 button, input, textarea, select { font: inherit; }
+@media (pointer: coarse) {
+  input, textarea, select { font-size: 16px; }
+}
 button { -webkit-tap-highlight-color: transparent; }
 ::selection { background: rgb(189 112 93 / 20%); }
 .font-display { font-family: Georgia, "Times New Roman", serif; }
