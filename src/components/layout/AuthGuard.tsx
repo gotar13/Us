@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Navigate, useLocation } from 'react-router-dom'
 import { Button } from '../ui/Button'
 import { useAuth } from '../../hooks/useAuth'
+import { getSupabaseClient, isSupabaseConfigured } from '../../lib/supabase'
 
 function LoadingView() {
   return <div className="grid min-h-dvh place-items-center text-sm text-muted">Finding your little corner…</div>
@@ -23,6 +24,11 @@ function ProfileErrorView({ message, onRetry }: { message: string; onRetry: () =
     }
   }
 
+  async function signOut() {
+    if (!isSupabaseConfigured) return
+    await getSupabaseClient().auth.signOut()
+  }
+
   return (
     <div className="grid min-h-dvh place-items-center bg-app p-6">
       <div className="w-full max-w-md rounded-3xl bg-card p-6 text-center shadow-cozy">
@@ -30,6 +36,9 @@ function ProfileErrorView({ message, onRetry }: { message: string; onRetry: () =
         <p className="mt-2 break-words text-sm text-muted">{message}</p>
         {retryError && <p className="mt-3 break-words text-sm text-red-700" role="alert">{retryError}</p>}
         <Button busy={retrying} className="mt-5 w-full" onClick={() => void retry()} type="button">Try again</Button>
+        {isSupabaseConfigured && (
+          <Button className="mt-2 w-full" onClick={() => void signOut()} type="button" variant="ghost">Sign out</Button>
+        )}
       </div>
     </div>
   )

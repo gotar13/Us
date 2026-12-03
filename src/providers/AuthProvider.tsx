@@ -35,24 +35,29 @@ async function loadProfile(userId: string): Promise<Profile> {
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null)
   const [profile, setProfile] = useState<Profile | null>(null)
+  const [loadedUserId, setLoadedUserId] = useState<string | null>(null)
   const [authLoading, setAuthLoading] = useState(true)
-  const [profileLoading, setProfileLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
+
+  const userId = session?.user.id ?? null
+
   const refreshProfile = useCallback(async () => {
-    if (!session?.user.id || !isSupabaseConfigured) {
+    if (!userId || !isSupabaseConfigured) {
       throw new Error('You must be signed in to refresh your profile.')
     }
 
     try {
-      const nextProfile = await loadProfile(session.user.id)
+      const nextProfile = await loadProfile(userId)
       setProfile(nextProfile)
+      setLoadedUserId(userId)
       setError(null)
       return nextProfile
     } catch (profileError) {
+      setLoadedUserId(userId)
       setError(profileError instanceof Error ? profileError.message : 'Unable to load your profile.')
       throw profileError
     }
-  }, [session?.user.id])
+  }, [userId])
 
   useEffect(() => {
     if (!isSupabaseConfigured) {
@@ -63,16 +68,22 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     const supabase = getSupabaseClient()
     let active = true
+
+    // Safety fallback so a stalled browser storage lock can never keep the splash screen stuck forever
+    const authTimeout = window.setTimeout(() => {
+      if (active) setAuthLoading(false)
+    }, 10000)
+
     const { data: { subscription } } = supabase.auth.onAuthStateChange((event, nextSession) => {
-      if (active) {
-        setSession(nextSession)
+      if (!active) return
+      setSession(nextSession)
+      if (event === 'INITIAL_SESSION') {
+        setAuthLoading(false)
+        window.clearTimeout(authTimeout)
+      } else if (event === 'SIGNED_OUT') {
+        setProfile(null)
+        setLoadedUserId(null)
         setError(null)
-        if (event === 'INITIAL_SESSION' || event === 'SIGNED_IN') {
-          setProfileLoading(Boolean(nextSession))
-        } else if (event === 'SIGNED_OUT') {
-          setProfile(null)
-          setProfileLoading(false)
-        }
       }
     })
 
@@ -82,54 +93,55 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         if (!active) return
         if (sessionError) throw sessionError
         setSession(data.session)
-        setProfileLoading(Boolean(data.session))
       } catch (sessionError) {
         if (active) {
           setSession(null)
-          setProfileLoading(false)
           setError(sessionError instanceof Error ? sessionError.message : 'Unable to read your session.')
         }
       } finally {
+        window.clearTimeout(authTimeout)
         if (active) setAuthLoading(false)
       }
     })()
 
     return () => {
       active = false
+      window.clearTimeout(authTimeout)
       subscription.unsubscribe()
     }
   }, [])
 
   useEffect(() => {
-    if (!session?.user.id || !isSupabaseConfigured) {
+    if (!userId || !isSupabaseConfigured) {
       setProfile(null)
-      setProfileLoading(false)
+      setLoadedUserId(null)
       return
     }
 
     let active = true
-    setProfileLoading(true)
     void (async () => {
       try {
-        const data = await loadProfile(session.user.id)
+        const data = await loadProfile(userId)
         if (!active) return
         setProfile(data)
+        setLoadedUserId(userId)
         setError(null)
       } catch (profileError) {
         if (!active) return
         setProfile(null)
+        setLoadedUserId(userId)
         setError(profileError instanceof Error ? profileError.message : 'Unable to load your profile.')
-      } finally {
-        if (active) setProfileLoading(false)
       }
     })()
 
     return () => {
       active = false
     }
-  }, [session?.user.id])
+  }, [userId])
 
-  const loading = authLoading || profileLoading
+  const profilePending = Boolean(userId && loadedUserId !== userId)
+  const loading = authLoading || profilePending
+
   const value = useMemo<AuthContextValue>(() => ({
     session,
     user: session?.user ?? null,
