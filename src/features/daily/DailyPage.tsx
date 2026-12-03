@@ -77,7 +77,7 @@ export function DailyPage() {
   const coupleId = couple?.id
 
   const milestonesQuery = useMilestones(coupleId)
-  const polaroidsQuery = usePolaroids(coupleId)
+  const polaroidsQuery = usePolaroids(coupleId, couple?.media_encryption_key)
   const placesQuery = useMemoryPlaces(coupleId)
   const jokesQuery = useInsideJokes(coupleId)
   const capsulesQuery = useTimeCapsules(coupleId)

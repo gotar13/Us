@@ -1,6 +1,7 @@
 import { createContext, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import type { Session, User } from '@supabase/supabase-js'
 import type { Profile } from '../lib/database.types'
+import { clearDecryptedMediaCache } from '../lib/mediaCrypto'
 import { getSupabaseClient, isSupabaseConfigured } from '../lib/supabase'
 
 interface AuthContextValue {
@@ -81,6 +82,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setAuthLoading(false)
         window.clearTimeout(authTimeout)
       } else if (event === 'SIGNED_OUT') {
+        clearDecryptedMediaCache()
         setProfile(null)
         setLoadedUserId(null)
         setError(null)

@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type FormEvent } from 'react'
 import { useQueryClient } from '@tanstack/react-query'
 import { motion } from 'framer-motion'
-import { Camera, Heart, ImagePlus, MapPin, Pencil, Plus, Trash2 } from 'lucide-react'
+import { Camera, Heart, ImagePlus, Lock, MapPin, Pencil, Plus, ShieldCheck, Trash2 } from 'lucide-react'
 import { Button } from '../../components/ui/Button'
 import { Card } from '../../components/ui/Card'
 import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
+import { encryptMediaBlob, isWebCryptoAvailable, revokeDecryptedMediaUrl } from '../../lib/mediaCrypto'
 import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import { MEMORIES_BUCKET, type PolaroidWithUrl } from './useMemories'
@@ -15,6 +16,7 @@ import { compressImageForPolaroid, formatAuthor, formatCalendarDate, toDateInput
 interface PolaroidWallSectionProps {
   coupleId: string
   userId: string
+  mediaEncryptionKey?: string | null
   partnerName?: string
   polaroids: PolaroidWithUrl[]
   isLoading: boolean
@@ -29,6 +31,7 @@ function randomTilt(): number {
 export function PolaroidWallSection({
   coupleId,
   userId,
+  mediaEncryptionKey,
   partnerName,
   polaroids,
   isLoading,
@@ -61,6 +64,12 @@ export function PolaroidWallSection({
   // Delete confirmation
   const [confirmDeleteOpen, setConfirmDeleteOpen] = useState(false)
   const [deleting, setDeleting] = useState(false)
+  const [migrating, setMigrating] = useState(false)
+
+  const unencryptedPolaroids = useMemo(
+    () => polaroids.filter((p) => !p.is_encrypted && !p.storage_path.endsWith('.enc')),
+    [polaroids],
+  )
 
   const selectedPolaroid = useMemo(
     () => polaroids.find((p) => p.id === selectedId) ?? null,
@@ -108,20 +117,29 @@ export function PolaroidWallSection({
       showToast('Choose a photo first.', 'error')
       return
     }
+    if (!mediaEncryptionKey) {
+      showToast('Run 007_encrypted_media.sql in Supabase first to enable encrypted photo storage.', 'error')
+      return
+    }
+    if (!isWebCryptoAvailable()) {
+      showToast('Encrypted uploads require HTTPS (Web Crypto API).', 'error')
+      return
+    }
     setUploading(true)
     const supabase = getSupabaseClient()
     let uploadedPath: string | null = null
     try {
       const compressed = await compressImageForPolaroid(file)
+      const encryptedBlob = await encryptMediaBlob(compressed, mediaEncryptionKey)
       const fileId = typeof crypto !== 'undefined' && 'randomUUID' in crypto
         ? crypto.randomUUID()
         : `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`
-      const storagePath = `${coupleId}/${fileId}.jpg`
+      const storagePath = `${coupleId}/${fileId}.enc`
 
       const { error: uploadError } = await supabase.storage
         .from(MEMORIES_BUCKET)
-        .upload(storagePath, compressed, {
-          contentType: 'image/jpeg',
+        .upload(storagePath, encryptedBlob, {
+          contentType: 'application/octet-stream',
           cacheControl: '3600',
           upsert: false,
         })
@@ -142,6 +160,7 @@ export function PolaroidWallSection({
         taken_on: takenOn || null,
         location_label: locationLabel.trim() || null,
         tilt,
+        is_encrypted: true,
       })
 
       if (insertError) throw insertError
@@ -154,7 +173,7 @@ export function PolaroidWallSection({
         url: '/app/memories?tab=polaroids',
         tag: 'us-polaroid',
       })
-      showToast('Pinned to your Polaroid wall.')
+      showToast('Encrypted & pinned to your Polaroid wall.')
       setAddOpen(false)
     } catch (err) {
       if (uploadedPath) {
@@ -163,6 +182,56 @@ export function PolaroidWallSection({
       showToast(err instanceof Error ? err.message : 'Could not add that Polaroid.', 'error')
     } finally {
       setUploading(false)
+    }
+  }
+
+  async function encryptLegacyPolaroids() {
+    if (!mediaEncryptionKey || !isWebCryptoAvailable() || unencryptedPolaroids.length === 0) return
+    setMigrating(true)
+    const supabase = getSupabaseClient()
+    let encryptedCount = 0
+    try {
+      for (const item of unencryptedPolaroids) {
+        if (!item.rawSignedUrl) continue
+        const response = await fetch(item.rawSignedUrl)
+        if (!response.ok) continue
+        const plainBlob = await response.blob()
+        const encryptedBlob = await encryptMediaBlob(plainBlob, mediaEncryptionKey)
+        const fileId = typeof crypto !== 'undefined' && 'randomUUID' in crypto
+          ? crypto.randomUUID()
+          : `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`
+        const newPath = `${coupleId}/${fileId}.enc`
+
+        const { error: upError } = await supabase.storage
+          .from(MEMORIES_BUCKET)
+          .upload(newPath, encryptedBlob, {
+            contentType: 'application/octet-stream',
+            cacheControl: '3600',
+            upsert: false,
+          })
+        if (upError) throw upError
+
+        const { error: dbError } = await supabase
+          .from('polaroids')
+          .update({ storage_path: newPath, is_encrypted: true })
+          .eq('id', item.id)
+        if (dbError) {
+          await supabase.storage.from(MEMORIES_BUCKET).remove([newPath])
+          throw dbError
+        }
+
+        const oldPath = item.storage_path
+        revokeDecryptedMediaUrl(oldPath)
+        await supabase.storage.from(MEMORIES_BUCKET).remove([oldPath])
+        encryptedCount += 1
+      }
+      await queryClient.invalidateQueries({ queryKey: ['polaroids', coupleId] })
+      await queryClient.refetchQueries({ queryKey: ['polaroids', coupleId] })
+      showToast(`Encrypted ${encryptedCount} existing ${encryptedCount === 1 ? 'photo' : 'photos'} with AES-256.`)
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Could not encrypt existing photos.', 'error')
+    } finally {
+      setMigrating(false)
     }
   }
 
@@ -225,6 +294,7 @@ export function PolaroidWallSection({
     try {
       const { error: dbError } = await supabase.from('polaroids').delete().eq('id', selectedPolaroid.id)
       if (dbError) throw dbError
+      revokeDecryptedMediaUrl(selectedPolaroid.storage_path)
       await supabase.storage.from(MEMORIES_BUCKET).remove([selectedPolaroid.storage_path])
       await queryClient.invalidateQueries({ queryKey: ['polaroids', coupleId] })
       showToast('Polaroid removed.')
@@ -269,6 +339,32 @@ export function PolaroidWallSection({
       {error && (
         <Card className="border-red-200 bg-red-50/70 text-sm text-red-800 dark:border-red-900/40 dark:bg-red-950/30 dark:text-red-200">
           Could not load your Polaroid wall: {error.message}
+        </Card>
+      )}
+
+      {mediaEncryptionKey && unencryptedPolaroids.length > 0 && (
+        <Card className="flex flex-col gap-3 border-sage/25 bg-sage/10 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 items-start gap-3">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-sage/20 text-sage">
+              <ShieldCheck className="h-5 w-5" />
+            </span>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-ink dark:text-warm-100">
+                Encrypt {unencryptedPolaroids.length} older {unencryptedPolaroids.length === 1 ? 'photo' : 'photos'}
+              </p>
+              <p className="text-xs leading-5 text-muted">
+                Upgrade earlier snapshots to AES-256-GCM encryption and remove the unencrypted copies.
+              </p>
+            </div>
+          </div>
+          <Button
+            busy={migrating}
+            className="min-h-10 shrink-0 px-4 py-2 text-xs"
+            onClick={() => void encryptLegacyPolaroids()}
+            type="button"
+          >
+            <Lock className="h-3.5 w-3.5" /> Encrypt now
+          </Button>
         </Card>
       )}
 
@@ -397,7 +493,9 @@ export function PolaroidWallSection({
                   <ImagePlus className="h-6 w-6" />
                 </span>
                 <p className="mt-3 text-sm font-semibold text-ink dark:text-warm-100">Choose a photo</p>
-                <p className="mt-1 text-xs text-muted">Compressed gently so it loads fast anywhere</p>
+                <p className="mt-1 flex items-center gap-1 text-xs text-muted">
+                  <Lock className="h-3 w-3 text-sage" /> Encrypted on your device before upload
+                </p>
               </div>
             )}
           </button>
@@ -492,6 +590,11 @@ export function PolaroidWallSection({
                       </span>
                     )}
                     <span>Pinned by {formatAuthor(selectedPolaroid.created_by, userId, partnerName)}</span>
+                    {(selectedPolaroid.is_encrypted || selectedPolaroid.storage_path.endsWith('.enc')) && (
+                      <span className="inline-flex items-center gap-1 text-sage">
+                        <Lock className="h-3 w-3" /> AES-256 encrypted
+                      </span>
+                    )}
                   </div>
                 </div>
               )}

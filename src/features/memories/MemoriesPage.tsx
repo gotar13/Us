@@ -36,7 +36,7 @@ export function MemoriesPage() {
   const activeTab: MemoriesTab = rawTab && VALID_TABS.includes(rawTab) ? rawTab : 'countdowns'
 
   const milestonesQuery = useMilestones(coupleId)
-  const polaroidsQuery = usePolaroids(coupleId)
+  const polaroidsQuery = usePolaroids(coupleId, couple?.media_encryption_key)
   const placesQuery = useMemoryPlaces(coupleId)
   const jokesQuery = useInsideJokes(coupleId)
   const capsulesQuery = useTimeCapsules(coupleId)
@@ -214,6 +214,7 @@ export function MemoriesPage() {
             coupleId={couple.id}
             error={polaroidsQuery.error}
             isLoading={polaroidsQuery.isLoading}
+            mediaEncryptionKey={couple.media_encryption_key}
             partnerName={partner?.display_name}
             polaroids={polaroids}
             userId={user.id}

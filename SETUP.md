@@ -10,8 +10,9 @@
    - [`supabase/migrations/004_memories.sql`](./supabase/migrations/004_memories.sql)
    - [`supabase/migrations/005_calendar_sync.sql`](./supabase/migrations/005_calendar_sync.sql)
    - [`supabase/migrations/006_push_notifications.sql`](./supabase/migrations/006_push_notifications.sql)
+   - [`supabase/migrations/007_encrypted_media.sql`](./supabase/migrations/007_encrypted_media.sql)
 
-   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories, `005_calendar_sync.sql` for live calendar sync, and `006_push_notifications.sql` for Web Push notifications).
+   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories, `005_calendar_sync.sql` for live calendar sync, `006_push_notifications.sql` for Web Push notifications, and `007_encrypted_media.sql` for AES-256-GCM encrypted Polaroid images).
 3. In **Database → Publications**, confirm `pings`, `partner_requests`, `couples`, `milestones`, `polaroids`, `memory_places`, `inside_jokes`, and `time_capsules` are enabled under `supabase_realtime`.
 4. In **Authentication → URL Configuration**, set the Site URL to your Vercel domain. Add these Redirect URLs:
    - `https://your-domain.example/setup`

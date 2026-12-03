@@ -1,11 +1,13 @@
 import { useCallback } from 'react'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import type { InsideJoke, MemoryPlace, Milestone, Polaroid, TimeCapsule } from '../../lib/database.types'
+import { resolvePolaroidImageUrl } from '../../lib/mediaCrypto'
 import { getSupabaseClient } from '../../lib/supabase'
 import { useRealtime } from '../../hooks/useRealtime'
 
 export interface PolaroidWithUrl extends Polaroid {
   signedUrl: string | null
+  rawSignedUrl?: string | null
 }
 
 export const MEMORIES_BUCKET = 'memories-media'
@@ -27,7 +29,7 @@ export function useMilestones(coupleId: string | undefined) {
   })
 }
 
-export function usePolaroids(coupleId: string | undefined) {
+export function usePolaroids(coupleId: string | undefined, mediaEncryptionKey?: string | null) {
   return useQuery({
     queryKey: ['polaroids', coupleId],
     enabled: Boolean(coupleId),
@@ -68,10 +70,25 @@ export function usePolaroids(coupleId: string | undefined) {
         )
       }
 
-      return data.map((row) => ({
-        ...row,
-        signedUrl: urlMap.get(row.storage_path) ?? null,
-      }))
+      return Promise.all(
+        data.map(async (row) => {
+          const rawSignedUrl = urlMap.get(row.storage_path) ?? null
+          if (!rawSignedUrl) {
+            return { ...row, signedUrl: null, rawSignedUrl: null }
+          }
+          try {
+            const resolved = await resolvePolaroidImageUrl(
+              row.storage_path,
+              rawSignedUrl,
+              row.is_encrypted,
+              mediaEncryptionKey,
+            )
+            return { ...row, signedUrl: resolved, rawSignedUrl }
+          } catch {
+            return { ...row, signedUrl: null, rawSignedUrl }
+          }
+        }),
+      )
     },
   })
 }

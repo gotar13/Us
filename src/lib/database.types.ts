@@ -31,6 +31,7 @@ export type Couple = {
   next_reunion_at: string | null
   theme_preset: string
   calendar_token?: string | null
+  media_encryption_key?: string | null
   created_at: string
 }
 
@@ -83,6 +84,7 @@ export type Polaroid = {
   location_label: string | null
   tilt: number
   is_favorite: boolean
+  is_encrypted?: boolean
   created_at: string
 }
 
@@ -138,7 +140,7 @@ export interface Database {
     Tables: {
       couples: {
         Row: Couple
-        Insert: { id?: string; invite_code: string; anniversary_date?: string | null; next_reunion_at?: string | null; theme_preset?: string; calendar_token?: string; created_at?: string }
+        Insert: { id?: string; invite_code: string; anniversary_date?: string | null; next_reunion_at?: string | null; theme_preset?: string; calendar_token?: string; media_encryption_key?: string; created_at?: string }
         Update: Partial<Database['public']['Tables']['couples']['Insert']>
         Relationships: []
       }
@@ -168,7 +170,7 @@ export interface Database {
       }
       polaroids: {
         Row: Polaroid
-        Insert: { id?: string; couple_id: string; created_by: string; storage_path: string; caption?: string; taken_on?: string | null; location_label?: string | null; tilt?: number; is_favorite?: boolean; created_at?: string }
+        Insert: { id?: string; couple_id: string; created_by: string; storage_path: string; caption?: string; taken_on?: string | null; location_label?: string | null; tilt?: number; is_favorite?: boolean; is_encrypted?: boolean; created_at?: string }
         Update: Partial<Database['public']['Tables']['polaroids']['Insert']>
         Relationships: []
       }
