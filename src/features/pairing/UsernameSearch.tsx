@@ -4,10 +4,13 @@ import { Button } from '../../components/ui/Button'
 import { Card } from '../../components/ui/Card'
 import { Input } from '../../components/ui/Input'
 import { useToast } from '../../components/ui/Toast'
+import { useAuth } from '../../hooks/useAuth'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import type { PublicProfile } from '../../types'
 
 export function UsernameSearch() {
+  const { profile } = useAuth()
   const [term, setTerm] = useState('')
   const [results, setResults] = useState<PublicProfile[]>([])
   const [busy, setBusy] = useState(false)
@@ -45,6 +48,14 @@ export function UsernameSearch() {
       const { error: requestError } = await getSupabaseClient().rpc('send_partner_request', { receiver_id: person.id })
       if (requestError) throw requestError
       setRequested((ids) => [...ids, person.id])
+      notifyPartnerPush({
+        mode: 'request_receiver',
+        recipientId: person.id,
+        title: 'New connection request ♡',
+        body: `${profile?.display_name || 'Someone special'} wants to share a space with you.`,
+        url: '/pair',
+        tag: 'us-partner-request',
+      })
       showToast(`Request sent to ${person.display_name}.`)
     } catch (requestError) {
       setError(requestError instanceof Error ? requestError.message : 'Unable to send the request.')

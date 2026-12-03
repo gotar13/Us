@@ -7,6 +7,7 @@ import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
 import type { MemoryPlace, PlaceStatus } from '../../lib/database.types'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import { formatAuthor, formatCalendarDate } from './utils'
 import { statusColors, WorldMap } from './WorldMap'
@@ -200,6 +201,12 @@ export function PlacesMapSection({
           .single()
         if (insertError) throw insertError
         if (data?.id) setSelectedId(data.id)
+        notifyPartnerPush({
+          title: 'New place pinned on your map ♡',
+          body: payload.city_country ? `${payload.name} (${payload.city_country})` : payload.name,
+          url: '/app/memories?tab=map',
+          tag: 'us-map-place',
+        })
         showToast('Pinned to your map.')
       }
 

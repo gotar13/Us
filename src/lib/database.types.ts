@@ -122,6 +122,17 @@ export type TimeCapsule = {
   created_at: string
 }
 
+export type PushSubscriptionRow = {
+  id: string
+  user_id: string
+  endpoint: string
+  p256dh: string
+  auth: string
+  device_label: string | null
+  created_at: string
+  updated_at: string
+}
+
 export interface Database {
   public: {
     Tables: {
@@ -177,6 +188,12 @@ export interface Database {
         Row: TimeCapsule
         Insert: { id?: string; couple_id: string; created_by: string; title: string; message: string; unlock_at: string; opened_at?: string | null; created_at?: string }
         Update: Partial<Database['public']['Tables']['time_capsules']['Insert']>
+        Relationships: []
+      }
+      push_subscriptions: {
+        Row: PushSubscriptionRow
+        Insert: { id?: string; user_id: string; endpoint: string; p256dh: string; auth: string; device_label?: string | null; created_at?: string; updated_at?: string }
+        Update: Partial<Database['public']['Tables']['push_subscriptions']['Insert']>
         Relationships: []
       }
       keep_alive: {

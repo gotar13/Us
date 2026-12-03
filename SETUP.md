@@ -9,8 +9,9 @@
    - [`supabase/migrations/003_backfill_missing_profiles.sql`](./supabase/migrations/003_backfill_missing_profiles.sql)
    - [`supabase/migrations/004_memories.sql`](./supabase/migrations/004_memories.sql)
    - [`supabase/migrations/005_calendar_sync.sql`](./supabase/migrations/005_calendar_sync.sql)
+   - [`supabase/migrations/006_push_notifications.sql`](./supabase/migrations/006_push_notifications.sql)
 
-   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories and `005_calendar_sync.sql` for live Apple/Google Calendar subscription feeds).
+   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories, `005_calendar_sync.sql` for live calendar sync, and `006_push_notifications.sql` for Web Push notifications).
 3. In **Database → Publications**, confirm `pings`, `partner_requests`, `couples`, `milestones`, `polaroids`, `memory_places`, `inside_jokes`, and `time_capsules` are enabled under `supabase_realtime`.
 4. In **Authentication → URL Configuration**, set the Site URL to your Vercel domain. Add these Redirect URLs:
    - `https://your-domain.example/setup`
@@ -70,8 +71,22 @@ npm install
 npm run dev
 ```
 
-## 3. Vercel and keep-alive
+## 3. Vercel, push notifications, and keep-alive
 
-1. Import the repository in Vercel and set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the project’s environment variables for each deployment environment.
-2. Deploy. `vercel.json` sends client-side routes to the Vite SPA entry point.
-3. In the GitHub repository, add Actions secrets `SUPABASE_URL` and `SUPABASE_KEY`. Use the project URL and its **service-role** API key for this server-side workflow only. The scheduled workflow inserts a timestamp into `keep_alive` every three days; it never exposes this key to the browser.
+1. Generate a VAPID key pair once for Web Push notifications:
+
+   ```sh
+   npx web-push generate-vapid-keys
+   ```
+
+2. Import the repository in Vercel and set these environment variables:
+   - `VITE_SUPABASE_URL` — your Supabase project URL
+   - `VITE_SUPABASE_ANON_KEY` — your Supabase publishable/anon key
+   - `VITE_VAPID_PUBLIC_KEY` — the generated VAPID public key (also add this to your local `.env`)
+   - `VAPID_PRIVATE_KEY` — the generated VAPID private key (server-only)
+   - `VAPID_SUBJECT` — e.g. `mailto:you@example.com` (server-only)
+   - `SUPABASE_SERVICE_ROLE_KEY` — your Supabase service-role key (server-only, used by `/api/push-notify` and `/api/push-reminders`)
+   - `CRON_SECRET` — optional random string to protect `/api/push-reminders` (Vercel Cron automatically sends `Authorization: Bearer $CRON_SECRET`)
+3. Deploy. `vercel.json` routes `/api/*` to serverless functions, sends SPA routes to Vite, and runs `/api/push-reminders` daily at 08:00 UTC for anniversaries, reunion day, milestones, and unlocked time capsules.
+4. On iPhone/iPad (iOS 16.4+), open the deployed URL in Safari, tap **Share → Add to Home Screen**, open **Us** from your Home Screen, and tap **Enable push notifications** in **Home** or **Us → Settings**.
+5. In the GitHub repository, add Actions secrets `SUPABASE_URL` and `SUPABASE_KEY`. Use the project URL and its **service-role** API key for this server-side workflow only. The scheduled workflow inserts a timestamp into `keep_alive` every three days; it never exposes this key to the browser.

@@ -21,6 +21,7 @@ import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
 import { makeCapsuleUnlockEvent, type CalendarEventItem } from '../../lib/calendar'
 import type { InsideJoke, TimeCapsule } from '../../lib/database.types'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import { AddEventToCalendarModal } from './CalendarSyncModal'
 import {
@@ -178,6 +179,12 @@ export function JokesAndCapsulesSection({
           created_by: userId,
         })
         if (error) throw error
+        notifyPartnerPush({
+          title: 'New inside joke saved ♡',
+          body: `“${payload.phrase}”`,
+          url: '/app/memories?tab=vault',
+          tag: 'us-joke',
+        })
         showToast('Saved to your vault.')
       }
       await queryClient.invalidateQueries({ queryKey: ['inside_jokes', coupleId] })
@@ -224,6 +231,12 @@ export function JokesAndCapsulesSection({
       })
       if (error) throw error
       await queryClient.invalidateQueries({ queryKey: ['time_capsules', coupleId] })
+      notifyPartnerPush({
+        title: 'A time capsule was sealed ♡',
+        body: `“${capsuleTitle.trim()}” unlocks on ${formatDateTime(unlockDate.toISOString())}.`,
+        url: '/app/memories?tab=vault',
+        tag: 'us-capsule-sealed',
+      })
       showToast('Time capsule sealed ♡')
       setCapsuleModalOpen(false)
       setSubTab('capsules')
@@ -243,6 +256,12 @@ export function JokesAndCapsulesSection({
       if (error) throw error
       await queryClient.invalidateQueries({ queryKey: ['time_capsules', coupleId] })
       setReadingCapsule(data ?? { ...capsule, opened_at: new Date().toISOString() })
+      notifyPartnerPush({
+        title: 'Time capsule opened ♡',
+        body: `“${capsule.title}” has been unsealed — come read the letter!`,
+        url: '/app/memories?tab=vault',
+        tag: `us-capsule-open-${capsule.id}`,
+      })
       showToast('Seal broken — enjoy your letter ♡')
     } catch (err) {
       showToast(err instanceof Error ? err.message : 'Could not open this capsule yet.', 'error')

@@ -26,6 +26,7 @@ import {
   type CalendarEventItem,
 } from '../../lib/calendar'
 import type { Couple, Milestone, MilestoneCategory, MilestoneKind, TimeCapsule } from '../../lib/database.types'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import { AddEventToCalendarModal, CalendarSyncModal } from './CalendarSyncModal'
 import {
@@ -192,6 +193,14 @@ export function CountdownsSection({
         .eq('id', couple.id)
       if (updateError) throw updateError
       await queryClient.invalidateQueries({ queryKey: ['couple'] })
+      if (iso) {
+        notifyPartnerPush({
+          title: 'Your next hello is on the calendar ♡',
+          body: `Counting down to ${formatDateTime(iso)}.`,
+          url: '/app/memories?tab=countdowns',
+          tag: 'us-reunion',
+        })
+      }
       showToast(iso ? 'Next hello saved.' : 'Next hello cleared.')
       setReunionOpen(false)
     } catch (err) {
@@ -229,6 +238,14 @@ export function CountdownsSection({
         .eq('id', couple.id)
       if (updateError) throw updateError
       await queryClient.invalidateQueries({ queryKey: ['couple'] })
+      if (anniversaryInput) {
+        notifyPartnerPush({
+          title: 'Anniversary date saved ♡',
+          body: `Set to ${formatCalendarDate(anniversaryInput)}.`,
+          url: '/app/memories?tab=countdowns',
+          tag: 'us-anniversary',
+        })
+      }
       showToast(anniversaryInput ? 'Anniversary date saved.' : 'Anniversary cleared.')
       setAnniversaryOpen(false)
     } catch (err) {
@@ -270,6 +287,12 @@ export function CountdownsSection({
           created_by: userId,
         })
         if (insertError) throw insertError
+        notifyPartnerPush({
+          title: `New ${kind === 'countdown' ? 'countdown' : 'milestone'} added ♡`,
+          body: `${payload.title} • ${formatCalendarDate(payload.target_date)}`,
+          url: '/app/memories?tab=countdowns',
+          tag: 'us-milestone',
+        })
         showToast('Added to your timeline.')
       }
 

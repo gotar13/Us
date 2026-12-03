@@ -13,6 +13,7 @@ import type { ThemeMode } from '../../providers/ThemeProvider'
 import { getSupabaseClient } from '../../lib/supabase'
 import { CalendarSyncModal } from '../memories/CalendarSyncModal'
 import { useMilestones, useTimeCapsules } from '../memories/useMemories'
+import { PushNotificationCard } from './PushNotificationCard'
 
 export function ProfileSettingsPage() {
   const { user, profile, refreshProfile } = useAuth()
@@ -165,6 +166,8 @@ export function ProfileSettingsPage() {
           ))}
         </div>
       </Card>
+
+      <PushNotificationCard />
 
       {couple && (
         <Card className="space-y-3">

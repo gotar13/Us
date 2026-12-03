@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
   ArrowRight,
+  BellRing,
   CalendarHeart,
   Camera,
   Clock3,
@@ -13,6 +14,7 @@ import {
   MapPinned,
   MessageCircleHeart,
   Sparkles,
+  X,
 } from 'lucide-react'
 import { Button } from '../../components/ui/Button'
 import { Card } from '../../components/ui/Card'
@@ -20,6 +22,13 @@ import { useAuth } from '../../hooks/useAuth'
 import { useCouple } from '../../hooks/useCouple'
 import { useRealtime } from '../../hooks/useRealtime'
 import { useToast } from '../../components/ui/Toast'
+import {
+  getCurrentPushSubscription,
+  isPushConfigured,
+  isPushSupported,
+  notifyPartnerPush,
+  subscribeToPush,
+} from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import {
   useInsideJokes,
@@ -45,6 +54,23 @@ export function DailyPage() {
   const [sending, setSending] = useState(false)
   const [heartId, setHeartId] = useState(0)
   const [nowMs, setNowMs] = useState(() => Date.now())
+  const [showPushPrompt, setShowPushPrompt] = useState(false)
+  const [enablingPush, setEnablingPush] = useState(false)
+
+  useEffect(() => {
+    if (!isPushSupported() || !isPushConfigured) return
+    if (window.localStorage.getItem('us_push_prompt_dismissed') === '1') return
+    let active = true
+    void (async () => {
+      const sub = await getCurrentPushSubscription()
+      if (active && !sub) {
+        setShowPushPrompt(true)
+      }
+    })()
+    return () => {
+      active = false
+    }
+  }, [])
 
   const couple = coupleQuery.data?.couple
   const partner = coupleQuery.data?.partner
@@ -136,12 +162,38 @@ export function DailyPage() {
         type: 'thinking_of_you',
       })
       if (error) throw error
+      const senderName = profile?.display_name.split(' ')[0] || 'Your person'
+      notifyPartnerPush({
+        title: `${senderName} is thinking of you ♡`,
+        body: 'Tap to open your shared space and send a little love back.',
+        url: '/app/home',
+        tag: 'us-ping',
+      })
       showToast(`A little love is on its way to ${partner?.display_name || 'your person'}.`)
     } catch (pingError) {
       showToast(pingError instanceof Error ? pingError.message : 'Your ping could not be sent.', 'error')
     } finally {
       setSending(false)
     }
+  }
+
+  async function enablePushFromHome() {
+    if (!user) return
+    setEnablingPush(true)
+    try {
+      await subscribeToPush(user.id)
+      setShowPushPrompt(false)
+      showToast('Push notifications enabled on this device ♡')
+    } catch (err) {
+      showToast(err instanceof Error ? err.message : 'Could not enable push notifications.', 'error')
+    } finally {
+      setEnablingPush(false)
+    }
+  }
+
+  function dismissPushPrompt() {
+    window.localStorage.setItem('us_push_prompt_dismissed', '1')
+    setShowPushPrompt(false)
   }
 
   return (
@@ -175,6 +227,34 @@ export function DailyPage() {
           <Heart className="h-4 w-4 fill-current" /> Thinking of You
         </Button>
       </Card>
+
+      {/* Gentle Push Notification Prompt */}
+      {showPushPrompt && (
+        <Card className="flex items-center justify-between gap-3 border-accent/20 bg-card">
+          <div className="flex items-center gap-3">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-accent/10 text-accent">
+              <BellRing className="h-5 w-5" />
+            </span>
+            <div>
+              <p className="text-sm font-semibold text-ink dark:text-warm-100">Never miss a little moment</p>
+              <p className="text-xs text-muted">Turn on push notifications for pings, Polaroids, dates & capsules.</p>
+            </div>
+          </div>
+          <div className="flex shrink-0 items-center gap-1">
+            <Button busy={enablingPush} className="min-h-9 px-3.5 py-1.5 text-xs" onClick={() => void enablePushFromHome()} type="button">
+              Enable
+            </Button>
+            <button
+              aria-label="Dismiss notification prompt"
+              className="rounded-full p-2 text-muted hover:bg-black/5 hover:text-ink dark:hover:bg-white/10"
+              onClick={dismissPushPrompt}
+              type="button"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
+        </Card>
+      )}
 
       {/* Unlocked Time Capsule Banner */}
       {readyCapsules.length > 0 && (

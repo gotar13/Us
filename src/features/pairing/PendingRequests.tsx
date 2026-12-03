@@ -6,11 +6,12 @@ import { Card } from '../../components/ui/Card'
 import { useToast } from '../../components/ui/Toast'
 import { useAuth } from '../../hooks/useAuth'
 import { useRealtime } from '../../hooks/useRealtime'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import type { PartnerRequestWithProfiles } from '../../lib/database.types'
 
 export function PendingRequests() {
-  const { user, refreshProfile } = useAuth()
+  const { user, profile, refreshProfile } = useAuth()
   const queryClient = useQueryClient()
   const { showToast } = useToast()
   const invalidate = useCallback(() => {
@@ -35,7 +36,15 @@ export function PendingRequests() {
         ? await supabase.rpc('accept_partner_request', { request_id: request.id })
         : await supabase.from('partner_requests').update({ status: action === 'decline' ? 'declined' : 'cancelled' }).eq('id', request.id)
       if (response.error) throw response.error
-      if (action === 'accept') await refreshProfile()
+      if (action === 'accept') {
+        await refreshProfile()
+        notifyPartnerPush({
+          title: 'You’re connected! ♡',
+          body: `${profile?.display_name || 'Your person'} accepted your request — welcome to Us.`,
+          url: '/app/home',
+          tag: 'us-paired',
+        })
+      }
       invalidate()
       showToast(action === 'accept' ? 'You’re connected. Welcome to your shared space!' : 'Request updated.')
     } catch (responseError) {

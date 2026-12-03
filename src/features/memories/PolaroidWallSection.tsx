@@ -7,6 +7,7 @@ import { Card } from '../../components/ui/Card'
 import { Input } from '../../components/ui/Input'
 import { Modal } from '../../components/ui/Modal'
 import { useToast } from '../../components/ui/Toast'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 import { MEMORIES_BUCKET, type PolaroidWithUrl } from './useMemories'
 import { compressImageForPolaroid, formatAuthor, formatCalendarDate, toDateInputValue } from './utils'
@@ -147,6 +148,12 @@ export function PolaroidWallSection({
 
       await queryClient.invalidateQueries({ queryKey: ['polaroids', coupleId] })
       await queryClient.refetchQueries({ queryKey: ['polaroids', coupleId] })
+      notifyPartnerPush({
+        title: 'New Polaroid pinned ♡',
+        body: caption.trim() ? `“${caption.trim()}”` : 'Tap to see the new snapshot on your wall.',
+        url: '/app/memories?tab=polaroids',
+        tag: 'us-polaroid',
+      })
       showToast('Pinned to your Polaroid wall.')
       setAddOpen(false)
     } catch (err) {
@@ -166,6 +173,14 @@ export function PolaroidWallSection({
         .update({ is_favorite: !item.is_favorite })
         .eq('id', item.id)
       if (updateError) throw updateError
+      if (!item.is_favorite) {
+        notifyPartnerPush({
+          title: 'Polaroid favorited ♡',
+          body: item.caption ? `Your person loved “${item.caption}”.` : 'Your person favorited a snapshot on your wall.',
+          url: '/app/memories?tab=polaroids',
+          tag: 'us-polaroid-fav',
+        })
+      }
       await queryClient.invalidateQueries({ queryKey: ['polaroids', coupleId] })
     } catch (err) {
       showToast(err instanceof Error ? err.message : 'Could not update favorite.', 'error')

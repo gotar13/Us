@@ -7,6 +7,7 @@ import { Input } from '../../components/ui/Input'
 import { useToast } from '../../components/ui/Toast'
 import { useAuth } from '../../hooks/useAuth'
 import { useCouple } from '../../hooks/useCouple'
+import { notifyPartnerPush } from '../../lib/push'
 import { getSupabaseClient } from '../../lib/supabase'
 
 export function InviteCodeCard() {
@@ -43,6 +44,12 @@ export function InviteCodeCard() {
       const { error: joinError } = await getSupabaseClient().rpc('join_couple_by_code', { code: code.trim().toUpperCase() })
       if (joinError) throw joinError
       await refreshProfile()
+      notifyPartnerPush({
+        title: 'Your person joined your space ♡',
+        body: `${profile?.display_name || 'Your partner'} connected using your invite code.`,
+        url: '/app/home',
+        tag: 'us-paired',
+      })
       navigate('/app/home')
     } catch (joinError) {
       setError(joinError instanceof Error ? joinError.message : 'Unable to join this space.')
