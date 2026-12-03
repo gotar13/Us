@@ -72,6 +72,7 @@ interface WorldMapProps {
   pickerCoords?: { latitude: number; longitude: number } | null
   onPickCoords?: (coords: { latitude: number; longitude: number }) => void
   compact?: boolean
+  preview?: boolean
 }
 
 export function WorldMap({
@@ -81,6 +82,7 @@ export function WorldMap({
   pickerCoords,
   onPickCoords,
   compact = false,
+  preview = false,
 }: WorldMapProps) {
   const svgRef = useRef<SVGSVGElement>(null)
   const [zoom, setZoom] = useState(1)
@@ -282,35 +284,37 @@ export function WorldMap({
       )}
 
       {/* Zoom Controls */}
-      <div className="absolute right-2.5 top-2.5 flex flex-col gap-1">
-        <button
-          aria-label="Zoom in"
-          className="grid h-8 w-8 place-items-center rounded-xl bg-card/90 text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm transition hover:bg-card dark:text-warm-100 dark:ring-white/10"
-          onClick={() => updateZoom(zoom + 0.6)}
-          type="button"
-        >
-          <Plus className="h-4 w-4" />
-        </button>
-        <button
-          aria-label="Zoom out"
-          className="grid h-8 w-8 place-items-center rounded-xl bg-card/90 text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm transition hover:bg-card disabled:opacity-40 dark:text-warm-100 dark:ring-white/10"
-          disabled={zoom <= 1}
-          onClick={() => updateZoom(zoom - 0.6)}
-          type="button"
-        >
-          <Minus className="h-4 w-4" />
-        </button>
-        {zoom > 1 && (
+      {!preview && (
+        <div className="absolute right-2.5 top-2.5 flex flex-col gap-1">
           <button
-            aria-label="Reset map view"
+            aria-label="Zoom in"
             className="grid h-8 w-8 place-items-center rounded-xl bg-card/90 text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm transition hover:bg-card dark:text-warm-100 dark:ring-white/10"
-            onClick={() => updateZoom(1)}
+            onClick={() => updateZoom(zoom + 0.6)}
             type="button"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <Plus className="h-4 w-4" />
           </button>
-        )}
-      </div>
+          <button
+            aria-label="Zoom out"
+            className="grid h-8 w-8 place-items-center rounded-xl bg-card/90 text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm transition hover:bg-card disabled:opacity-40 dark:text-warm-100 dark:ring-white/10"
+            disabled={zoom <= 1}
+            onClick={() => updateZoom(zoom - 0.6)}
+            type="button"
+          >
+            <Minus className="h-4 w-4" />
+          </button>
+          {zoom > 1 && (
+            <button
+              aria-label="Reset map view"
+              className="grid h-8 w-8 place-items-center rounded-xl bg-card/90 text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm transition hover:bg-card dark:text-warm-100 dark:ring-white/10"
+              onClick={() => updateZoom(1)}
+              type="button"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+            </button>
+          )}
+        </div>
+      )}
     </div>
   )
 }
