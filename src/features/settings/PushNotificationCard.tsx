@@ -115,7 +115,7 @@ export function PushNotificationCard() {
   return (
     <Card className="space-y-4">
       <div className="flex items-start justify-between gap-3">
-        <div className="flex items-center gap-3">
+        <div className="flex min-w-0 items-start gap-3">
           <span
             className={`grid h-11 w-11 shrink-0 place-items-center rounded-2xl ${
               isSubscribedHere ? 'bg-sage/15 text-sage' : 'bg-rose/20 text-terracotta'
@@ -123,7 +123,7 @@ export function PushNotificationCard() {
           >
             {isSubscribedHere ? <BellRing className="h-5 w-5" /> : <Bell className="h-5 w-5" />}
           </span>
-          <div>
+          <div className="min-w-0">
             <h2 className="font-display text-xl font-semibold text-ink dark:text-warm-100">
               Push notifications
             </h2>
@@ -144,8 +144,8 @@ export function PushNotificationCard() {
       )}
 
       {!isPushConfigured && (
-        <div className="rounded-2xl bg-black/[0.03] p-3.5 text-xs leading-5 text-muted dark:bg-white/5">
-          Add <code className="rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">VITE_VAPID_PUBLIC_KEY</code> (plus server VAPID keys in Vercel) and run <code className="rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">006_push_notifications.sql</code> to activate live push delivery. See <code className="rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">SETUP.md</code>.
+        <div className="break-words rounded-2xl bg-black/[0.03] p-3.5 text-xs leading-5 text-muted dark:bg-white/5">
+          Add <code className="break-all rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">VITE_VAPID_PUBLIC_KEY</code> (plus server VAPID keys in Vercel) and run <code className="break-all rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">006_push_notifications.sql</code> to activate live push delivery. See <code className="rounded bg-black/5 px-1 py-0.5 dark:bg-white/10">SETUP.md</code>.
         </div>
       )}
 

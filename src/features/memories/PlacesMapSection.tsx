@@ -513,7 +513,7 @@ export function PlacesMapSection({
             {statusOptions.map(({ key, label, icon: Icon }) => (
               <button
                 aria-pressed={status === key}
-                className={`flex min-h-11 items-center justify-center gap-1.5 rounded-2xl px-2 text-xs font-semibold ring-1 transition ${
+                className={`flex min-h-11 min-w-0 flex-col items-center justify-center gap-1 rounded-2xl px-1.5 py-2 text-[11px] font-semibold ring-1 transition sm:flex-row sm:gap-1.5 sm:px-2 sm:text-xs ${
                   status === key
                     ? 'bg-accent text-white ring-accent'
                     : 'bg-card text-muted ring-black/10 dark:ring-white/10'
@@ -522,7 +522,7 @@ export function PlacesMapSection({
                 onClick={() => setStatus(key)}
                 type="button"
               >
-                <Icon className="h-3.5 w-3.5" /> {label}
+                <Icon className="h-3.5 w-3.5 shrink-0" /> <span className="truncate">{label}</span>
               </button>
             ))}
           </div>
@@ -536,7 +536,7 @@ export function PlacesMapSection({
             value={name}
           />
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Input
               label="City / Country"
               maxLength={120}

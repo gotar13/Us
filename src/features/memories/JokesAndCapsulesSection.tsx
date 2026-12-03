@@ -434,11 +434,11 @@ export function JokesAndCapsulesSection({
                         {joke.context_tag}
                       </span>
                     )}
-                    <p className="mt-2 font-display text-lg leading-snug text-ink dark:text-warm-100">
+                    <p className="mt-2 break-words font-display text-lg leading-snug text-ink dark:text-warm-100">
                       “{joke.phrase}”
                     </p>
                     {joke.backstory && (
-                      <p className="mt-2 text-sm leading-6 text-muted">{joke.backstory}</p>
+                      <p className="mt-2 break-words text-sm leading-6 text-muted">{joke.backstory}</p>
                     )}
                     <p className="mt-3 text-xs text-muted">
                       {[
@@ -817,7 +817,7 @@ export function JokesAndCapsulesSection({
             transition={{ duration: 0.25 }}
           >
             <div className="rounded-2xl border border-terracotta/15 bg-gradient-to-br from-cream/70 to-card p-5 dark:from-white/5 dark:to-card">
-              <p className="whitespace-pre-wrap font-display text-base leading-7 text-ink dark:text-warm-100">
+              <p className="break-words whitespace-pre-wrap font-display text-base leading-7 text-ink dark:text-warm-100">
                 {readingCapsule.message}
               </p>
             </div>

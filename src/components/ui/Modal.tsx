@@ -27,10 +27,10 @@ export function Modal({ title, open, onClose, children }: ModalProps) {
         if (event.target === event.currentTarget) onClose()
       }}
     >
-      <section aria-labelledby="modal-title" aria-modal="true" className="max-h-[88dvh] w-full max-w-md overflow-y-auto rounded-3xl bg-card p-6 shadow-2xl" role="dialog">
-        <div className="mb-4 flex items-center justify-between gap-4">
-          <h2 className="font-display text-xl font-semibold text-ink dark:text-warm-100" id="modal-title">{title}</h2>
-          <button aria-label="Close dialog" className="rounded-full p-2 text-muted hover:bg-black/5" onClick={onClose} type="button">
+      <section aria-labelledby="modal-title" aria-modal="true" className="max-h-[88dvh] w-full max-w-md overflow-x-hidden overflow-y-auto rounded-3xl bg-card p-5 pb-[max(env(safe-area-inset-bottom),1.25rem)] shadow-2xl sm:p-6" role="dialog">
+        <div className="mb-4 flex items-center justify-between gap-3">
+          <h2 className="min-w-0 break-words font-display text-xl font-semibold text-ink dark:text-warm-100" id="modal-title">{title}</h2>
+          <button aria-label="Close dialog" className="shrink-0 rounded-full p-2 text-muted hover:bg-black/5 dark:hover:bg-white/10" onClick={onClose} type="button">
             <X className="h-5 w-5" />
           </button>
         </div>

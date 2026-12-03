@@ -74,7 +74,7 @@ export function UsernameSearch() {
         </div>
       </div>
       <form className="flex items-end gap-2" onSubmit={search}>
-        <Input autoCapitalize="none" autoComplete="off" className="min-w-0" label="@username" maxLength={20} onChange={(event) => setTerm(event.target.value)} placeholder="their_username" required value={term} />
+        <Input autoCapitalize="none" autoComplete="off" containerClassName="flex-1" label="@username" maxLength={20} onChange={(event) => setTerm(event.target.value)} placeholder="their_username" required value={term} />
         <Button aria-label="Search users" busy={busy} className="shrink-0 px-4" type="submit"><Search className="h-4 w-4" /></Button>
       </form>
       {error && <p className="mt-3 rounded-xl bg-red-50 p-3 text-sm text-red-800" role="alert">{error}</p>}

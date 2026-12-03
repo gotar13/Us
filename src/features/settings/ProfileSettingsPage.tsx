@@ -123,7 +123,7 @@ export function ProfileSettingsPage() {
           <Input autoCapitalize="none" autoComplete="username" label="@username" maxLength={20} onChange={(event) => setUsername(event.target.value.toLowerCase())} pattern="[a-zA-Z0-9_]{3,20}" required value={username} />
           <Input autoComplete="address-level2" label="City" maxLength={100} onChange={(event) => setCity(event.target.value)} value={city} />
           <Input label="Timezone (IANA name)" onChange={(event) => setTimezone(event.target.value)} required value={timezone} />
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Input label="Quiet hours start" onChange={(event) => setQuietStart(event.target.value)} type="time" value={quietStart} />
             <Input label="Quiet hours end" onChange={(event) => setQuietEnd(event.target.value)} type="time" value={quietEnd} />
           </div>

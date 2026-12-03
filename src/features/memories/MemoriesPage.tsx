@@ -153,14 +153,14 @@ export function MemoriesPage() {
       </Card>
 
       {/* Section Switcher */}
-      <nav aria-label="Memories sections" className="grid grid-cols-4 gap-2" role="tablist">
+      <nav aria-label="Memories sections" className="grid grid-cols-4 gap-1.5 sm:gap-2" role="tablist">
         {tabs.map(({ key, shortLabel, label, icon: Icon, count, hasAlert }) => {
           const isActive = activeTab === key
           return (
             <button
               aria-label={label}
               aria-selected={isActive}
-              className={`relative flex flex-col items-center justify-center gap-1 rounded-2xl px-2 py-3 text-xs font-semibold transition ${
+              className={`relative flex min-w-0 flex-col items-center justify-center gap-1 rounded-2xl px-1.5 py-2.5 text-[11px] font-semibold transition sm:px-2 sm:py-3 sm:text-xs ${
                 isActive
                   ? 'bg-accent text-white shadow-cozy'
                   : 'bg-card text-muted shadow-cozy ring-1 ring-black/5 hover:text-ink dark:ring-white/5 dark:hover:text-warm-100'
@@ -173,11 +173,11 @@ export function MemoriesPage() {
               {hasAlert && (
                 <span
                   aria-hidden="true"
-                  className="absolute right-2.5 top-2.5 h-2 w-2 rounded-full bg-terracotta ring-2 ring-white dark:ring-plum"
+                  className="absolute right-2 top-2 h-2 w-2 rounded-full bg-terracotta ring-2 ring-white dark:ring-plum sm:right-2.5 sm:top-2.5"
                 />
               )}
-              <Icon className="h-4 w-4" />
-              <span className="truncate">{shortLabel}</span>
+              <Icon className="h-4 w-4 shrink-0" />
+              <span className="max-w-full truncate">{shortLabel}</span>
               <span
                 className={`text-[10px] font-medium ${
                   isActive ? 'text-white/80' : 'text-muted/80'

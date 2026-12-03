@@ -230,23 +230,23 @@ export function DailyPage() {
 
       {/* Gentle Push Notification Prompt */}
       {showPushPrompt && (
-        <Card className="flex items-center justify-between gap-3 border-accent/20 bg-card">
-          <div className="flex items-center gap-3">
+        <Card className="relative flex flex-col gap-3 border-accent/20 bg-card sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex min-w-0 items-start gap-3 pr-8 sm:items-center sm:pr-0">
             <span className="grid h-10 w-10 shrink-0 place-items-center rounded-2xl bg-accent/10 text-accent">
               <BellRing className="h-5 w-5" />
             </span>
-            <div>
+            <div className="min-w-0">
               <p className="text-sm font-semibold text-ink dark:text-warm-100">Never miss a little moment</p>
-              <p className="text-xs text-muted">Turn on push notifications for pings, Polaroids, dates & capsules.</p>
+              <p className="text-xs leading-5 text-muted">Turn on push notifications for pings, Polaroids, dates & capsules.</p>
             </div>
           </div>
-          <div className="flex shrink-0 items-center gap-1">
-            <Button busy={enablingPush} className="min-h-9 px-3.5 py-1.5 text-xs" onClick={() => void enablePushFromHome()} type="button">
-              Enable
+          <div className="flex shrink-0 items-center gap-2">
+            <Button busy={enablingPush} className="min-h-10 w-full px-4 py-2 text-xs sm:w-auto" onClick={() => void enablePushFromHome()} type="button">
+              Enable notifications
             </Button>
             <button
               aria-label="Dismiss notification prompt"
-              className="rounded-full p-2 text-muted hover:bg-black/5 hover:text-ink dark:hover:bg-white/10"
+              className="absolute right-3 top-3 rounded-full p-2 text-muted hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 sm:static"
               onClick={dismissPushPrompt}
               type="button"
             >
@@ -282,17 +282,17 @@ export function DailyPage() {
 
       {/* Partner Time & Cities */}
       <div className="grid gap-4 sm:grid-cols-2">
-        <Card>
-          <div className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100"><Clock3 className="h-4 w-4 text-sage" /> Your person’s time</div>
+        <Card className="min-w-0">
+          <div className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100"><Clock3 className="h-4 w-4 shrink-0 text-sage" /> Your person’s time</div>
           <p className="mt-3 font-display text-2xl font-semibold text-ink dark:text-warm-100">
             {partner ? new Intl.DateTimeFormat(undefined, { hour: 'numeric', minute: '2-digit', timeZone: partner.timezone }).format(new Date(nowMs)) : '—'}
           </p>
-          <p className="mt-1 text-sm text-muted">{partner?.timezone ?? 'Connect with your partner to see their local time.'}</p>
+          <p className="mt-1 break-words text-sm text-muted">{partner?.timezone ?? 'Connect with your partner to see their local time.'}</p>
         </Card>
-        <Card>
-          <div className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100"><MapPin className="h-4 w-4 text-terracotta" /> A little closer</div>
-          <p className="mt-3 font-display text-2xl font-semibold text-ink dark:text-warm-100">{profile?.city || 'Two places, one space'}</p>
-          <p className="mt-1 text-sm text-muted">{partner?.city ? `And ${partner.display_name} in ${partner.city}` : 'Add your city in Us → Settings.'}</p>
+        <Card className="min-w-0">
+          <div className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100"><MapPin className="h-4 w-4 shrink-0 text-terracotta" /> A little closer</div>
+          <p className="mt-3 break-words font-display text-2xl font-semibold text-ink dark:text-warm-100">{profile?.city || 'Two places, one space'}</p>
+          <p className="mt-1 break-words text-sm text-muted">{partner?.city ? `And ${partner.display_name} in ${partner.city}` : 'Add your city in Us → Settings.'}</p>
         </Card>
       </div>
 
@@ -310,7 +310,7 @@ export function DailyPage() {
 
           {reunionParts && !reunionParts.isPast ? (
             <div className="mt-3 space-y-3">
-              <div className="grid grid-cols-4 gap-2 text-center">
+              <div className="grid grid-cols-4 gap-1.5 text-center sm:gap-2">
                 {[
                   { value: reunionParts.days, label: 'Days' },
                   { value: reunionParts.hours, label: 'Hours' },
@@ -318,10 +318,10 @@ export function DailyPage() {
                   { value: reunionParts.seconds, label: 'Secs' },
                 ].map((unit) => (
                   <div
-                    className="rounded-2xl bg-rose/10 px-2 py-2.5 dark:bg-white/5"
+                    className="min-w-0 rounded-2xl bg-rose/10 px-1 py-2.5 dark:bg-white/5 sm:px-2"
                     key={unit.label}
                   >
-                    <p className="font-display text-xl font-semibold tabular-nums text-ink dark:text-warm-100">
+                    <p className="truncate font-display text-lg font-semibold tabular-nums text-ink dark:text-warm-100 sm:text-xl">
                       {String(unit.value).padStart(2, '0')}
                     </p>
                     <p className="text-[10px] font-medium uppercase tracking-wider text-muted">{unit.label}</p>
@@ -375,12 +375,12 @@ export function DailyPage() {
           </div>
 
           {recentPolaroids.length > 0 ? (
-            <div className="mt-4 grid grid-cols-3 gap-2.5">
+            <div className="mt-4 grid grid-cols-3 gap-2 overflow-hidden px-0.5 py-1 sm:gap-3">
               {recentPolaroids.map((item) => (
                 <div
-                  className="rounded-xl bg-[#fffef9] p-1.5 pb-2.5 shadow-sm ring-1 ring-black/5 dark:bg-[#433a45] dark:ring-white/10"
+                  className="min-w-0 rounded-xl bg-[#fffef9] p-1.5 pb-2 shadow-sm ring-1 ring-black/5 dark:bg-[#433a45] dark:ring-white/10 sm:pb-2.5"
                   key={item.id}
-                  style={{ transform: `rotate(${item.tilt * 0.6}deg)` }}
+                  style={{ transform: `rotate(${item.tilt * 0.5}deg)` }}
                 >
                   <div className="aspect-square overflow-hidden rounded-lg bg-stone-200/70 dark:bg-black/25">
                     {item.signedUrl ? (
@@ -412,16 +412,16 @@ export function DailyPage() {
 
       {/* 3 & 4. Map + Inside Jokes & Time Capsules */}
       <div className="grid gap-4 sm:grid-cols-2">
-        <Link className="block" to="/app/memories?tab=map">
-          <Card className="flex h-full flex-col justify-between gap-3 transition hover:border-accent/25">
+        <Link className="block min-w-0" to="/app/memories?tab=map">
+          <Card className="flex h-full min-w-0 flex-col justify-between gap-3 transition hover:border-accent/25">
             <div className="flex items-center justify-between gap-2">
-              <span className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100">
-                <MapPinned className="h-4 w-4 text-sage" /> Places on your map
+              <span className="flex min-w-0 items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100">
+                <MapPinned className="h-4 w-4 shrink-0 text-sage" /> <span className="truncate">Places on your map</span>
               </span>
-              <ArrowRight className="h-3.5 w-3.5 text-accent" />
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 text-accent" />
             </div>
             <WorldMap compact places={places} preview />
-            <p className="text-xs text-muted">
+            <p className="truncate text-xs text-muted">
               {places.length > 0
                 ? `${places.length} ${places.length === 1 ? 'place' : 'places'} pinned • Latest: ${places[0].name}`
                 : 'Pin your cities, trips, and dream destinations.'}
@@ -429,21 +429,21 @@ export function DailyPage() {
           </Card>
         </Link>
 
-        <Link className="block" to="/app/memories?tab=vault">
-          <Card className="flex h-full flex-col justify-between gap-3 transition hover:border-accent/25">
+        <Link className="block min-w-0" to="/app/memories?tab=vault">
+          <Card className="flex h-full min-w-0 flex-col justify-between gap-3 transition hover:border-accent/25">
             <div className="flex items-center justify-between gap-2">
-              <span className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100">
-                <MessageCircleHeart className="h-4 w-4 text-terracotta" /> Jokes & capsules
+              <span className="flex min-w-0 items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100">
+                <MessageCircleHeart className="h-4 w-4 shrink-0 text-terracotta" /> <span className="truncate">Jokes & capsules</span>
               </span>
-              <ArrowRight className="h-3.5 w-3.5 text-accent" />
+              <ArrowRight className="h-3.5 w-3.5 shrink-0 text-accent" />
             </div>
 
             {dailyJoke ? (
-              <div className="rounded-2xl bg-black/[0.03] p-3.5 dark:bg-white/5">
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-sage">
+              <div className="min-w-0 rounded-2xl bg-black/[0.03] p-3.5 dark:bg-white/5">
+                <p className="truncate text-[11px] font-semibold uppercase tracking-wider text-sage">
                   {dailyJoke.context_tag || 'Inside joke'}
                 </p>
-                <p className="mt-1 line-clamp-2 font-display text-base leading-snug text-ink dark:text-warm-100">
+                <p className="mt-1 line-clamp-2 break-words font-display text-base leading-snug text-ink dark:text-warm-100">
                   “{dailyJoke.phrase}”
                 </p>
               </div>

@@ -278,7 +278,7 @@ export function WorldMap({
 
       {/* Distance Badge for Home Cities */}
       {homeDistanceKm !== null && (
-        <div className="pointer-events-none absolute bottom-2.5 left-2.5 rounded-full bg-card/90 px-3 py-1 text-[11px] font-semibold text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm dark:text-warm-100 dark:ring-white/10">
+        <div className="pointer-events-none absolute bottom-2.5 left-2.5 max-w-[calc(100%-1.25rem)] truncate rounded-full bg-card/90 px-3 py-1 text-[11px] font-semibold text-ink shadow-sm ring-1 ring-black/5 backdrop-blur-sm dark:text-warm-100 dark:ring-white/10">
           {homeDistanceKm.toLocaleString()} km apart — one heart ♡
         </div>
       )}

@@ -304,11 +304,11 @@ export function PolaroidWallSection({
           )}
         </Card>
       ) : (
-        <div className="grid grid-cols-2 gap-4 px-1 py-2">
+        <div className="grid grid-cols-2 gap-3 px-0.5 py-2 sm:gap-4 sm:px-1">
           {visiblePolaroids.map((item) => (
             <motion.article
               animate={{ opacity: 1, y: 0, rotate: item.tilt }}
-              className="group relative cursor-pointer rounded-2xl bg-[#fffef9] p-2.5 pb-4 shadow-cozy ring-1 ring-black/5 dark:bg-[#433a45] dark:ring-white/10"
+              className="group relative min-w-0 cursor-pointer rounded-2xl bg-[#fffef9] p-2 pb-3.5 shadow-cozy ring-1 ring-black/5 dark:bg-[#433a45] dark:ring-white/10 sm:p-2.5 sm:pb-4"
               initial={{ opacity: 0, y: 12, rotate: item.tilt }}
               key={item.id}
               onClick={() => {
@@ -410,7 +410,7 @@ export function PolaroidWallSection({
             value={caption}
           />
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Input
               label="Date taken"
               onChange={(event) => setTakenOn(event.target.value)}
@@ -505,7 +505,7 @@ export function PolaroidWallSection({
                   onChange={(event) => setEditCaption(event.target.value)}
                   value={editCaption}
                 />
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <Input
                     label="Date taken"
                     onChange={(event) => setEditTakenOn(event.target.value)}

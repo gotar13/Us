@@ -365,7 +365,7 @@ export function CountdownsSection({
 
         {reunionParts && !reunionParts.isPast ? (
           <>
-            <div className="mt-4 grid grid-cols-4 gap-2 text-center">
+            <div className="mt-4 grid grid-cols-4 gap-1.5 text-center sm:gap-2">
               {[
                 { value: reunionParts.days, label: 'Days' },
                 { value: reunionParts.hours, label: 'Hours' },
@@ -373,13 +373,13 @@ export function CountdownsSection({
                 { value: reunionParts.seconds, label: 'Secs' },
               ].map((unit) => (
                 <div
-                  className="rounded-2xl bg-card/85 px-2 py-3 ring-1 ring-black/5 dark:bg-white/5 dark:ring-white/10"
+                  className="min-w-0 rounded-2xl bg-card/85 px-1 py-2.5 ring-1 ring-black/5 dark:bg-white/5 dark:ring-white/10 sm:px-2 sm:py-3"
                   key={unit.label}
                 >
-                  <p className="font-display text-2xl font-semibold tabular-nums text-ink dark:text-warm-100">
+                  <p className="truncate font-display text-xl font-semibold tabular-nums text-ink dark:text-warm-100 sm:text-2xl">
                     {String(unit.value).padStart(2, '0')}
                   </p>
-                  <p className="mt-0.5 text-[11px] font-medium uppercase tracking-wider text-muted">{unit.label}</p>
+                  <p className="mt-0.5 text-[10px] font-medium uppercase tracking-wider text-muted sm:text-[11px]">{unit.label}</p>
                 </div>
               ))}
             </div>
@@ -433,18 +433,18 @@ export function CountdownsSection({
             )}
           </div>
         </div>
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex w-full shrink-0 items-center gap-2 sm:w-auto">
           {couple.anniversary_date && (
             <button
               aria-label="Add anniversary to calendar"
-              className="grid h-12 w-12 place-items-center rounded-2xl bg-black/[0.04] text-muted transition hover:text-ink dark:bg-white/10 dark:hover:text-warm-100"
+              className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-black/[0.04] text-muted transition hover:text-ink dark:bg-white/10 dark:hover:text-warm-100"
               onClick={() => setCalendarEvent(makeAnniversaryEvent(couple))}
               type="button"
             >
               <CalendarPlus className="h-4 w-4" />
             </button>
           )}
-          <Button onClick={openAnniversaryModal} type="button" variant="secondary">
+          <Button className="flex-1 sm:flex-initial" onClick={openAnniversaryModal} type="button" variant="secondary">
             {couple.anniversary_date ? 'Edit date' : 'Set date'}
           </Button>
         </div>
@@ -474,7 +474,7 @@ export function CountdownsSection({
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <Button
             className="min-h-10 px-3.5 py-2 text-xs"
             onClick={() => setSyncOpen(true)}
@@ -533,7 +533,7 @@ export function CountdownsSection({
                   </span>
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
-                      <h4 className="font-semibold text-ink dark:text-warm-100">{item.title}</h4>
+                      <h4 className="break-words font-semibold text-ink dark:text-warm-100">{item.title}</h4>
                       <span
                         className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
                           rel.isToday
@@ -562,14 +562,14 @@ export function CountdownsSection({
                       <span>By {formatAuthor(item.created_by, userId, partnerName)}</span>
                     </p>
                     {item.note && (
-                      <p className="mt-2 text-sm leading-5 text-ink/85 dark:text-warm-100/85">{item.note}</p>
+                      <p className="mt-2 break-words text-sm leading-5 text-ink/85 dark:text-warm-100/85">{item.note}</p>
                     )}
                   </div>
                 </div>
-                <div className="flex shrink-0 items-center gap-1">
+                <div className="flex shrink-0 items-center gap-0.5 sm:gap-1">
                   <button
                     aria-label={`Add ${item.title} to calendar`}
-                    className="rounded-full p-2 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100"
+                    className="rounded-full p-1.5 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100 sm:p-2"
                     onClick={() => setCalendarEvent(makeMilestoneEvent(item))}
                     type="button"
                   >
@@ -577,7 +577,7 @@ export function CountdownsSection({
                   </button>
                   <button
                     aria-label={`Edit ${item.title}`}
-                    className="rounded-full p-2 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100"
+                    className="rounded-full p-1.5 text-muted transition hover:bg-black/5 hover:text-ink dark:hover:bg-white/10 dark:hover:text-warm-100 sm:p-2"
                     onClick={() => openEditModal(item)}
                     type="button"
                   >
@@ -585,7 +585,7 @@ export function CountdownsSection({
                   </button>
                   <button
                     aria-label={`Delete ${item.title}`}
-                    className="rounded-full p-2 text-muted transition hover:bg-red-500/10 hover:text-red-700 dark:hover:text-red-300"
+                    className="rounded-full p-1.5 text-muted transition hover:bg-red-500/10 hover:text-red-700 dark:hover:text-red-300 sm:p-2"
                     onClick={() => setDeletingMilestone(item)}
                     type="button"
                   >
@@ -680,7 +680,7 @@ export function CountdownsSection({
             value={title}
           />
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <Input
               label="Date"
               onChange={(event) => setDateValue(event.target.value)}

@@ -98,8 +98,8 @@ export function InviteCodeCard() {
       {coupleData?.couple && !switchingToCode ? (
         <div className="rounded-2xl bg-app p-4">
           <p className="text-sm font-medium text-muted">Your invite code</p>
-          <div className="mt-2 flex items-center justify-between gap-3">
-            <p className="font-mono text-3xl font-bold tracking-[0.2em] text-ink dark:text-warm-100">{coupleData.couple.invite_code}</p>
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
+            <p className="min-w-0 break-all font-mono text-2xl font-bold tracking-[0.16em] text-ink dark:text-warm-100 sm:text-3xl sm:tracking-[0.2em]">{coupleData.couple.invite_code}</p>
             <Button aria-label="Copy invite code" className="shrink-0 px-4" onClick={copyCode} type="button" variant="secondary">
               {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
               <span className="sr-only sm:not-sr-only">{copied ? 'Copied' : 'Copy'}</span>

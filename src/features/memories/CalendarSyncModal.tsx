@@ -131,9 +131,9 @@ export function CalendarSyncModal({
                 </p>
               )}
 
-              <div className="space-y-1.5 pt-1">
+              <div className="min-w-0 space-y-1.5 pt-1">
                 <p className="text-[11px] font-medium text-muted">Private feed URL (keep between the two of you)</p>
-                <div className="flex items-center gap-2">
+                <div className="flex min-w-0 items-center gap-2">
                   <input
                     aria-label="Private calendar feed URL"
                     className="min-w-0 flex-1 rounded-xl border border-stone-200 bg-card px-3 py-2 text-xs text-muted outline-none dark:border-white/10"

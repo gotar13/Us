@@ -66,8 +66,8 @@ export function PendingRequests() {
         {incoming.map((request) => (
           <li className="rounded-2xl bg-app p-4" key={request.id}>
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-accent"><ArrowDownLeft className="h-4 w-4" /> Incoming</div>
-            <p className="mt-2 font-semibold text-ink dark:text-warm-100">{request.sender_display_name} <span className="font-normal text-muted">@{request.sender_username}</span></p>
-            <div className="mt-3 flex gap-2">
+            <p className="mt-2 break-words font-semibold text-ink dark:text-warm-100">{request.sender_display_name} <span className="font-normal text-muted">@{request.sender_username}</span></p>
+            <div className="mt-3 flex flex-wrap gap-2">
               <Button className="flex-1 px-3" onClick={() => void respond(request, 'accept')} type="button"><Check className="h-4 w-4" /> Accept</Button>
               <Button className="px-3" onClick={() => void respond(request, 'decline')} type="button" variant="secondary"><X className="h-4 w-4" /> Decline</Button>
             </div>
