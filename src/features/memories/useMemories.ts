@@ -55,6 +55,17 @@ export function usePolaroids(coupleId: string | undefined) {
             urlMap.set(item.path, item.signedUrl)
           }
         }
+      } else {
+        await Promise.all(
+          paths.map(async (path) => {
+            const { data: single } = await supabase.storage
+              .from(MEMORIES_BUCKET)
+              .createSignedUrl(path, 3600)
+            if (single?.signedUrl) {
+              urlMap.set(path, single.signedUrl)
+            }
+          }),
+        )
       }
 
       return data.map((row) => ({

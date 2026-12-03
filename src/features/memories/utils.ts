@@ -202,7 +202,7 @@ export function greatCircleArcPath(lat1: number, lng1: number, lat2: number, lng
 }
 
 export async function compressImageForPolaroid(file: File, maxDimension = 1400, quality = 0.86): Promise<Blob> {
-  if (!file.type.startsWith('image/')) {
+  if (file.type && !file.type.startsWith('image/')) {
     throw new Error('Please choose an image file.')
   }
 

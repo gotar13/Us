@@ -79,6 +79,7 @@ export function PolaroidWallSection({
 
   function openAddModal() {
     if (previewUrl) URL.revokeObjectURL(previewUrl)
+    if (fileInputRef.current) fileInputRef.current.value = ''
     setFile(null)
     setPreviewUrl(null)
     setCaption('')
@@ -91,7 +92,7 @@ export function PolaroidWallSection({
   function handleFileChange(event: ChangeEvent<HTMLInputElement>) {
     const picked = event.target.files?.[0]
     if (!picked) return
-    if (!picked.type.startsWith('image/')) {
+    if (picked.type && !picked.type.startsWith('image/')) {
       showToast('Please pick a photo (JPG, PNG, WebP, or HEIC).', 'error')
       return
     }
@@ -145,6 +146,7 @@ export function PolaroidWallSection({
       if (insertError) throw insertError
 
       await queryClient.invalidateQueries({ queryKey: ['polaroids', coupleId] })
+      await queryClient.refetchQueries({ queryKey: ['polaroids', coupleId] })
       showToast('Pinned to your Polaroid wall.')
       setAddOpen(false)
     } catch (err) {
@@ -290,14 +292,14 @@ export function PolaroidWallSection({
         <div className="grid grid-cols-2 gap-4 px-1 py-2">
           {visiblePolaroids.map((item) => (
             <motion.article
+              animate={{ opacity: 1, y: 0, rotate: item.tilt }}
               className="group relative cursor-pointer rounded-2xl bg-[#fffef9] p-2.5 pb-4 shadow-cozy ring-1 ring-black/5 dark:bg-[#433a45] dark:ring-white/10"
-              initial={{ opacity: 0, y: 12 }}
+              initial={{ opacity: 0, y: 12, rotate: item.tilt }}
               key={item.id}
               onClick={() => {
                 setEditingDetails(false)
                 setSelectedId(item.id)
               }}
-              style={{ rotate: `${item.tilt}deg` }}
               transition={{ type: 'spring', stiffness: 280, damping: 22 }}
               whileHover={{ rotate: 0, scale: 1.02, zIndex: 10 }}
               whileTap={{ scale: 0.98 }}
