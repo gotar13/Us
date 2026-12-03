@@ -34,7 +34,7 @@
 
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--app-bg); }
-button, input { font: inherit; }
+button, input, textarea, select { font: inherit; }
 button { -webkit-tap-highlight-color: transparent; }
 ::selection { background: rgb(189 112 93 / 20%); }
 .font-display { font-family: Georgia, "Times New Roman", serif; }

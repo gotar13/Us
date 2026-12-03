@@ -5,6 +5,13 @@ import { Input } from '../../components/ui/Input'
 import { AuthCard } from './LoginPage'
 import { getSupabaseClient } from '../../lib/supabase'
 
+function signupErrorMessage(error: unknown) {
+  if (error instanceof Error && /signups not allowed/i.test(error.message)) {
+    return 'New accounts are disabled in Supabase. Enable “Allow new users to sign up” under Authentication settings. To skip confirmation emails, turn off “Confirm email” instead; keep Email sign-in enabled.'
+  }
+  return error instanceof Error ? error.message : 'Unable to create your account. Please try again.'
+}
+
 export function SignupPage() {
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -45,7 +52,7 @@ export function SignupPage() {
         window.location.assign('/setup')
       }
     } catch (signupError) {
-      setError(signupError instanceof Error ? signupError.message : 'Unable to create your account. Please try again.')
+      setError(signupErrorMessage(signupError))
     } finally {
       setBusy(false)
     }

@@ -27,7 +27,7 @@ export function Modal({ title, open, onClose, children }: ModalProps) {
         if (event.target === event.currentTarget) onClose()
       }}
     >
-      <section aria-labelledby="modal-title" aria-modal="true" className="w-full max-w-md rounded-3xl bg-card p-6 shadow-2xl" role="dialog">
+      <section aria-labelledby="modal-title" aria-modal="true" className="max-h-[88dvh] w-full max-w-md overflow-y-auto rounded-3xl bg-card p-6 shadow-2xl" role="dialog">
         <div className="mb-4 flex items-center justify-between gap-4">
           <h2 className="font-display text-xl font-semibold text-ink dark:text-warm-100" id="modal-title">{title}</h2>
           <button aria-label="Close dialog" className="rounded-full p-2 text-muted hover:bg-black/5" onClick={onClose} type="button">

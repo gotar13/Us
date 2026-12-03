@@ -3,9 +3,14 @@
 ## 1. Supabase
 
 1. Create a Supabase project and open **SQL Editor**.
-2. On a new project, run [`supabase/migrations/001_initial_schema.sql`](./supabase/migrations/001_initial_schema.sql), then [`supabase/migrations/002_cancel_empty_invite.sql`](./supabase/migrations/002_cancel_empty_invite.sql). If migration 001 is already installed, run only migration 002.
-   They create the tables, signup profile trigger, pairing/search RPCs, RLS policies, and add `pings` and `partner_requests` to the Realtime publication. The second migration lets you safely replace an unused invite; it refuses if another person has joined.
-3. In **Database → Publications**, confirm `pings` and `partner_requests` are enabled under `supabase_realtime`.
+2. On a new project, run the SQL migrations in order inside **SQL Editor**:
+   - [`supabase/migrations/001_initial_schema.sql`](./supabase/migrations/001_initial_schema.sql)
+   - [`supabase/migrations/002_cancel_empty_invite.sql`](./supabase/migrations/002_cancel_empty_invite.sql)
+   - [`supabase/migrations/003_backfill_missing_profiles.sql`](./supabase/migrations/003_backfill_missing_profiles.sql)
+   - [`supabase/migrations/004_memories.sql`](./supabase/migrations/004_memories.sql)
+
+   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for countdowns/milestones, Polaroid wall, places map, inside jokes, and time capsules).
+3. In **Database → Publications**, confirm `pings`, `partner_requests`, `couples`, `milestones`, `polaroids`, `memory_places`, `inside_jokes`, and `time_capsules` are enabled under `supabase_realtime`.
 4. In **Authentication → URL Configuration**, set the Site URL to your Vercel domain. Add these Redirect URLs:
    - `https://your-domain.example/setup`
    - `https://your-domain.example/reset-password`

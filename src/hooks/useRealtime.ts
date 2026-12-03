@@ -1,7 +1,15 @@
 import { useEffect } from 'react'
 import { getSupabaseClient, isSupabaseConfigured } from '../lib/supabase'
 
-type RealtimeTable = 'pings' | 'partner_requests'
+type RealtimeTable =
+  | 'pings'
+  | 'partner_requests'
+  | 'couples'
+  | 'milestones'
+  | 'polaroids'
+  | 'memory_places'
+  | 'inside_jokes'
+  | 'time_capsules'
 export interface RealtimeChange {
   eventType: string
   new: Record<string, unknown>

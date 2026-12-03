@@ -3,6 +3,9 @@ export type Json = string | number | boolean | null | { [key: string]: Json | un
 export type SupportMode = 'vent' | 'solve' | 'distract' | 'none'
 export type PartnerRequestStatus = 'pending' | 'accepted' | 'declined' | 'cancelled'
 export type PingType = 'thinking_of_you' | 'good_morning' | 'good_night'
+export type MilestoneKind = 'countdown' | 'milestone'
+export type MilestoneCategory = 'reunion' | 'anniversary' | 'trip' | 'first' | 'moment'
+export type PlaceStatus = 'visited' | 'dream' | 'home'
 
 export type Profile = {
   id: string
@@ -56,6 +59,68 @@ export type Ping = {
   created_at: string
 }
 
+export type Milestone = {
+  id: string
+  couple_id: string
+  created_by: string
+  title: string
+  target_date: string
+  kind: MilestoneKind
+  category: MilestoneCategory
+  note: string | null
+  is_recurring: boolean
+  created_at: string
+}
+
+export type Polaroid = {
+  id: string
+  couple_id: string
+  created_by: string
+  storage_path: string
+  caption: string
+  taken_on: string | null
+  location_label: string | null
+  tilt: number
+  is_favorite: boolean
+  created_at: string
+}
+
+export type MemoryPlace = {
+  id: string
+  couple_id: string
+  created_by: string
+  name: string
+  city_country: string | null
+  latitude: number
+  longitude: number
+  status: PlaceStatus
+  visited_on: string | null
+  story: string | null
+  created_at: string
+}
+
+export type InsideJoke = {
+  id: string
+  couple_id: string
+  created_by: string
+  phrase: string
+  backstory: string | null
+  context_tag: string | null
+  happened_on: string | null
+  created_at: string
+}
+
+export type TimeCapsule = {
+  id: string
+  couple_id: string
+  created_by: string
+  title: string
+  message: string
+  unlock_at: string
+  opened_at: string | null
+  created_at: string
+}
+
 export interface Database {
   public: {
     Tables: {
@@ -83,6 +148,36 @@ export interface Database {
         Update: Partial<Database['public']['Tables']['pings']['Insert']>
         Relationships: []
       }
+      milestones: {
+        Row: Milestone
+        Insert: { id?: string; couple_id: string; created_by: string; title: string; target_date: string; kind?: MilestoneKind; category?: MilestoneCategory; note?: string | null; is_recurring?: boolean; created_at?: string }
+        Update: Partial<Database['public']['Tables']['milestones']['Insert']>
+        Relationships: []
+      }
+      polaroids: {
+        Row: Polaroid
+        Insert: { id?: string; couple_id: string; created_by: string; storage_path: string; caption?: string; taken_on?: string | null; location_label?: string | null; tilt?: number; is_favorite?: boolean; created_at?: string }
+        Update: Partial<Database['public']['Tables']['polaroids']['Insert']>
+        Relationships: []
+      }
+      memory_places: {
+        Row: MemoryPlace
+        Insert: { id?: string; couple_id: string; created_by: string; name: string; city_country?: string | null; latitude: number; longitude: number; status?: PlaceStatus; visited_on?: string | null; story?: string | null; created_at?: string }
+        Update: Partial<Database['public']['Tables']['memory_places']['Insert']>
+        Relationships: []
+      }
+      inside_jokes: {
+        Row: InsideJoke
+        Insert: { id?: string; couple_id: string; created_by: string; phrase: string; backstory?: string | null; context_tag?: string | null; happened_on?: string | null; created_at?: string }
+        Update: Partial<Database['public']['Tables']['inside_jokes']['Insert']>
+        Relationships: []
+      }
+      time_capsules: {
+        Row: TimeCapsule
+        Insert: { id?: string; couple_id: string; created_by: string; title: string; message: string; unlock_at: string; opened_at?: string | null; created_at?: string }
+        Update: Partial<Database['public']['Tables']['time_capsules']['Insert']>
+        Relationships: []
+      }
       keep_alive: {
         Row: { id: number; pinged_at: string }
         Insert: { id?: never; pinged_at?: string }
@@ -98,6 +193,7 @@ export interface Database {
       current_user_couple_id: { Args: {}; Returns: string | null }
       join_couple_by_code: { Args: { code: string }; Returns: string }
       list_partner_requests: { Args: {}; Returns: PartnerRequestWithProfiles[] }
+      open_time_capsule: { Args: { capsule_id: string }; Returns: TimeCapsule }
       search_profiles: { Args: { search_term: string }; Returns: Array<Pick<Profile, 'id' | 'username' | 'display_name' | 'avatar_url'>> }
       send_partner_request: { Args: { receiver_id: string }; Returns: string }
       unpair_couple: { Args: {}; Returns: undefined }
@@ -106,6 +202,9 @@ export interface Database {
       support_mode: SupportMode
       partner_request_status: PartnerRequestStatus
       ping_type: PingType
+      milestone_kind: MilestoneKind
+      milestone_category: MilestoneCategory
+      place_status: PlaceStatus
     }
     CompositeTypes: Record<string, never>
   }
