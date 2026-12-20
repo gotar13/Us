@@ -136,7 +136,13 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
   const supabaseUrl = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY
   const cleanKey = (v: string | undefined) =>
-    (v ?? '').trim().replace(/^['"`]+|['"`]+$/g, '').replace(/\s+/g, '')
+    (v ?? '')
+      .trim()
+      .replace(/^['"`]+|['"`]+$/g, '')
+      .replace(/\s+/g, '')
+      .replace(/\+/g, '-')
+      .replace(/\//g, '_')
+      .replace(/=+$/g, '')
   const vapidPublicKey = cleanKey(process.env.VAPID_PUBLIC_KEY || process.env.VITE_VAPID_PUBLIC_KEY)
   const vapidPrivateKey = cleanKey(process.env.VAPID_PRIVATE_KEY)
   const vapidSubject = process.env.VAPID_SUBJECT || 'mailto:hello@us-couples.app'

@@ -110,7 +110,13 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
   const anonKey = process.env.SUPABASE_ANON_KEY || process.env.VITE_SUPABASE_ANON_KEY
   const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY
   const cleanKey = (v: string | undefined) =>
-    (v ?? '').trim().replace(/^['"`]+|['"`]+$/g, '').replace(/\s+/g, '')
+    (v ?? '')
+      .trim()
+      .replace(/^['"`]+|['"`]+$/g, '')
+      .replace(/\s+/g, '')
+      .replace(/\+/g, '-')
+      .replace(/\//g, '_')
+      .replace(/=+$/g, '')
   const vapidPublicKey = cleanKey(process.env.VAPID_PUBLIC_KEY || process.env.VITE_VAPID_PUBLIC_KEY)
   const vapidPrivateKey = cleanKey(process.env.VAPID_PRIVATE_KEY)
   const vapidSubject = process.env.VAPID_SUBJECT || 'mailto:hello@us-couples.app'
@@ -131,19 +137,33 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
   }
 
   // Verify the caller's Supabase JWT
-  const userResp = await fetch(`${supabaseUrl.replace(/\/$/, '')}/auth/v1/user`, {
-    headers: {
-      apikey: anonKey,
-      Authorization: `Bearer ${token}`,
-    },
-  })
+  let userResp: Response
+  try {
+    userResp = await fetch(`${supabaseUrl.replace(/\/$/, '')}/auth/v1/user`, {
+      headers: {
+        apikey: anonKey,
+        Authorization: `Bearer ${token}`,
+      },
+    })
+  } catch (err) {
+    res.status(502).json({
+      error: `Could not verify session with Supabase: ${err instanceof Error ? err.message : 'request failed'}`,
+    })
+    return
+  }
 
   if (!userResp.ok) {
     res.status(401).json({ error: 'Invalid session' })
     return
   }
 
-  const callerAuth = (await userResp.json()) as { id?: string }
+  let callerAuth: { id?: string }
+  try {
+    callerAuth = (await userResp.json()) as { id?: string }
+  } catch {
+    res.status(502).json({ error: 'Supabase returned an invalid session response' })
+    return
+  }
   const callerId = callerAuth.id
   if (!callerId) {
     res.status(401).json({ error: 'User not found' })
@@ -251,6 +271,7 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
 
     let sent = 0
     const staleIds: string[] = []
+    const deliveryErrors: string[] = []
 
     await Promise.all(
       subscriptions.map(async (sub) => {
@@ -268,6 +289,15 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
           const pushErr = err as WebPushError
           if (pushErr.statusCode === 404 || pushErr.statusCode === 410) {
             staleIds.push(sub.id)
+          } else {
+            const detail = pushErr.body?.slice(0, 200)
+            deliveryErrors.push(
+              pushErr.statusCode
+                ? `Push service returned ${pushErr.statusCode}${detail ? `: ${detail}` : ''}`
+                : err instanceof Error
+                  ? err.message
+                  : 'Unknown push delivery error',
+            )
           }
         }
       }),
@@ -281,6 +311,11 @@ export default async function handler(req: VercelRequestLike, res: VercelRespons
         `push_subscriptions?id=in.(${idFilter})`,
         { method: 'DELETE' },
       )
+    }
+
+    if (sent === 0 && deliveryErrors.length > 0) {
+      res.status(502).json({ error: deliveryErrors[0], sent, pruned: staleIds.length })
+      return
     }
 
     res.status(200).json({ sent, pruned: staleIds.length })
