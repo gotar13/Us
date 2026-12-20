@@ -23,6 +23,7 @@ export const WATCH_GENRES: string[] = Array.from(
 ).sort()
 
 const tmdbKey = (import.meta.env.VITE_TMDB_API_KEY as string | undefined)?.trim()
+const tmdbUsesReadAccessToken = Boolean(tmdbKey && tmdbKey.split('.').length === 3)
 export const isTmdbConfigured = Boolean(tmdbKey)
 
 const posterCache = new Map<string, string | null>()
@@ -33,21 +34,50 @@ export async function fetchOptionalTmdbPoster(item: WatchCatalogItem): Promise<s
   if (cached !== undefined) return cached
 
   const endpoint = item.type === 'Series' ? 'tv' : 'movie'
-  const yearParam =
-    endpoint === 'movie' ? `&year=${item.year}` : `&first_air_date_year=${item.year}`
+  const searchParams = new URLSearchParams({
+    query: item.title,
+    ...(endpoint === 'movie'
+      ? { year: String(item.year) }
+      : { first_air_date_year: String(item.year) }),
+    ...(!tmdbUsesReadAccessToken ? { api_key: tmdbKey } : {}),
+  })
 
   try {
     const res = await fetch(
-      `https://api.themoviedb.org/3/search/${endpoint}?api_key=${encodeURIComponent(tmdbKey)}&query=${encodeURIComponent(item.title)}${yearParam}`,
+      `https://api.themoviedb.org/3/search/${endpoint}?${searchParams.toString()}`,
+      {
+        headers: tmdbUsesReadAccessToken
+          ? { Authorization: `Bearer ${tmdbKey}`, Accept: 'application/json' }
+          : { Accept: 'application/json' },
+      },
     )
     if (!res.ok) {
       posterCache.set(item.id, null)
       return null
     }
     const json = (await res.json()) as {
-      results?: Array<{ poster_path?: string | null }>
+      results?: Array<{
+        title?: string
+        name?: string
+        release_date?: string
+        first_air_date?: string
+        poster_path?: string | null
+      }>
     }
-    const path = json.results?.[0]?.poster_path
+    const normalizeTitle = (title: string) =>
+      title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
+    const expectedTitle = normalizeTitle(item.title)
+    const matchingResult = json.results?.find((result) => {
+      const resultTitle = endpoint === 'movie' ? result.title : result.name
+      const releaseDate = endpoint === 'movie' ? result.release_date : result.first_air_date
+      return (
+        Boolean(result.poster_path) &&
+        normalizeTitle(resultTitle ?? '') === expectedTitle &&
+        releaseDate?.startsWith(String(item.year))
+      )
+    })
+    const resultWithPoster = matchingResult ?? json.results?.find((result) => result.poster_path)
+    const path = resultWithPoster?.poster_path
     const url = path ? `https://image.tmdb.org/t/p/w500${path}` : null
     posterCache.set(item.id, url)
     return url
