@@ -688,6 +688,17 @@ export function WatchPartyPage() {
           </span>
         </div>
 
+        {!isTmdbConfigured && (
+          <p className="mt-3 rounded-xl bg-card/80 px-3.5 py-3 text-xs leading-5 text-muted">
+            Want movie and series posters? Add{' '}
+            <code className="rounded bg-black/5 px-1 py-0.5 font-semibold text-ink dark:bg-white/10 dark:text-warm-100">
+              VITE_TMDB_API_KEY
+            </code>{' '}
+            to your Vercel environment variables, then redeploy. Without it, titles show gradient
+            artwork instead.
+          </p>
+        )}
+
         {/* Mode Tabs */}
         <div className="mt-4 grid grid-cols-2 gap-2 rounded-2xl bg-black/[0.04] p-1 dark:bg-white/[0.06]">
           <button

@@ -61,9 +61,10 @@
    ```dotenv
    VITE_SUPABASE_URL=https://your-project.supabase.co
    VITE_SUPABASE_ANON_KEY=your-anon-key
+   VITE_TMDB_API_KEY=your-tmdb-api-key
    ```
 
-   For older projects, `VITE_SUPABASE_ANON_KEY` is also supported. Use only a publishable/anon key in the frontend; never use the service-role key.
+   `VITE_TMDB_API_KEY` is optional and enables movie and series posters in the Watch-Party Matcher. Get a TMDB API key from [your TMDB account settings](https://www.themoviedb.org/settings/api). For older projects, `VITE_SUPABASE_ANON_KEY` is also supported. Use only a publishable/anon key in the frontend; never use the service-role key.
 7. In **Authentication → Providers**, ensure Email is enabled. If email confirmation is on, complete signup through the confirmation link. For reliable public signups, configure a custom SMTP provider in **Project Settings → Authentication → SMTP Settings**; Supabase’s default mailer is rate-limited.
 
 ## 2. Run locally
@@ -84,6 +85,7 @@ npm run dev
 2. Import the repository in Vercel and set these environment variables:
    - `VITE_SUPABASE_URL` — your Supabase project URL
    - `VITE_SUPABASE_ANON_KEY` — your Supabase publishable/anon key
+   - `VITE_TMDB_API_KEY` — optional TMDB API key for Watch-Party Matcher posters
    - `VITE_VAPID_PUBLIC_KEY` — the generated VAPID public key (also add this to your local `.env`)
    - `VAPID_PRIVATE_KEY` — the generated VAPID private key (server-only)
    - `VAPID_SUBJECT` — e.g. `mailto:you@example.com` (server-only)
