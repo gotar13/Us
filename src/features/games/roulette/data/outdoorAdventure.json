@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "rl-oa-001",
+    "text": "Pack a thermos of hot chocolate and drive out past city lights to stargaze on a hood blanket.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-002",
+    "text": "Wake up thirty minutes before dawn to watch sunrise from the highest hill or bridge nearby with bakery pastries.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-003",
+    "text": "Rent tandem bikes or cruisers and coast down a waterfront or park path stopping for lemonade.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-004",
+    "text": "Go on a \"penny walk\": flip a coin at every single intersection for thirty minutes (heads = left, tails = right).",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-005",
+    "text": "Visit a botanical garden conservatory on a chilly afternoon to wander humid tropical fern rooms.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-006",
+    "text": "Pack baguette, brie, and grapes for a golden-hour park picnic beneath the biggest oak tree you spot.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-007",
+    "text": "Rent a kayak, canoe, or pedal-boat for an hour on calm lake or river water.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-008",
+    "text": "Take a day-trip regional train to a small town one hour away with zero itinerary except wandering Main Street.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-009",
+    "text": "Go thrifting or flea-market treasure hunting with $10 each to find the best quirky gift for the other.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-010",
+    "text": "Hike a scenic forest loop trail and snap one close-up macro photo of moss, bark, or wildflowers.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-011",
+    "text": "Play miniature golf keeping score strictly by style points and lucky bank-shots.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-012",
+    "text": "Walk through an historic neighborhood at dusk admiring lit bay windows and picking your dream porch.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-013",
+    "text": "Visit a drive-in movie theater (or park facing a scenic overlook with a tablet movie and blankets in the trunk).",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-014",
+    "text": "Fly a kite on a breezy hilltop or open beach taking turns unspooling the string.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-015",
+    "text": "Explore a local used bookstore’s dusty upstairs aisles and buy a blind-date paperback for each other.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-016",
+    "text": "Go berry, apple, or peach picking at a nearby orchard according to the season.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-017",
+    "text": "Rent roller skates or ice skates and hold hands around the rink to retro rink music.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-018",
+    "text": "Walk shelter dogs or visit a cat café for an afternoon serotonin boost.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-019",
+    "text": "Find a hidden courtyard, pocket park, or public rooftop garden in your own city you’ve never visited.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-020",
+    "text": "Skip stones across calm water counting who hits four clean bounces first.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-021",
+    "text": "Visit an outdoor sculpture park and strike matching dramatic poses next to three abstract pieces.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-022",
+    "text": "Take an evening ferry or water-taxi ride purely for skyline reflections across dark water.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-023",
+    "text": "Go geocaching within two miles of home using GPS coordinates to hunt hidden micro-containers.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-024",
+    "text": "Play frisbee or catch with a tennis ball barefoot on park grass before sunset.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-025",
+    "text": "Visit a local planetarium dome show and sit reclined holding hands under projected galaxies.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-026",
+    "text": "Browse an outdoor antique market or estate sale guessing what mysterious brass tools were used for.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-027",
+    "text": "Do a neighborhood \"Little Free Library\" walk checking five wooden book boxes and leaving a paperback behind.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-028",
+    "text": "Climb an observation tower, lighthouse, or cathedral bell steps to look out over rooftops together.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-029",
+    "text": "Go bowling in retro rented shoes celebrating every accidental spare like a championship.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-030",
+    "text": "Pack sketchpads and sit on a museum bench or park fountain ledge drawing passersby.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-031",
+    "text": "Take a rainy walk sharing one oversized golf umbrella and jumping deliberately into one good puddle.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-032",
+    "text": "Visit an aquarium during quieter late-afternoon hours lingering in front of the glowing jellyfish tank.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-033",
+    "text": "Try an outdoor bouldering park or beginner indoor rock-climbing wall cheering each other up routes.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-034",
+    "text": "Rent electric scooters only to cruise a scenic park loop at sunset.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-035",
+    "text": "Do a \"photo scavenger hunt\" downtown: spot a red door, a sleeping cat, neon script, and vintage signage.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-036",
+    "text": "Sit on airport observation bleachers or a hill near runways watching planes lift off toward faraway cities.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-037",
+    "text": "Walk along a beach or lakeshore hunting smooth sea glass and heart-shaped pebbles.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-038",
+    "text": "Attend a free outdoor summer concert, jazz-in-the-park night, or street busker corner.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-039",
+    "text": "Visit a historic conservatory greenhouse or butterfly pavilion where butterflies land on bright sleeves.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-040",
+    "text": "Play outdoor ping-pong or pickleball at public park courts.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-041",
+    "text": "Take disposable or film cameras on an afternoon walk—no peeking until the roll develops!",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-042",
+    "text": "Explore a university campus arboretum or cloister courtyard on a quiet Sunday morning.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-043",
+    "text": "Go night-market wandering sampling skewers and listening to live acoustic street music.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-044",
+    "text": "Try stand-up paddleboarding on glassy morning water.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-045",
+    "text": "Do an architecture audio-walk in your own city learning secrets behind buildings you pass daily.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-046",
+    "text": "Visit a local pottery studio, glassblowing workshop, or artisan open-studio weekend.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-047",
+    "text": "Build a small driftwood shelter or sandcastle village complete with shell bridges.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-048",
+    "text": "Take a scenic autumn foliage drive with windows cracked, warm sweaters, and folk playlists.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-049",
+    "text": "Feed ducks thawed green peas (healthier than bread!) along a quiet canal path.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-050",
+    "text": "Play arcade games—air hockey, skee-ball, and cooperative basketball hoops—trading tickets for a tiny prize.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-051",
+    "text": "Walk end-to-end across a famous bridge at sunset and walk back once city lights flicker on.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-052",
+    "text": "Visit a community garden or lavender farm breathing in warm herb air.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-053",
+    "text": "Try archery or driving-range golf buckets with zero pressure on form.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-054",
+    "text": "Camp overnight in a tent (or backyard tent!) waking up to zipper-door morning dew and camp-stove coffee.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-055",
+    "text": "Go snowshoeing, sledding on plastic saucers, or building a snowman wearing your scarf.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-056",
+    "text": "Wander a museum wing you usually skip—ancient coins, musical instruments, or decorative textiles.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-057",
+    "text": "Sit at an outdoor sidewalk café people-watching and inventing gentle backstories for dogs trotting past.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-058",
+    "text": "Do a coastal cliff walk or river boardwalk loop packing trail mix and tangerine slices.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-059",
+    "text": "Visit a vintage vinyl record shop flipping crates to pick one $5 mystery sleeve cover each.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-060",
+    "text": "Play bocce ball, pétanque, or kubb on a flat stretch of park lawn.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-061",
+    "text": "Take a public bus or tram line to the very last stop just to see a corner of town you never visit.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-062",
+    "text": "Watch a meteor shower lying on sleeping bags in an open meadow.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-063",
+    "text": "Visit a Japanese tea garden or koi pond watching carp swirl under wooden bridges.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-064",
+    "text": "Go horseback trail riding or visit a friendly farm sanctuary to brush goats and donkeys.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-065",
+    "text": "Play hide-and-seek inside a massive multi-floor bookstore or IKEA showroom (polite walking rules!).",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-066",
+    "text": "Take a sunset sailboat cruise or harbor schooner ride.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-067",
+    "text": "Do a morning birdwatching walk with binoculars or the free Merlin Bird ID sound app.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-068",
+    "text": "Visit a historic train station or grand public library reading room just to admire the ceiling vaults.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-069",
+    "text": "Explore tide pools at low tide spotting hermit crabs, sea stars, and anemones without disturbing them.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-070",
+    "text": "Attend a local minor-league baseball or community sports match purely for ballpark snacks and crowd cheer.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-071",
+    "text": "Walk a labyrinth path at a park or garden walking slowly toward the center together.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-072",
+    "text": "Go fruit-stand hopping along country roads rating farmstand peaches or strawberries.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-073",
+    "text": "Play giant outdoor chess in a public square moving knee-high rooks as co-captains.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-074",
+    "text": "Visit an independent repertory movie palace for a 35mm matinee screening.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-075",
+    "text": "Take a ghost tour or historic lantern walk in an old quarter after dark.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-076",
+    "text": "Pack hammocks (or one double hammock) between park trees and sway in the shade for an hour.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-077",
+    "text": "Explore a covered market hall tasting local honey, bread, and pickles.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-078",
+    "text": "Walk a dog-friendly beach or park trail counting how many golden retrievers say hello.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-079",
+    "text": "Visit a waterfall trail after rainfall when mist hangs cool in the air.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-080",
+    "text": "Try outdoor sketching with watercolor travel pans sitting on a stone wall.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-081",
+    "text": "Go night-swimming in a heated outdoor pool or calm summer lake under stars.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-082",
+    "text": "Take a hot-air balloon festival morning trip to watch dozens of colorful envelopes inflate at dawn.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-083",
+    "text": "Explore a local botanical rose garden at peak bloom sniffing every named variety plaque.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-084",
+    "text": "Play tennis or badminton rallying cooperatively to hit a 30-shot streak.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-085",
+    "text": "Visit a science museum tinkering hands-on with pendulum, prism, and lightning exhibits.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-086",
+    "text": "Walk along canal locks watching narrowboats rise and gates swing open.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-087",
+    "text": "Do a \"sunrise bakery run\" arriving the exact minute warm baguettes or croissants hit the rack.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-088",
+    "text": "Explore a maze—corn maze in autumn or hedge maze in summer—without splitting up.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-089",
+    "text": "Take a cable car, funicular, or aerial tramway up a steep ridge for panoramic views.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-090",
+    "text": "Visit a local observatory public telescope night to see Saturn’s rings or lunar craters firsthand.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-091",
+    "text": "Walk a historic pier at sunset sharing warm churros or fish and chips.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-092",
+    "text": "Try disc golf through a wooded park course sharing one bright flying disc.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-093",
+    "text": "Browse a local plant nursery greenhouse picking out one tiny hardy succulent together.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-094",
+    "text": "Go rowboating on a city park pond taking turns at the oars.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-095",
+    "text": "Take a quiet cemetery heritage walk reading 19th-century inscriptions under ancient willow trees.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-096",
+    "text": "Attend an outdoor movie night in a park square bringing low lawn chairs and popcorn.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-097",
+    "text": "Do a bridge-to-bridge riverfront jog or brisk walk followed by iced lattes.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-098",
+    "text": "Explore a castle ruin, fort, or historic manor grounds imagining life three centuries ago.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-099",
+    "text": "Visit a weekend craft fair chatting with ceramicists and printmakers.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-100",
+    "text": "Go tubing down a lazy summer river tied together so your tubes don’t drift apart.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-101",
+    "text": "Walk through crisp fallen autumn leaves hunting the single most vibrant crimson maple leaf.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-102",
+    "text": "Visit a local lighthouse headland during dramatic windy waves wrapped in windbreakers.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-103",
+    "text": "Try an outdoor ropes course or zip-line canopy walk encouraging each other across bridges.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-104",
+    "text": "Spend an afternoon reading on a sunny museum lawn or library courtyard steps.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-105",
+    "text": "Do a \"murals and street art\" self-guided walk snapping portraits against bold painted walls.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-106",
+    "text": "Visit a holiday winter market sipping warm spice drinks under wooden-stall lights.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-107",
+    "text": "Take bicycles onto a ferry out to a car-free island for a slow afternoon pedal.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-108",
+    "text": "Watch fireflies blink across a damp June meadow at twilight.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-109",
+    "text": "Explore caves or caverns on a guided lantern walk beneath stalactites.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-110",
+    "text": "Go clamming, crabbing off a wooden dock, or tide-line shell collecting.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-111",
+    "text": "Visit a local ceramics or stationary shop picking out postcards to mail to future yourselves.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-112",
+    "text": "Walk a suspension footbridge swaying gently over a gorge or river.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-113",
+    "text": "Attend a community lantern parade, kite festival, or dragon-boat race.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-114",
+    "text": "Pack breakfast burritos in foil and eat them sitting on a tailgate overlooking morning mist.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-115",
+    "text": "Visit a quiet cloistered courtyard museum café for espresso away from street noise.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-116",
+    "text": "Take a Polaroid snapshot at the exact geographic spot where you had an early date.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-117",
+    "text": "Go cross-country skiing or winter woods walking followed by soup from a thermos.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-118",
+    "text": "Explore hidden stairways and pedestrian alleys climbing hilly neighborhoods.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-119",
+    "text": "Visit a butterfly meadow or wildflower reserve after spring rain.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-120",
+    "text": "Rent a convertible or roll all four car windows down cruising coastal or country curves to classic rock.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-121",
+    "text": "Play \"Follow That Dog\" (respectfully from half a block!) letting neighborhood dog walks pick your stroll turns.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-122",
+    "text": "Visit an open-air folk museum or heritage village watching blacksmiths and weavers at work.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-123",
+    "text": "Sit on breakwater rocks watching harbor tugboats and sailboats come home at dusk.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-124",
+    "text": "Try geocaching a multi-stage riddle cache in an urban park.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-125",
+    "text": "Go snorkeling in clear cove water pointing out colorful parrotfish or darting minnows.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-126",
+    "text": "Walk an old railway-to-greenway trail shaded by canopy trees.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-127",
+    "text": "Visit a local cheese dairy, cidery, or olive press for an outdoor tasting flight.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-128",
+    "text": "Watch full moonrise right at the horizon when the moon looks enormous and amber-gold.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-129",
+    "text": "Explore an architectural salvage warehouse admiring stained-glass windows and clawfoot tubs.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-130",
+    "text": "Play hopscotch drawn in sidewalk chalk outside your front walk.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-131",
+    "text": "Take a slow evening walk after fresh snow falls when every street sounds hushed.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-132",
+    "text": "Visit a bonsai collection at an arboretum marveling at miniature 100-year-old pines.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-133",
+    "text": "Go sandboarding or rolling down grassy park hills like eight-year-olds.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-134",
+    "text": "Pack binoculars to watch migrating geese or hawks along a ridge overlook.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-135",
+    "text": "Explore a Chinatown, Little Italy, or vibrant cultural district sampling bakery buns on foot.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-136",
+    "text": "Sit under cherry or magnolia trees in spring bloom with iced matcha.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-137",
+    "text": "Take a train one stop past your usual commute and walk home through unfamiliar side streets.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-138",
+    "text": "Visit a marine mammal rescue center or bird sanctuary.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-139",
+    "text": "Play shadow-tag under streetlamps on the walk back from dinner.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-140",
+    "text": "Go cherry-blossom or jacaranda avenue strolling at early morning before crowds wake.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-141",
+    "text": "Rent pedal-karts or surrey bikes with a striped fringe canopy roof for shameless tourist fun.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-142",
+    "text": "Explore a covered wooden bridge in the countryside and listen to creek water underneath.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-143",
+    "text": "Visit a weekend book fair under outdoor tents.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-144",
+    "text": "Walk barefoot across cool morning grass or wet shoreline sand together.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-145",
+    "text": "Watch harbor fireworks or distant summer lightning storms from an elevated park bench.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-146",
+    "text": "Visit a sunflower field maze in late summer.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-147",
+    "text": "Take an evening stroll strictly to rate neighborhood porch gardens and window boxes.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-148",
+    "text": "Go bouldering on lakeside rocks skipping flat pebbles between climbs.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-149",
+    "text": "Explore a historic university library courtyard and whisper secret notes across oak tables.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-150",
+    "text": "Pack watermelon wedges in a cooler bag for a hot afternoon riverside dip.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-151",
+    "text": "Visit a local windmill, watermill, or historic bridge.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-152",
+    "text": "Do a twilight bat-walk or owl-listening stroll along woodland edges.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-153",
+    "text": "Rent snow-tubes at a winter hill with conveyor lifts for effortless downhill laughs.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-154",
+    "text": "Walk to the farthest coffee shop within forty-five minutes on foot and take the bus back.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-155",
+    "text": "Explore a sculpture fountain plaza after dark when water jets are lit up.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-156",
+    "text": "Visit a local art-house outdoor courtyard screening under summer stars.",
+    "category": "Outdoor & Adventure",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-157",
+    "text": "Pack binoculars and identify three constellations without opening any phone screen.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-oa-158",
+    "text": "Take a spontaneous detour to a scenic overlook sign you normally drive right past.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-159",
+    "text": "Stroll arm-in-arm around a lake loop at blue hour right after sunset.",
+    "category": "Outdoor & Adventure",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-oa-160",
+    "text": "Drop a new pin onto your Us Places Map right while standing somewhere memorable together.",
+    "category": "Outdoor & Adventure",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  }
+]

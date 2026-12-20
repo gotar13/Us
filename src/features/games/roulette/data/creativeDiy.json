@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rl-cd-001",
+    "text": "Paint portraits of each other on mini canvases—no peeking until the grand 3-2-1 turnaround reveal!",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-002",
+    "text": "Sculpt air-dry clay trinket dishes, ring holders, or tiny desk monsters and paint them once dry.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-003",
+    "text": "Press wildflowers or autumn leaves inside heavy books with wax paper to frame two weeks later.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-004",
+    "text": "Write and record an original 60-second theme song for your relationship using kitchen percussion and phones.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-005",
+    "text": "Design custom postcards with watercolor washes and mail them to friends or each other.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-006",
+    "text": "Make a physical collage zine titled \"Our Year So Far\" from magazine clippings, receipts, and doodles.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-007",
+    "text": "Paint thrifted plain ceramic mugs or plant pots with porcelain paint pens.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-008",
+    "text": "Pour homemade soy candles in vintage teacups choosing a custom essential-oil scent blend.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-009",
+    "text": "Fold an armada of twenty origami cranes, frogs, and paper boats racing them across a sink.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-010",
+    "text": "Create a custom \"Couple Coat of Arms\" shield featuring your favorite snacks, mascot animals, and motto.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-011",
+    "text": "Do a \"Swap Canvas\" painting: switch canvases every five minutes so both paintings belong to both of you!",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-012",
+    "text": "Bind a tiny hand-stitched pocket notebook from folded cardstock and thread for travel notes.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-013",
+    "text": "Carve potato or eraser stamps to block-print custom wrapping paper or tote bags.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-014",
+    "text": "Shoot a dramatic 60-second silent noir movie trailer around the apartment edited on a phone.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-015",
+    "text": "Arrange a supermarket flower bouquet together into two boutique-worthy table arrangements.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-016",
+    "text": "Build a miniature terrarium inside a wide mason jar with pebbles, moss, and tiny figurines.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-017",
+    "text": "Draw a fictional fantasy map of \"The Continent of Us\" complete with Inside-Joke Mountains and Snack Bay.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-018",
+    "text": "Try cyanotype sun-printing on blue photosensitive paper using ferns, keys, and lace in sunlight.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-019",
+    "text": "Write a collaborative short fairy tale starring two characters loosely disguised as you.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-020",
+    "text": "Decorate plain canvas tote bags with fabric markers or iron-on patches.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-021",
+    "text": "Learn simple macramé knots to weave a hanging plant holder for a sunny window.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-022",
+    "text": "Create blackout poetry using a newspaper page and black marker uncovering hidden romantic lines.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-023",
+    "text": "Build a Rube Goldberg chain-reaction machine across the table that drops a tea bag into a mug.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-024",
+    "text": "Design custom vinyl-style album cover art for your shared couple playlist.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-025",
+    "text": "Try blind-contour drawing: draw your partner in one continuous unbroken pen line without looking at paper.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-026",
+    "text": "Make beaded friendship bracelets or keychains encoding initials in Morse code beads.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-027",
+    "text": "Paint smooth river stones as tiny ladybugs, cottages, or story stones.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-028",
+    "text": "Construct an architectural bridge out of uncooked spaghetti and marshmallows testing how many coins it holds.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-029",
+    "text": "Curate and sequence a printed mini photo book or digital scrapbook page of your favorite trip.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-030",
+    "text": "Try sashiko or visible mending stitching a cute tiny star or heart over a worn sweater elbow.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-031",
+    "text": "Write fortune-cookie slips filled with affectionate prophecies to tuck into pockets all month.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-032",
+    "text": "Film a stop-motion 10-second animation using salt shakers, fruit, or Lego minifigures.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-033",
+    "text": "Mix custom watercolor swatches naming every shade after specific memories (\"Vienna Rain Grey\", \"First Café Ochre\").",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-034",
+    "text": "Make homemade bath bombs or lavender bath salts layered inside ribboned glass jars.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-035",
+    "text": "Sketch floor plans of your dream tiny cabin, treehouse, or converted bookshop loft.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-036",
+    "text": "Design a custom crossword or word-search grid on graph paper for your partner to solve over coffee.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-037",
+    "text": "Try linocut printmaking carving bold woodblock-style postcard prints.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-038",
+    "text": "Make paper-mâché or folded paper star lanterns illuminated by battery fairy lights.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-039",
+    "text": "Write six-word memoirs capturing each month you have known each other.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-040",
+    "text": "Paint miniature wooden peg dolls or chess pieces in custom outfits.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-041",
+    "text": "Create a shared recipe binder with hand-lettered index cards and margin tasting notes.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-042",
+    "text": "Try wet-on-wet watercolor galaxies flicking white gouache stars with a toothbrush.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-043",
+    "text": "Upcycle empty glass jam jars into painted matchstick holders and desk pencil cups.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-044",
+    "text": "Compose a ridiculous restaurant menu for tonight’s kitchen dinner complete with French puns.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-045",
+    "text": "Learn simple calligraphy brush strokes lettering each other’s favorite quotes.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-046",
+    "text": "Make DIY refrigerator magnets out of air-dry clay shaped like tiny croissants, fried eggs, and hearts.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-047",
+    "text": "Build a cardboard castle or tunnel fort for a pet (or stuffed mascot!).",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-048",
+    "text": "Stitch a tiny felt pocket heart stuffed with dried lavender.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-049",
+    "text": "Create a custom deck of 20 \"Date Coupon\" cards illustrated in colored pencil.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-050",
+    "text": "Do a 15-minute photography lighting challenge shooting dramatic editorial portraits with one desk lamp.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-051",
+    "text": "Weave coasters out of colorful yarn or braided fabric scraps.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-052",
+    "text": "Design travel stickers or patches representing every city you’ve visited together.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-053",
+    "text": "Make homemade beeswax food wraps ironed lightly with grated beeswax on cotton squares.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-054",
+    "text": "Draw a three-panel comic strip recounting how the two of you met.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-055",
+    "text": "Try marbling paper using shaving cream and food coloring swirls scraped clean with a ruler.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-056",
+    "text": "Build a tiny bookshelf diorama (\"book nook\") inside an old shoebox.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-057",
+    "text": "Record a two-person 10-minute \"podcast episode\" interviewing each other about the current season of life.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-058",
+    "text": "Press citrus wheels slowly in a low oven to string into fragrant kitchen window garlands.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-059",
+    "text": "Paint matching canvas sneakers or thrifted denim jackets.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-060",
+    "text": "Make wax-seal stamps melted onto envelopes for future anniversary letters.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-061",
+    "text": "Write a song parody rewriting lyrics to a famous chorus about your daily quirks.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-062",
+    "text": "Try needle-felting tiny wool acorns, mushrooms, or round birds.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-063",
+    "text": "Design your own board-game track across poster board using inside jokes as spaces.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-064",
+    "text": "Arrange a flat-lay overhead photograph of ten small objects that represent your relationship right now.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-065",
+    "text": "Make custom infused olive-oil or vanilla-extract bottles labeled with handwritten tags.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-066",
+    "text": "Draw pixel-art 16x16 sprites of each other on graph paper.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-067",
+    "text": "Craft paper flowers out of crepe paper or coffee filters dyed lightly with watercolor.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-068",
+    "text": "Create a time-lapse video of the two of you painting or cooking together at 10x speed.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-069",
+    "text": "Carve soapstone or whittle balsa wood animals safely over newspaper.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-070",
+    "text": "Design a fake movie poster starring the two of you in an international spy heist.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-071",
+    "text": "Make marbled polymer-clay coasters baked in a home oven.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-072",
+    "text": "Assemble a shadowbox frame pinning two concert tickets, a map cutout, and a Polaroid.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-073",
+    "text": "Try Japanese kintsugi-inspired gold-paint repair on an old chipped decorative saucer.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-074",
+    "text": "Write haikus on sticky notes describing objects around the room like tiny art exhibits.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-075",
+    "text": "Make homemade lip balm or cuticle salve from beeswax, coconut oil, and peppermint.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-076",
+    "text": "Draw caricatures exaggerating each other’s best smile and signature hairstyle.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-077",
+    "text": "Build a miniature Zen sand garden in a shallow wooden tray with a fork rake.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-078",
+    "text": "Create custom phone ringtones or notification chimes recorded on a kalimba, guitar, or voice.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-079",
+    "text": "Paint wooden spoons handles in cheerful color-dipped stripes.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-080",
+    "text": "Make a flip-book animation in the corner margins of a sticky-note pad.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-081",
+    "text": "Design a travel stamp passport notebook to stamp or sketch inside on every trip.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-082",
+    "text": "Try embroidery hoop art stitching a simple constellation line map of the night you met.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-083",
+    "text": "Create DIY scented drawer sachets tied in linen squares with cloves and dried rosemary.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-084",
+    "text": "Paint sunset color gradients on tiny 3x3 watercolor squares.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-085",
+    "text": "Build a pinhole camera obscura out of a cereal box to project sunny tree shadows.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-086",
+    "text": "Write an alternate happy ending to a movie whose original ending annoyed you both!",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-087",
+    "text": "Make decorative garland flags out of old book pages or map sheets.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-088",
+    "text": "Try punch-needle coaster tufting with chunky yarn.",
+    "category": "Creative & DIY",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-089",
+    "text": "Sketch your dream front door, knocker, and porch plants in colored ink.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-090",
+    "text": "Make custom spice-blend jars (\"Cozy Taco Dust\", \"Sunday Roast Rub\") with hand-drawn labels.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-091",
+    "text": "Fold modular origami geometric stars interlocking six folded squares.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-092",
+    "text": "Create a shared digital soundboard of funny two-second voice clips.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-093",
+    "text": "Paint tiny terracotta pots for windowsill basil, mint, and chives.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-094",
+    "text": "Try charcoal shading drawing dramatic silhouettes by single candle light.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-095",
+    "text": "Make custom luggage tags from laminated cardstock and bright ribbon before a trip.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-096",
+    "text": "Write a playful newspaper front page (\"The Daily Us\") reporting breaking couch news.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-097",
+    "text": "String popcorn and dried cranberries or paper stars for wintry window garlands.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-098",
+    "text": "Design matching enamel-pin or tattoo concepts strictly on paper for fun.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-099",
+    "text": "Make homemade modeling dough scented with cinnamon and sculpt tiny bakeries.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-100",
+    "text": "Try sumi-e ink wash painting bamboo stalks and birds in three confident brush strokes.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-101",
+    "text": "Create a \"Year in Colors\" grid coloring one tiny square for today’s mood.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-102",
+    "text": "Build a wooden birdhouse kit and paint its shutters to match your dream cottage.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-103",
+    "text": "Design custom digital stickers from cropped silly photos of your faces.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-104",
+    "text": "Make pressed-flower clear bookmarks laminated with packing tape and ribbon tassels.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-105",
+    "text": "Write a short two-character radio play with homemade Foley sound effects (crumpled foil rain, coconut footsteps!).",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-106",
+    "text": "Decorate a glass \"Gratitude & Good Moments\" jar to drop folded notes into all year.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-107",
+    "text": "Try reverse glass painting on a small dollar-store picture frame pane.",
+    "category": "Creative & DIY",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-cd-108",
+    "text": "Sketch ten tiny icons summarizing your top ten memories together.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-109",
+    "text": "Create an Exquisite Corpse three-part creature right now in Us Pass-the-Drawing!",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-cd-110",
+    "text": "Snap a photo of whatever you crafted together and pin it onto your encrypted Polaroid wall.",
+    "category": "Creative & DIY",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  }
+]

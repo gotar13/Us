@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rl-ss-001",
+    "text": "Speak strictly in terrible aristocratic Victorian accents for the next twenty minutes while doing chores.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-002",
+    "text": "Have a serious thumb-war best-of-five championship complete with pre-fight weigh-in trash talk.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-003",
+    "text": "Put on sunglasses indoors, blast one 80s synth banger, and perform a deadpan synchronized living-room lip-sync.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-004",
+    "text": "Swap clothes from each other’s closets and wear them completely straight-faced while making dinner.",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-005",
+    "text": "Invent dramatic nature-documentary David Attenborough narration while watching your partner make a sandwich.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-006",
+    "text": "Hold a staring contest from six inches apart where making absurd faces is 100% legal.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-007",
+    "text": "Go to a grocery store and communicate strictly like undercover spies passing coded produce intel.",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-008",
+    "text": "Do a blindfolded makeup or hairstyling makeover on willing partner (washcloth ready afterward!).",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-009",
+    "text": "Stage a serious Olympic awards ceremony on step-stools using kitchen-spoon medals and national anthems.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-010",
+    "text": "Play \"The Floor Is Lava\" from bedroom to fridge using throw pillows as stepping stones.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-011",
+    "text": "Have dessert FIRST at 6:30 PM before deciding whether dinner is even necessary.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-012",
+    "text": "Conduct a serious journalistic press conference interviewing your pet (or a houseplant) with a wooden spoon mic.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-013",
+    "text": "Attempt learning a viral partner handshake or harmless couch acro-balance pose.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-014",
+    "text": "Play hide-and-seek inside your apartment in the dark with zero flashlight allowed.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-015",
+    "text": "Write and perform a 30-second infomercial trying to sell your partner an ordinary spatula for $99.99.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-016",
+    "text": "Draw funny eyebrows onto sticky notes and stick them over paused TV movie close-ups.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-017",
+    "text": "Do a dramatic slow-motion Chariots-of-Fire race down a hallway or park path.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-018",
+    "text": "Order coffee at a new café giving goofy fictional alter-ego names like \"Barnaby\" and \"Duchess.\"",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-019",
+    "text": "Play \"No Thumbs Challenge\": try buttering toast and pouring water with thumbs taped gently to palms!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-020",
+    "text": "Belt a power ballad duet in the parked car at full lung capacity before walking inside.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-021",
+    "text": "Have an indoor snowball fight using balled-up clean rolled socks.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-022",
+    "text": "Try guessing songs tapped strictly in rhythm on your partner’s shoulder or tabletop.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-023",
+    "text": "Host a \"Worst Movie Pitch\" contest combining two incompatible genres (\"Tax Audit Shark Musical\").",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-024",
+    "text": "Walk backward for one entire quiet park path stretch holding hands as spotter.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-025",
+    "text": "Make pancake batters poured into attempted dinosaur, cat, and self-portrait silhouettes.",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-026",
+    "text": "Speak solely in questions to each other (\"Are you hungry?\" \"Why would you ask that?\") until someone slips!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-027",
+    "text": "Try eating a donut or marshmallow suspended from a string with hands behind backs.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-028",
+    "text": "Stage pretentious modern-art critiques of random stains, radiator pipes, or clouds.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-029",
+    "text": "Play air-band rock concert using brooms as guitars and sofa cushions as drum kits.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-030",
+    "text": "Give your partner \"human arms\": stand behind them slipping your arms through under theirs while they talk and gesture!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-031",
+    "text": "Test who can whistle after eating two dry saltine crackers.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-032",
+    "text": "Put googly eyes temporarily onto ten fridge condiments and wait for each other to open the door.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-033",
+    "text": "Re-enact a famous movie poster pose using only household blankets and kitchen colanders.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-034",
+    "text": "Play \"Autocorrect Poetry\": type a starter word and tap the center predictive-text button twenty times aloud.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-035",
+    "text": "Have a midnight cereal picnic sitting cross-legged on the kitchen floor.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-036",
+    "text": "Try drawing a cat on a paper plate balanced on top of your own head!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-037",
+    "text": "Invent an overly elaborate secret knock for the bathroom or bedroom door.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-038",
+    "text": "Do dramatic soap-opera gasps and zoom-ins with your phone camera over mundane news (\"We’re out of milk?!\").",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-039",
+    "text": "Play \"Human Jukebox\": drop an imaginary coin on their palm and demand five seconds of any genre.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-040",
+    "text": "Attempt juggling two mandarins or rolled socks side-by-side.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-041",
+    "text": "Speak only in rhyming couplets for ten minutes—bad rhymes earn dramatic groans.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-042",
+    "text": "Build the highest stack of Cheerios or coins on a sleeping/resting partner’s forehead (gentle consent!).",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-043",
+    "text": "Hop into the car or onto bikes at 9 PM solely to fetch milkshakes or convenience-store slushies.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-044",
+    "text": "Play \"Translator\": one speaks made-up gibberish diplomat language while the other translates passionately.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-045",
+    "text": "Hold a paper-boat regatta blowing folded boats across a baking pan full of water with straws.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-046",
+    "text": "Try guessing mystery words while wearing noise-canceling headphones reading exaggerated lip movements.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-047",
+    "text": "Perform a kitchen cooking show entirely in French-chef gibberish accents (\"Bon appétit, magnifique!\").",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-048",
+    "text": "Take photobooth-style 4-shot burst selfies pulling progressively more unhinged faces.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-049",
+    "text": "Play \"Statue Museum\": one poses as absurd sculptures whenever the security guard turns around.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-050",
+    "text": "Eat dinner using oversized serving spoons or tiny espresso spoons for comedy proportions.",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-051",
+    "text": "Attempt doing ten jumping jacks or burpees in perfect mirror synchronization.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-052",
+    "text": "Invent three brand-new words for specific couple phenomena and enter them into Us Inside Jokes.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-053",
+    "text": "Wear sheets draped like Roman senators while debating what takeout to order.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-054",
+    "text": "Try balancing a spoon on the tip of your nose longer than your partner.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-055",
+    "text": "Do a dramatic slow-clap entrance every time your partner walks back into the room for half an hour.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-056",
+    "text": "Play \"Wrong Answers Only\" walking down a store aisle naming what every gadget supposedly does.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-057",
+    "text": "Race blowing cotton balls across the dining table strictly using nose exhales or straws.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-058",
+    "text": "Stage a mock red-carpet interview at your front door asking \"Who are you wearing tonight?\" about sweatpants.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-059",
+    "text": "Try writing your partner’s name neatly holding a pen with your toes!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-060",
+    "text": "Have a \"Backwards Evening\": start with \"goodnight,\" eat dessert, wear pajamas inside-out, end with \"good morning!\"",
+    "category": "Spontaneous & Silly",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-061",
+    "text": "Play \"Kazoo / Hum Orchestra\" performing Star Wars or Jurassic Park themes in two-part harmony.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-062",
+    "text": "Do an impression of each other walking into a room looking for lost keys—affectionate accuracy rated 1–10.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-063",
+    "text": "Set a 3-minute timer to build the weirdest sandwich possible that you still genuinely eat half of.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-064",
+    "text": "Try patting your head, rubbing your stomach, and reciting the alphabet backward first.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-065",
+    "text": "Host a \"Pun Off\" on one theme (bread, cats, ocean, cheese) until someone runs dry for five seconds.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-066",
+    "text": "Dance the Macarena, Cha Cha Slide, or YMCA at 2x playback speed in the living room.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-067",
+    "text": "Play \"Foley Artist\": one mimes waking up and brushing teeth while the other makes every sound effect live!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-068",
+    "text": "Put on winter hats, scarves, and mittens indoors for five minutes pretending you’re summiting Everest.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-069",
+    "text": "Take turns reading spam emails aloud like passionate Victorian love letters.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-070",
+    "text": "Play \"Shadow Puppets\" against a blank wall using a phone flashlight—rabbits, dinosaurs, and monsters.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-071",
+    "text": "Attempt walking heel-to-toe along a floorboard line carrying a book balanced atop your heads.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-072",
+    "text": "Create a fake boy-band or indie-duo album cover photo staring moodily in opposite directions.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-073",
+    "text": "Play \"One-Word Story\" at top speed building a fairy tale one word per person!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-074",
+    "text": "Try guessing mystery fruits or snacks fed safely with eyes closed.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-075",
+    "text": "Do dramatic anime power-up yells (at polite apartment volume!) before lifting heavy grocery bags.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-076",
+    "text": "Host a \"Sock Puppet Debate\" on each hand arguing whether pineapple belongs on pizza.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-077",
+    "text": "Race peeling a mandarin orange in one single unbroken spiral peel.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-078",
+    "text": "Play \"Mirror\": stand facing each other copying every micro-movement simultaneously so neither leads.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-079",
+    "text": "Invent supervillain monologues explaining your master plan to take over all couch pillows.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-080",
+    "text": "Try whistling or humming a song with water—no, marshmallows!—actually keep it safe: hum while grinning wide!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-081",
+    "text": "Walk down a completely empty aisle doing exaggerated Ministry of Silly Walks strides.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-082",
+    "text": "Play \"Alphabet Scene\": improvise a diner scene where each new sentence must start with A, then B, through Z!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-083",
+    "text": "Attempt folding a fitted bedsheet into a crisp flat rectangle together under a 60-second clock!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-084",
+    "text": "Give sportscaster play-by-play commentary while watching rain droplets race down a windowpane.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-085",
+    "text": "Do a \"No Hands\" challenge standing up from lying flat on the living-room rug side-by-side.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-086",
+    "text": "Wear bath towels as superhero capes while delivering snacks across the apartment.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-087",
+    "text": "Play \"Guess the Animal\": act out obscure creatures like a mantis shrimp, capybara, or secretary bird.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-088",
+    "text": "Sing everything you need to say like a grand Broadway recitative for fifteen minutes.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-089",
+    "text": "Hold a paper-airplane distance championship off a staircase or park hill.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-090",
+    "text": "Try drawing a bicycle from memory in 60 seconds—compare whose bicycle physics could actually roll!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-091",
+    "text": "Make monster faces pressing cheeks playfully—wait, gentle funny faces into a selfie mirror!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-092",
+    "text": "Play \"yes, and…\" improv planning an increasingly absurd imaginary heist of the Crown Jewels.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-093",
+    "text": "Attempt tying one shoelace bow together using only one hand from Person A and one hand from Person B!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-094",
+    "text": "Read nutrition labels on cereal boxes in ultra-dramatic movie-trailer \"In a world…\" baritone voices.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-095",
+    "text": "Have a T-Rex arms ten minutes keeping elbows glued to ribs while tidying up.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-096",
+    "text": "Play \"Silent Laugh Challenge\": try making each other crack up across the table without making a single sound!",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-097",
+    "text": "Invent horoscopes for household appliances (\"Taurus Toaster enters retrograde Tuesday\").",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-098",
+    "text": "Do a celebratory touchdown end-zone dance together after finishing a mundane adult chore.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-099",
+    "text": "Try naming all fifty US states or European countries together on paper in five minutes without Googling.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-100",
+    "text": "Host a \"Bad Accent Roulette\" spinning accents every two minutes mid-conversation.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-101",
+    "text": "Play \" Invisible Rope\": mime pulling each other across the room like mime masters.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-102",
+    "text": "Build a tiny hat out of aluminum foil for each other and crown the royal court.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-103",
+    "text": "Attempt saying five tongue twisters (\"Irish wristwatch\", \"Toy boat\") three times fast without stumbling.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-104",
+    "text": "Take a candid action jump-photo together timed on a 3-second self-timer propped on a bench.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-105",
+    "text": "Play \"Compliment Battle\": trade rapid-fire hyperbolic compliments until someone blushes or laughs.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-106",
+    "text": "Waddle like emperor penguins side-by-side to the kitchen for midnight water.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-107",
+    "text": "Invent a dramatic handshake bow before starting any board game.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-108",
+    "text": "Record a 10-second silly boomerang dance together strictly for your own private laughs.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ss-109",
+    "text": "Play Rock-Paper-Scissors where the loser immediately drops and gives three dramatic air-kisses.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ss-110",
+    "text": "Finish by bowing theatrically like Broadway leads taking curtain call in an empty living room.",
+    "category": "Spontaneous & Silly",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  }
+]

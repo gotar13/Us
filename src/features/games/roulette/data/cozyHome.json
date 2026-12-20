@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "rl-ch-001",
+    "text": "Build an oversized blanket fort using every pillow in the house and watch cartoons inside with string lights.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-002",
+    "text": "Turn off every overhead light, light three candles, and listen to an album start-to-finish on the floor.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-003",
+    "text": "Trade ten-minute shoulder and neck massages with warm lotion and lo-fi beats playing softly.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-004",
+    "text": "Do a two-person jigsaw puzzle with hot tea and no phones allowed on the table.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-005",
+    "text": "Read your own books side-by-side on the couch with legs tangled and occasional favorite-line read-alouds.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-006",
+    "text": "Give each other sheet-mask spa facials with cucumber water and plush robes.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-007",
+    "text": "Pull out childhood or early-dating photos and narrate the behind-the-scenes story behind ten snapshots.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-008",
+    "text": "Have an indoor living-room picnic on a checkered blanket with finger foods only.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-009",
+    "text": "Play \"DJ Battle\": alternate playing one song each that matches a secret mood prompt.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-010",
+    "text": "Brew a dramatic midnight pot of herbal tea and sit by an open window listening to night sounds.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-011",
+    "text": "Take an afternoon nap together with fresh sheets straight out of the warm dryer.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-012",
+    "text": "Do a gentle 20-minute couples yoga stretch routine on the rug and laugh whenever someone wobbles.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-013",
+    "text": "Create a mini home planetarium by dimming the room and tracing constellations on a stargazing app.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-014",
+    "text": "Rearrange one cozy corner of your room together to make a better reading or coffee nook.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-015",
+    "text": "Have a board-game doubleheader where the winner makes hot cocoa for both.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-016",
+    "text": "Slow dance barefoot in the kitchen to three throwback slow jams.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-017",
+    "text": "Write anonymous tiny sticky-note compliments and hide five around the house for tomorrow.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-018",
+    "text": "Host a \"PowerPoint Night\" presenting three absurdly passionate five-minute slideshows to each other.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-019",
+    "text": "Soak your feet in warm Epsom-salt basins while watching a nature documentary.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-020",
+    "text": "Play card games by candlelight like travelers snowed into a mountain cabin.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-021",
+    "text": "Wrap each other up like giant human burritos in duvet covers and rate comfort out of ten.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-022",
+    "text": "Brew coffee shop-style lattes at home with frothed milk and attempt questionable heart latte art.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-023",
+    "text": "Spend thirty minutes grooming or brushing each other’s hair gently while chatting.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-024",
+    "text": "Watch pilot episodes of three nostalgic childhood shows and vote which held up best.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-025",
+    "text": "Build the tallest freestanding card tower together without breathing too hard.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-026",
+    "text": "Set up a couch \"first-class cabin\" with printed boarding passes and snacks from a destination country.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-027",
+    "text": "Lie head-to-head on the carpet staring at the ceiling and talk about weird dreams you remember.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-028",
+    "text": "Have a \"no-electricity hour\" after sunset using only lanterns, candles, and acoustic music.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-029",
+    "text": "Test every blanket in the apartment and officially rank them in a definitive comfort tier list.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-030",
+    "text": "Read short stories or poetry aloud to each other while one person rests their head in the other’s lap.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-031",
+    "text": "Curate a shared rainy-Sunday Spotify playlist of exactly twenty no-skip songs.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-032",
+    "text": "Put on oversized hoodies, open windows to cool air, and share one hot water bottle.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-033",
+    "text": "Play classic dominoes or Yahtzee at the kitchen table with rainy-jazz ambience on.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-034",
+    "text": "Set a 15-minute speed-tidy timer to upbeat funk music, then collapse onto a spotless couch together.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-035",
+    "text": "Take a long steamy bath or shower ritual with eucalyptus steam and plush warm towels.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-036",
+    "text": "Host a two-person bookshop morning: brew espresso and browse new articles or essays quietly side-by-side.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-037",
+    "text": "Do the New York Times or a Sunday crossword together in pen with reckless confidence.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-038",
+    "text": "Play twenty minutes of childhood paper games—MASH, origami fortune tellers, and battleship on graph paper.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-039",
+    "text": "Build a pillow obstacle course down the hallway and time who navigates it carrying a full mug of water.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-040",
+    "text": "Watch a silent film or foreign classic with cozy snacks matching its country of origin.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-041",
+    "text": "Try guided progressive muscle relaxation together right before bed.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-042",
+    "text": "Put fresh flowers or eucalyptus branches in jars around the room together.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-043",
+    "text": "Have a pancake-and-pajamas dinner at 8 PM instead of regular supper.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-044",
+    "text": "Give each other custom hand massages using hand cream after a long keyboard week.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-045",
+    "text": "Watch fireplace crackle or Norwegian slow-TV train videos on the TV while talking for an hour.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-046",
+    "text": "Audit your spice drawer or tea stash together, sniffing every jar blindfolded to guess each one.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-047",
+    "text": "Camp out on an air mattress or pile of cushions in the living room like a childhood sleepover.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-048",
+    "text": "Trace words gently on each other’s back with one fingertip and try guessing the message.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-049",
+    "text": "Listen to an intriguing narrative mystery podcast episode under one shared blanket in the dark.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-050",
+    "text": "Pick out outfits for each other from your own closets styled for an imaginary gala or spy mission.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-051",
+    "text": "Learn a simple partner card magic trick together and practice until it looks effortless.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-052",
+    "text": "Sit on the balcony, porch, or windowsill wrapped in blankets watching traffic or clouds pass.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-053",
+    "text": "Make homemade hot chocolate from real chopped dark chocolate, cinnamon, and sea salt.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-054",
+    "text": "Watch architectural home tours and design your ultimate fictional cabin room by room.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-055",
+    "text": "Play co-op couch video games where losing makes you laugh harder than winning.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-056",
+    "text": "Organize a miniature film festival: two 15-minute animated short films and intermission popcorn.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-057",
+    "text": "Teach each other three favorite stretches or mobility moves that always fix a stiff back.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-058",
+    "text": "Do a dramatic table-read of a scene from your favorite rom-com swapping roles halfway through.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-059",
+    "text": "Bake break-and-bake cookies strictly to eat warm on plates ten minutes out of the oven.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-060",
+    "text": "Flip through an atlas or coffee-table photography book and bookmark five dream pages.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-061",
+    "text": "Do a slow pour-over coffee tasting side-by-side comparing two different roasts or mugs.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-062",
+    "text": "Have a \"whisper-only\" thirty minutes at home just to see how calm and giggly it gets.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-063",
+    "text": "Put together a Lego set or 3D wooden puzzle taking turns every ten steps.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-064",
+    "text": "Play \"Guess the Movie Score\": hum or play the first ten seconds of soundtracks for points.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-065",
+    "text": "Create a shared physical keepsake shoebox for ticket stubs, receipts, and postcards.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-066",
+    "text": "Swap phones (airplane mode!) strictly to scroll through your earliest camera-roll photos from three years ago.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-067",
+    "text": "Try guided breathwork sitting back-to-back so you can feel each other breathe.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-068",
+    "text": "Host an afternoon high tea at home with tiny crustless sandwiches and your fanciest mugs.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-069",
+    "text": "Watch bloopers and gag reels from your favorite sitcom until your cheeks hurt.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-070",
+    "text": "Clean and oil cutting boards or water every houseplant together while playing bossa nova.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-071",
+    "text": "Play indoor paper-airplane golf choosing targets from kitchen counter to couch cushions.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-072",
+    "text": "Wrap warm towels in the dryer for five minutes before climbing into bed early.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-073",
+    "text": "Learn five basic phrases of sign language together over morning coffee.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-074",
+    "text": "Set up a DIY sundae bar in cereal bowls with crushed cookies and berries.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-075",
+    "text": "Listen to vinyl records or full live concert recordings with studio headphones via a splitter.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-076",
+    "text": "Play classic Scrabble or Bananagrams where cozy made-up couple slang counts for double points.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-077",
+    "text": "Do a wardrobe capsule try-on where your partner hypes up outfits you forgot you owned.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-078",
+    "text": "Have a lazy Sunday breakfast-in-bed tray delivery taking turns playing five-star hotel butler.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-079",
+    "text": "Watch Bob Ross paint happy little trees and cheer every time he beats the devil out of the brush.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-080",
+    "text": "Make DIY scented simmer pots on the stove with orange peels, cloves, and cinnamon sticks.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-081",
+    "text": "Play a cooperative mystery board game or \"Exit\" escape-room box at the dining table.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-082",
+    "text": "Read each other’s horoscopes or personality archetypes strictly to debate which lines are scarily accurate.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-083",
+    "text": "Spend twenty minutes rubbing your partner’s temples and scalp while they close their eyes.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-084",
+    "text": "Turn the bathroom into a candlelit sauna with hot shower steam and chilled sparkling water.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-085",
+    "text": "Watch puppy or otter livestream cams on the big screen for twenty peaceful minutes.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-086",
+    "text": "Practice tying three classic knots or folding origami cranes from scrap paper.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-087",
+    "text": "Have a \"Leftovers Tapas\" night plating every tiny container in the fridge onto pretty dishes.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-088",
+    "text": "Sit across from each other in comfy socks playing chess or checkers at zero rush speed.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-089",
+    "text": "Record a quick 60-second voice memo summarizing today’s best tiny moment for future you.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-090",
+    "text": "Swap favorite childhood bedtime stories or fables you still remember by heart.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-091",
+    "text": "Put string lights around your headboard or bookshelf for permanent evening glow.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-092",
+    "text": "Do a cozy \"parallel hobby hour\"—one sketches or knits while the other tinkers or journals nearby.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-093",
+    "text": "Test who can balance more household coasters on the back of their hand without dropping.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-094",
+    "text": "Watch a classic murder mystery and pause right before the parlor reveal to lock in official suspects.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-095",
+    "text": "Warm up apple cider with a cinnamon stick and watch rain or twilight out the window.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-096",
+    "text": "Make a \"Do Nothing\" pact for forty-five minutes—no chores, no productivity, just lounging together.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-097",
+    "text": "Play Jenga where every pulled block requires sharing one quick compliment before stacking.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-098",
+    "text": "Give each other funny temporary sharpie or eyeliner tiny wrist doodles (like matching stars).",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-099",
+    "text": "Browse antique maps or Zillow castles in Scotland picking which turret would be the library.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-100",
+    "text": "End the night writing down three tiny good things from today in a shared bedside notebook.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-101",
+    "text": "Make grilled cheese triangles and tomato soup in mugs for the ultimate rainy-evening couch dinner.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-102",
+    "text": "Listen to rainstorm ambience while reading an atmospheric mystery novel aloud chapter by chapter.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-103",
+    "text": "Do a blindfolded chocolate-square tasting comparing 50%, 70%, sea-salt, and hazelnut bars.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-104",
+    "text": "Set up a cozy floor nest of yoga mats and quilts in front of the TV for a double feature.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-105",
+    "text": "Practice slow waltz box steps in wool socks across hardwood or kitchen tile.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-106",
+    "text": "Make homemade popcorn in a pot with melted butter and nutritional yeast or cinnamon sugar.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-107",
+    "text": "Flip through old yearbooks and point out your most questionable teenage haircut.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-108",
+    "text": "Play \"Two-Minute Portrait\" sketching each other without looking down at the paper.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-109",
+    "text": "Take turns picking obscure Wikipedia rabbit holes and summarizing the wildest discovery.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-110",
+    "text": "Build a mini indoor mini-golf course using books as bumpers and mugs turned sideways.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-111",
+    "text": "Brew chamomile-lavender tea, turn phones off at 9 PM, and talk in the dark until sleepy.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-112",
+    "text": "Have a waffle-iron experiment night pressing cinnamon rolls or hash browns until crispy.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-113",
+    "text": "Watch old music videos from the year you both turned fifteen.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-114",
+    "text": "Do a living-room stretch-and-foam-roll recovery session while trading highs and lows of the week.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-115",
+    "text": "Arrange your bookshelves by color or favorite-to-loan while reminiscing about plots.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-116",
+    "text": "Play \"Soundtrack My Morning\": pick tomorrow’s wake-up alarm song for each other (gentle rules apply!).",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-117",
+    "text": "Light incense or a woody candle and spend twenty minutes journaling side-by-side in total quiet.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-118",
+    "text": "Host a living-room comedy club watching two classic 30-minute stand-up specials back to back.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-119",
+    "text": "Make fancy hotel turn-down service for each other—fluffed pillows, folded corner, mint on the nightstand.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-120",
+    "text": "Play Uno or Skip-Bo with a bowl of grapes and dramatic soap-opera victory speeches.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-121",
+    "text": "Compare palm lines playfully using an illustrated palmistry diagram strictly for laughs.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-122",
+    "text": "Watch an episode of Planet Earth muted while improvising your own nature-documentary narration.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-123",
+    "text": "Warm croissants in the oven on Saturday morning and eat them over a spread newspaper.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-124",
+    "text": "Try matching cozy fuzzy socks and slide down the hallway for distance.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-125",
+    "text": "Put together a seasonal mood playlist for the exact month ahead.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-126",
+    "text": "Do a puzzle-book battle racing through two identical Sudoku grids side-by-side.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-127",
+    "text": "Mix warm milk with honey, vanilla, and nutmeg (\"moon milk\") before slipping under blankets.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-128",
+    "text": "Watch stop-motion classics like Wallace & Gromit with crackers and sharp cheddar.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-129",
+    "text": "Create a secret two-person handshake with at least four needlessly dramatic steps.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-130",
+    "text": "Spend half an hour decluttering one junk drawer together and laughing at relics inside.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-131",
+    "text": "Read old text messages from the very first week you started talking.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-132",
+    "text": "Set up warm fairy lights inside empty glass bottles for instant table candlelight.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-133",
+    "text": "Play Pictionary on a notepad using only your non-dominant hand.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-134",
+    "text": "Have a fondue dip bowl for two—melted chocolate with apple slices and pretzels.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-135",
+    "text": "Listen to an old-time radio mystery drama episode with eyes closed on the sofa.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-136",
+    "text": "Do partner balance poses—tree pose holding hands—seeing if you make thirty seconds without giggling.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-137",
+    "text": "Watch sunset colors shift across the living-room wall without turning any lamps on yet.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-138",
+    "text": "Make custom bookmarks for whatever each of you is reading right now.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-139",
+    "text": "Play \"Five-Second Rule\": name three things in absurd categories before a 5-second timer buzzes.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-140",
+    "text": "Prep overnight oats or chia pudding together in jars so tomorrow morning feels effortless.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-141",
+    "text": "Have a nostalgic cereal-flight tasting at midnight with three crunchy childhood cereals.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-142",
+    "text": "Watch artisans restore vintage watches, paintings, or shoes on YouTube under a cozy throw.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-143",
+    "text": "Brush and style each other’s eyebrows or hair into absurd movie-character looks before washing up.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-144",
+    "text": "Play Battleship or Dots-and-Boxes right here in Us while curled up shoulder-to-shoulder.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-145",
+    "text": "Make toasted marshmallows over a safe tabletop candle or oven broiler for two indoor s’mores.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-146",
+    "text": "Curate five framed prints or Polaroids to hang in your hallway.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-147",
+    "text": "Do a slow tea ceremony steep watching loose tea leaves unfurl in a glass teapot.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-148",
+    "text": "Watch Studio Ghibli food scenes and pick one simple comfort dish to recreate.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-149",
+    "text": "Have a zero-screen Sunday morning until noon—records, coffee, stretches, and conversation only.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-150",
+    "text": "Make a paper chain counting down days to your next trip or celebration.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-151",
+    "text": "Play classical piano playlists and pretend your living room is a rainy Vienna café.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-152",
+    "text": "Give each other five-star barber/salon warm face-towel compresses.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-153",
+    "text": "Test your memories: close your eyes and describe every item currently on the coffee table.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-154",
+    "text": "Watch international train-cab view videos through snowy Swiss Alps while sipping cocoa.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-155",
+    "text": "Write a short silly haiku about your partner’s current cozy outfit.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-156",
+    "text": "Play indoor balloon volleyball where the balloon cannot touch the floor for 50 hits.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-157",
+    "text": "Swap favorite hoodies or sweaters for the evening.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-158",
+    "text": "Listen to jazz vinyl playlists while flipping through cookbooks picking next week’s meals.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-159",
+    "text": "Do a 10-minute gratitude foot rub swap after a day of lots of walking.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-160",
+    "text": "Play \"Freeze Dance\" in the kitchen while waiting for pasta water to boil.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-161",
+    "text": "Set up a windowsill bird-watching tally sheet over morning coffee.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-162",
+    "text": "Watch tiny-house or camper-van tours and debate where you would store snacks.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-163",
+    "text": "Make cinnamon toast cut into triangles just like a childhood sick-day treat.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-164",
+    "text": "Play \"Hot and Cold\" hiding a tiny chocolate treat somewhere in the living room.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-165",
+    "text": "Have a pajama fashion runway walk down the hallway with sportscaster commentary.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-166",
+    "text": "Put fresh lavender sachets or cedar blocks into your closet drawers together.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-167",
+    "text": "Watch an acclaimed concert film with the bass turned up and lights dimmed.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-168",
+    "text": "Do a ten-minute guided loving-kindness meditation holding hands.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-169",
+    "text": "Make iced matcha or chai lattes in tall glasses with reusable straws.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-170",
+    "text": "Play classic Hangman on paper using inside-joke phrases only.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-171",
+    "text": "Build a cozy window seat pile of cushions to watch passing thunderstorms.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-172",
+    "text": "Test out homemade sugar-and-olive-oil hand scrubs at the kitchen sink for super-soft hands.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-173",
+    "text": "Watch classic Looney Tunes or Tom & Jerry shorts over Saturday morning coffee.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-174",
+    "text": "Have a candlelit cheese-and-crackers plate on a wooden cutting board on the coffee table.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-175",
+    "text": "Play \"Guess That Smell\" with six closed eyes tests from pantry jars and lotions.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-176",
+    "text": "Read a graphic novel or manga volume together passing it back and forth.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-177",
+    "text": "Do gentle partner neck-traction and arm shakes to melt shoulder tension.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-178",
+    "text": "Watch a cozy British whodunit episode wrapped in wool blankets.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-179",
+    "text": "Write down five things that felt cozy this month and tuck the note into a book.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-180",
+    "text": "Make warm spiced pear or apple slices in butter and cinnamon in ten minutes.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-181",
+    "text": "Play 20 Questions in bed with the lights already off.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-182",
+    "text": "Polish jewelry, watches, or favorite leather boots together while chatting.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-183",
+    "text": "Have a quiet \"tea and sketchbook\" half hour drawing whatever mug sits in front of you.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-184",
+    "text": "Watch classic game-show reruns yelling answers before the contestants buzz in.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-185",
+    "text": "Create a homemade room spray with water, witch hazel, and five drops of essential oil.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-186",
+    "text": "Lie on the floor with legs up the wall for ten restorative minutes chatting softly.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-187",
+    "text": "Play cooperative Boggle or online daily word puzzles side-by-side over breakfast.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-188",
+    "text": "Make miniature personal pizzas on pita or naan bread and eat cross-legged on the rug.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-189",
+    "text": "Watch a behind-the-scenes \"Making Of\" featurette for a movie you both adore.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-190",
+    "text": "Turn your bedroom into a luxury hotel suite—stripped clutter, crisp sheets, jazz radio on low.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-191",
+    "text": "Play \"Continue the Tune\": hum two bars and let your partner finish the chorus.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-192",
+    "text": "Warm maple syrup for French toast sticks dipped straight from a shared mug.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-193",
+    "text": "Do a two-person stretch routine targeting hips and hamstrings after desk days.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-194",
+    "text": "Watch time-lapse videos of flowers blooming and seasons changing with ambient piano.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-195",
+    "text": "Make a \"Rainy Day Jar\" filled with ten folded slips of zero-cost cozy ideas.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-196",
+    "text": "Have an unplugged afternoon siesta with rain sounds playing and blinds half-drawn.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-197",
+    "text": "Play classic Gin Rummy or Crazy Eights keeping a running lifetime notebook tally.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-198",
+    "text": "Toast bagels with fancy cream cheese toppings for an unhurried Sunday brunch indoors.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-199",
+    "text": "Watch a nostalgic 90s adventure movie under one oversized throw blanket.",
+    "category": "Cozy at Home",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-200",
+    "text": "Share earbuds listening to an atmospheric concept album lying side-by-side.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-201",
+    "text": "Brew decaf espresso affogatos—one scoop of vanilla ice cream drowned in hot espresso.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-202",
+    "text": "Play \"Spot the Difference\" puzzle books or hidden-object games teaming up on tough clues.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-203",
+    "text": "Light a beeswax candle and tell each other one favorite childhood winter memory.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-204",
+    "text": "Make a cozy toasted sandwich press night experimenting with melty cheeses and jam.",
+    "category": "Cozy at Home",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-205",
+    "text": "Do a slow 5-minute hug in the middle of the living room without letting go early.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-206",
+    "text": "Watch aurora borealis or deep-sea jellyfish 4K footage in a pitch-dark room.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-207",
+    "text": "Sort and fold warm laundry together straight from the dryer while trading top-five lists.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-208",
+    "text": "Make lavender lemonade or mint iced tea and pretend your sofa is a veranda.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-209",
+    "text": "Play charades with zero words using only facial expressions from across the sofa.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-210",
+    "text": "Read the funniest one-star reviews of famous landmarks like the Grand Canyon aloud.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-211",
+    "text": "Create a mini pillow backrest lounge against the sofa base for ergonomic floor movie watching.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-ch-212",
+    "text": "Brew spiced masala chai from scratch with crushed cardamom pods and fresh ginger.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-213",
+    "text": "Take a Polaroid or phone snapshot of your cozy messy couch setup right now for your Polaroid wall.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-214",
+    "text": "Play \"Memory Palace\": walk mentally through your dream house together describing every doorway.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ch-215",
+    "text": "End the evening falling asleep holding pinkies after turning off every glowing screen.",
+    "category": "Cozy at Home",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  }
+]

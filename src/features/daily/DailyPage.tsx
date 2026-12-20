@@ -7,6 +7,7 @@ import {
   CalendarHeart,
   Camera,
   Clock3,
+  Gamepad2,
   Heart,
   Hourglass,
   MailOpen,
@@ -46,6 +47,14 @@ import {
   getNextAnnualOccurrence,
 } from '../memories/utils'
 import { WorldMap } from '../memories/WorldMap'
+import type { LittleGameId } from '../../types'
+import { isMyActionNeeded, LITTLE_GAME_MAP } from '../games/little-games/registry'
+import {
+  useGameSessions,
+  useGamesRealtime,
+  useKnowMeRounds,
+  useWatchPartyMatches,
+} from '../games/useGames'
 
 export function DailyPage() {
   const { user, profile } = useAuth()
@@ -81,8 +90,12 @@ export function DailyPage() {
   const placesQuery = useMemoryPlaces(coupleId)
   const jokesQuery = useInsideJokes(coupleId)
   const capsulesQuery = useTimeCapsules(coupleId)
+  const gameSessionsQuery = useGameSessions(coupleId)
+  const knowMeRoundsQuery = useKnowMeRounds(coupleId)
+  const watchMatchesQuery = useWatchPartyMatches(coupleId)
 
   useMemoriesRealtime(coupleId)
+  useGamesRealtime(coupleId)
 
   const onPing = useCallback((change: { new: Record<string, unknown> }) => {
     const senderId = change.new.sender_id
@@ -150,6 +163,34 @@ export function DailyPage() {
         .filter((c) => !c.opened_at && new Date(c.unlock_at).getTime() > nowMs)
         .sort((a, b) => new Date(a.unlock_at).getTime() - new Date(b.unlock_at).getTime())[0] ?? null,
     [capsules, nowMs],
+  )
+
+  const myTurnGameCount = useMemo(() => {
+    if (!user) return 0
+    return (gameSessionsQuery.data ?? []).filter(
+      (s) =>
+        s.status === 'active' &&
+        LITTLE_GAME_MAP.has(s.game_type as LittleGameId) &&
+        isMyActionNeeded(s, user.id),
+    ).length
+  }, [gameSessionsQuery.data, user])
+
+  const openKnowMeCount = useMemo(() => {
+    if (!user) return 0
+    return (knowMeRoundsQuery.data ?? []).filter((r) => {
+      const revealed = Boolean(
+        r.revealed_at ||
+          (r.user1_answer && r.user1_answer.trim() && r.user2_answer && r.user2_answer.trim()),
+      )
+      if (revealed) return false
+      const mine = r.asked_by_user_id === user.id ? r.user1_answer : r.user2_answer
+      return !mine || !mine.trim()
+    }).length
+  }, [knowMeRoundsQuery.data, user])
+
+  const unwatchedMatchesCount = useMemo(
+    () => (watchMatchesQuery.data ?? []).filter((m) => !m.watched).length,
+    [watchMatchesQuery.data],
   )
 
   async function sendPing() {
@@ -295,6 +336,32 @@ export function DailyPage() {
           <p className="mt-1 break-words text-sm text-muted">{partner?.city ? `And ${partner.display_name} in ${partner.city}` : 'Add your city in Us → Settings.'}</p>
         </Card>
       </div>
+
+      {/* Play Together Widget */}
+      <Link className="block" to="/app/games">
+        <Card className="transition hover:border-accent/25">
+          <div className="flex items-center justify-between gap-2">
+            <span className="flex items-center gap-2 text-sm font-semibold text-ink dark:text-warm-100">
+              <Gamepad2 className="h-4 w-4 text-accent" /> Play together
+            </span>
+            <span className="inline-flex items-center gap-1 text-xs font-semibold text-accent">
+              {myTurnGameCount + openKnowMeCount > 0
+                ? `${myTurnGameCount + openKnowMeCount} waiting on you ♡`
+                : 'Open hub'}{' '}
+              <ArrowRight className="h-3.5 w-3.5" />
+            </span>
+          </div>
+          <p className="mt-2 text-sm leading-6 text-muted">
+            {myTurnGameCount > 0
+              ? `It’s your turn in ${myTurnGameCount} ${myTurnGameCount === 1 ? 'little game' : 'little games'}`
+              : openKnowMeCount > 0
+                ? `${openKnowMeCount} Know-Me ${openKnowMeCount === 1 ? 'card is' : 'cards are'} waiting for your answer`
+                : unwatchedMatchesCount > 0
+                  ? `${unwatchedMatchesCount} shared Watch-Party ${unwatchedMatchesCount === 1 ? 'match' : 'matches'} ready for movie night`
+                  : '22 turn-based games, Know-Me cards, Watch-Party Matcher, and A Little Roulette.'}
+          </p>
+        </Card>
+      </Link>
 
       {/* 1. Countdowns & Milestones Widget */}
       <Link className="block" to="/app/memories?tab=countdowns">

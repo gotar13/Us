@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "rl-ld-001",
+    "text": "Press play on the exact same movie at 3-2-1 countdown while keeping video call audio open on low.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-002",
+    "text": "Order surprise delivery dessert or coffee to your partner’s doorstep without spoiling what arrives.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-003",
+    "text": "Take a simultaneous golden-hour walk on earbuds in your two cities, describing everything you pass.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-004",
+    "text": "Drop into random Google Street View pins anywhere on Earth and race to deduce the country together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-005",
+    "text": "Cook the exact same pasta recipe in your two kitchens on video call and plate for the camera judge.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-006",
+    "text": "Mail an old-fashioned handwritten letter spritzed lightly with your signature cologne or perfume.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-007",
+    "text": "Tour a virtual museum gallery (Louvre, Rijksmuseum, or Met) over screen-share picking one piece to steal.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-008",
+    "text": "Do a quiet \"co-working café call\" on mute with acoustic café music playing while you both work or study.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-009",
+    "text": "Record a soft five-minute bedtime story or voice note for your partner to play when timezones misalign.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-010",
+    "text": "Build an Airbnb wish-list folder together for a halfway-point city between your two locations.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-011",
+    "text": "Play an async round of Word Duel or Battleship in Us and leave a cheeky victory taunt.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-012",
+    "text": "Wake up early/stay up late to share simultaneous coffee-and-nightcap mugs across timezones.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-013",
+    "text": "Screen-share real-estate listings in an exotic coastal town with a fictional $2 million budget.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-014",
+    "text": "Take synchronized photos of the moon or sky at the exact same UTC minute and stitch them side-by-side.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-015",
+    "text": "Send a tiny flat envelope surprise: pressed leaf, photo booth strip, tea bag, and handwritten coupon.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-016",
+    "text": "Do the NYT Connections, Wordle, and Mini Crossword simultaneously on voice call comparing grids.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-017",
+    "text": "Read one chapter of the same novel aloud over FaceTime before sleep.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-018",
+    "text": "Dress up nicely from the waist up, light a candle on both desks, and have a formal three-course video dinner.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-019",
+    "text": "Create a collaborative music playlist where every song title spells out a secret acrostic sentence.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-020",
+    "text": "Play online GeoGuessr or Worldle teaming up on road signs, trees, and sun angles.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-021",
+    "text": "Prop your phone by the stove and teach your partner how to cook your signature comfort breakfast.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-022",
+    "text": "Send a three-photo \"day in my shoes\" mini photo essay at noon, 4 PM, and 9 PM.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-023",
+    "text": "Take the same silly personality or love-language quiz online and unpack every answer live.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-024",
+    "text": "Fall asleep on an audio call with gentle rain ambience playing until one of you drifts off.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-025",
+    "text": "Plan every hour of your very next reunion day in a shared note—down to the first snack after hugging.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-026",
+    "text": "Do a live closet fashion show on camera asking your partner to vote keep, style differently, or donate.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-027",
+    "text": "Watch live wildlife webcams (Monterey Bay sea otters or Katmai bears) together on screen-share.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-028",
+    "text": "Seal a digital Time Capsule in Us set to unlock on the morning of your next in-person reunion.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-029",
+    "text": "Go grocery shopping simultaneously on earbuds picking one mystery ingredient the other must cook with.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-030",
+    "text": "Play Draw & Guess in Us trying to communicate your current mood strictly in stick figures.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-031",
+    "text": "Share your screen and give a guided tour of five nostalgic childhood spots in your hometown via satellite view.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-032",
+    "text": "Swap audiobook recommendations and send timestamps whenever you hit a line that made you gasp.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-033",
+    "text": "Have a virtual tea tasting: mail each other two tea bags in a greeting card and steep them together live.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-034",
+    "text": "Play cooperative online Stardew Valley, It Takes Two, or Overcooked over voice chat.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-035",
+    "text": "Send a 30-second video tour of the prettiest tree, flower, or cloud on your block today.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-036",
+    "text": "Build custom Bitmoji or Picrew avatars of each other and reveal them simultaneously on count of three.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-037",
+    "text": "Host a Wikipedia speedrun race: both start on \" Croissant\" and race clicks to reach \"Apollo 11\" first.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-038",
+    "text": "Do a synchronized 15-minute YouTube workout or yoga flow with cameras propped on the floor.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-039",
+    "text": "Order from the same cuisine (e.g., Thai pad see ew or margherita pizza) in both cities on the same night.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-040",
+    "text": "Write five \"Open When…\" digital notes (when tired, when proud, when missing me) and schedule/send them.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-041",
+    "text": "Screen-share Canva or Pinterest and build a shared vision board for your next twelve months together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-042",
+    "text": "Play Pass the Drawing in Us—head, torso, and legs—for an instant long-distance laugh.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-043",
+    "text": "Record an ASMR-style unhinged review of whatever snack you are currently eating.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-044",
+    "text": "Compare local weather live and send a short clip of rain, wind, or sunshine outside your window.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-045",
+    "text": "Watch a live concert stream or Tiny Desk Concert session together and rate every song.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-046",
+    "text": "Set matching subtle lock-screen wallpapers (like two halves of a continuous horizon photo).",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-047",
+    "text": "Play chess or Mancala async throughout the workday—one thoughtful move between meetings.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-048",
+    "text": "Read restaurant menus in a city you plan to visit next and pick your exact appetizer, entrée, and dessert.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-049",
+    "text": "Have a \"Show and Tell\": bring three weird objects from your room onto camera with full lore.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-050",
+    "text": "Send your partner a wake-up playlist link timed to greet them before your timezone wakes up.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-051",
+    "text": "Do a synchronized sheet-mask and herbal-tea wind-down call in bathrobes.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-052",
+    "text": "Play Emoji Movie Charades in Us while waiting for trains or buses.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-053",
+    "text": "Build a shared Google Map layer pinning every place mentioned in your conversations.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-054",
+    "text": "Mail one worn cozy t-shirt or hoodie inside a zip bag so it still smells like home.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-055",
+    "text": "Watch architectural walking tours of Tokyo, Rome, or Edinburgh in 4K while chatting about side streets.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-056",
+    "text": "Host a two-person trivia night where each writes five hyper-specific questions about their own week.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-057",
+    "text": "Do parallel Sunday meal-prep on video call keeping each other company while chopping veggies.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-058",
+    "text": "Send a \"Thinking of You\" ping in Us right at a random palindrome minute like 11:11 or 2:22.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-059",
+    "text": "Learn the exact same 8-count TikTok or swing-dance step separately and perform on camera.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-060",
+    "text": "Compare sunset times in both timezones and call during whichever sunset arrives first.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-061",
+    "text": "Play Story Builder in Us—one twist sentence each throughout the afternoon.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-062",
+    "text": "Browse local animal-shelter pet profiles online together and invent dramatic backstories for every cat.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-063",
+    "text": "Send a surprise digital gift card for $6 with strict instructions: \"Go buy a warm pastry right now.\"",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-064",
+    "text": "Watch old Vine or classic YouTube comedy compilations on screen-share.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-065",
+    "text": "Do a simultaneous desk declutter sprint on camera and reveal the clean desk after ten minutes.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-066",
+    "text": "Pick a constellation visible from both latitudes tonight and step outside to spot it within the same hour.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-067",
+    "text": "Write a custom Know-Me prompt in Us about a favorite memory and wait for the blurred reveal.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-068",
+    "text": "Practice speaking five minutes of a foreign language you both want to travel with—terrible accents encouraged.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-069",
+    "text": "Do an unboxing together on video call when a care package finally lands.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-070",
+    "text": "Play online Codenames Duet cooperative word-clue missions together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-071",
+    "text": "Have a virtual bookstore date: browse separate local bookshops on earbuds and buy one paperback each.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-072",
+    "text": "Send a voice note singing \"Happy Tuesday\" or an improvised jingle about their day.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-073",
+    "text": "Compare fridge interiors on live video and challenge your partner to invent a meal out of yours.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-074",
+    "text": "Watch NASA ISS live Earth-orbit camera feeds together while talking late at night.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-075",
+    "text": "Create a shared countdown widget date in Us for your next visit and sync it to both calendars.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-076",
+    "text": "Play Would You Rather in Us and guess each other’s picks across five rounds.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-077",
+    "text": "Sketch what sits directly across from your desk right now and text the photo swap.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-078",
+    "text": "Listen to the exact same 30-minute podcast on your separate commutes, then debrief immediately.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-079",
+    "text": "Design a custom couple cocktail and mocktail using overlapping pantry mixers on video.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-080",
+    "text": "Play \"Camera Roll Roulette\": partner picks a random number 1–500, and you share that photo’s story.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-081",
+    "text": "Watch an episode of a cooking competition and vote who gets eliminated ten minutes in.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-082",
+    "text": "Send a postcard from your own city as if you were a melodramatic 19th-century explorer.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-083",
+    "text": "Do a guided watercolor or Bob Ross digital paint-along using tablet or free browser canvas.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-084",
+    "text": "Share screen on Flightradar24 picking random overhead airplanes and guessing where passengers are headed.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-085",
+    "text": "Have a \"Coffee Shop Window\" call: both sit at local cafés on video sipping espresso together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-086",
+    "text": "Play 20 Questions async in Us during lunch breaks.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-087",
+    "text": "Record a silent 10-second grin clip whenever something reminds you of them today.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-088",
+    "text": "Build an itinerary for a fictional zero-budget weekend if your partner visited YOUR city tomorrow.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-089",
+    "text": "Play online skribbl.io or Gartic Phone two-player mode for chaotic drawing laughs.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-090",
+    "text": "Read dramatic Shakespearean sonnets or pop-song lyrics in deadpan news-anchor voices on call.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-091",
+    "text": "Swap Kindle/article highlights from the best thing each of you read this week.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-092",
+    "text": "Do a synchronized candle blow-out wish at the end of your nightly video call.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-093",
+    "text": "Order identical weird international snacks online and taste-test every wrapper live together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-094",
+    "text": "Play Ultimate Tic-Tac-Toe in Us—nine mini-boards of long-distance friendly rivalry.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-095",
+    "text": "Take a virtual walk down memory lane pinning three past hangout spots onto your Us World Map.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-096",
+    "text": "Send an audio tour narrating your childhood bedroom or favorite park bench.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-097",
+    "text": "Have a Sunday planning date sharing calendars and cheering on each other’s big moments for the week.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-098",
+    "text": "Watch sunset live cams from Hawaii, Santorini, or Kyoto together when it’s raining at home.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-099",
+    "text": "Play Rock Paper Scissors (Best of 5) in Us to settle who picks Friday’s watch-party movie.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-100",
+    "text": "Mail a small puzzle with a loving message written across the back—they must assemble it to read!",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-101",
+    "text": "Do a 10-minute stretching cool-down together on FaceTime right before brushing teeth.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-102",
+    "text": "Compare Spotify \"On Repeat\" playlists and explain your most embarrassing top track.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-103",
+    "text": "Screen-share an online interior-design planner and furnish a fictional loft studio together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-104",
+    "text": "Play Trivia Duel in Us across five categories.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-105",
+    "text": "Have an indoor camping video date: dim lights, hold flashlights under chins, and tell spooky stories.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-106",
+    "text": "Send a noon voice memo listing three specific things you adore about them today.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-107",
+    "text": "Swipe twenty titles in Watch-Party Matcher independently and celebrate whatever pops up as a Match!",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-108",
+    "text": "Take screenshots during your video call making matching goofy faces for your Polaroid wall.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-109",
+    "text": "Listen to Radio Garden spinning the 3D globe to tune into live local radio stations from Madagascar to Reykjavík.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-110",
+    "text": "Play Word Chain in Us keeping a streak going across an entire day.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-111",
+    "text": "Brew tea simultaneously, close your eyes on audio call, and spend five quiet minutes just breathing together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-112",
+    "text": "Draft a shared packing list for your next trip so excitement feels tangibly close.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-113",
+    "text": "Watch classic movie trailers from the 1970s–2000s and draft a three-film weekend marathon.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-114",
+    "text": "Mail polaroid prints or drugstore 4x6 prints of favorite phone photos with captions scribbled on the back.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-115",
+    "text": "Play Anagrams Scramble in Us to wake up sleepy morning brains.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-116",
+    "text": "Have a \" Pajama Brunch\" video call on Sunday morning cooking pancakes simultaneously.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-117",
+    "text": "Compare childhood report-card teacher comments or baby photos held up to the webcam.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-118",
+    "text": "Do an online escape room browser game screen-sharing clues and padlocks.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-119",
+    "text": "Send each other one poem or song lyric before bed with zero context required.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-120",
+    "text": "Play Connect Four in Us best two-out-of-three.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-121",
+    "text": "Walk through a botanical conservatory or quiet park filming slow peaceful panning clips for your partner.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-122",
+    "text": "Host a \"Shark Tank\" pitch night proposing three ridiculous inventions to each other.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-123",
+    "text": "Order a matching paperback from an indie bookstore shipped to both addresses for a two-person book club.",
+    "category": "Long-Distance / Virtual",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-124",
+    "text": "Play Memory Match in Us taking turns flipping pairs.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-125",
+    "text": "Share your favorite comfort YouTube video from five+ years ago that still makes you crack up.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-126",
+    "text": "Write down five small details about your partner’s voice or laugh and send it as a surprise text.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-127",
+    "text": "Do a live taste-test of three hot sauces or jams from your fridge grading heat and flavor.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-128",
+    "text": "Play Reversi / Othello in Us over evening tea.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-129",
+    "text": "Take a simultaneous 20-minute power nap on call and wake up together to an acoustic alarm.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-130",
+    "text": "Browse museum gift shops online picking imaginary $25 souvenirs for each other.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-131",
+    "text": "Play This or That in Us to see how many gut preferences match.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-132",
+    "text": "Record a fake travel-vlog tour of your own kitchen as if it were an exotic five-star resort.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-133",
+    "text": "Watch Olympic figure skating or gymnastics finals replays scoring routines like strict judges.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-134",
+    "text": "Send a morning coffee selfie every day for three days wearing a different absurd hat or prop.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-135",
+    "text": "Play Checkers in Us with multi-jump bragging rights on the line.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-136",
+    "text": "Explore NASA’s Astronomy Picture of the Day archive typing in both of your birthdays.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-137",
+    "text": "Have a virtual wine, cider, or craft-soda tasting comparing tasting notes over candlelight.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-138",
+    "text": "Write a collaborative ten-line love poem alternating one line via text message.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-139",
+    "text": "Watch street-food preparation videos from Taiwan and Osaka while eating takeout noodles together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-140",
+    "text": "Send a calendar invite for a formal 45-minute \"Date Night\" with dress code and agenda attached.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-141",
+    "text": "Play online chess puzzles cooperatively discussing every move before clicking.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-142",
+    "text": "Create a shared album of memes and animal videos saved strictly for cheering up tough days.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-143",
+    "text": "Do a guided visualization together describing a sunny beach walk step by step.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-144",
+    "text": "Compare local supermarket snacks on live video down the international foods aisle.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-145",
+    "text": "Send a voice memo recounting the exact dream or thought you woke up with.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-146",
+    "text": "Play Hangman in Us using movie titles or places you want to visit.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-147",
+    "text": "Watch a Bob Ross episode while both sketching along in ballpoint pen on scrap paper.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-148",
+    "text": "Mail a tiny pocket token (smooth pebble, guitar pick, origami heart) to carry in their coat.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-149",
+    "text": "Have a \"No Work Talk\" hour on call talking strictly about weird hypotheticals and daydreams.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-150",
+    "text": "Screen-share Google Earth 3D flying through the Grand Canyon, Swiss Alps, and Kyoto temples.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-151",
+    "text": "Play online Sporcle geography or movie-quote quizzes teaming up to beat the clock.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-152",
+    "text": "Record a two-minute video message for your partner to watch right after landing from a long flight or shift.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-153",
+    "text": "Compare handwritten signatures, cursive alphabets, and doodles held up to the camera.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-154",
+    "text": "Watch an episode of Taskmaster together and pause before each task to invent how you would solve it.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-155",
+    "text": "Send a surprise midday UberEats/boba iced tea with a punny delivery note.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-156",
+    "text": "Do a 5-minute gratitude exchange naming one thing your partner did this week that made distance feel smaller.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-157",
+    "text": "Create a shared list of \"First 48 Hours Together\" simple pleasures—no fancy plans, just grocery walks and hugs.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-158",
+    "text": "Watch old family home-video clips digitized on your phone and introduce childhood-you.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-159",
+    "text": "Play \"Guess the Song from Lyrics Read Deadpan\": recite chorus lyrics like a legal contract.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-160",
+    "text": "Have a virtual origami folding race via webcam following the same diagram.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-161",
+    "text": "Send a photo of your current view right now and ask your partner to caption it like a museum plaque.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-162",
+    "text": "Listen to a classic vinyl-rip album synchronized via countdown in the dark with headphones on.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-163",
+    "text": "Make a shared list of ten inside jokes in Us Vault so none of them ever get forgotten.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-164",
+    "text": "Do simultaneous morning journaling on video call over coffee before starting work.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-165",
+    "text": "Watch slow-motion baking or pottery videos before bed to wind down nervous systems together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-166",
+    "text": "Mail a custom crossword puzzle made online where every clue references your relationship.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-167",
+    "text": "Play Dots and Boxes in Us fighting playfully over the final chain of squares.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-168",
+    "text": "Take a virtual night walk pointing your camera up at lit city buildings or quiet neighborhood stars.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-169",
+    "text": "Draft a fake Michelin-star review of whatever humble dinner you just cooked for yourself.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-170",
+    "text": "Watch classic Pixar short films (Geri’s Game, Piper, Bao, Paperman) together in twenty cozy minutes.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-171",
+    "text": "Swap childhood favorite candy recommendations and hunt them down at corner stores.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-172",
+    "text": "Play \"Two Truths and a Wish\": two real tiny things from today and one wish for next month.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-173",
+    "text": "Screen-share ticket sites for concerts or festivals six months out and pick a dream date to meet up.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-174",
+    "text": "Send a goodnight voice note whispering three things you look forward to doing side-by-side.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-175",
+    "text": "Do a virtual library study hall with a 25-minute Pomodoro timer and 5-minute kiss/chat breaks.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-176",
+    "text": "Compare local bakery pastries on Saturday morning FaceTime and judge crumb structure.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-177",
+    "text": "Play Mancala in Us—capturing stones and chaining extra turns across miles.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-178",
+    "text": "Watch live train-station or harbor webcams from Venice or Tokyo imagining stepping into frame together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-179",
+    "text": "Write a mini time-travel postcard dated five years in the future describing your shared apartment.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-180",
+    "text": "Do a live blindfolded snack guess where you pick three pantry items while your partner watches on video.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-181",
+    "text": "Share three songs that remind you of early dating butterflies and explain why.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-182",
+    "text": "Watch an episode of a cozy cooking show like Salt Fat Acid Heat and pick Sunday’s recipe.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-183",
+    "text": "Send a midday photo of your pet, houseplant, or coffee mug \"saying hi\" on your behalf.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-184",
+    "text": "Play online Battleship or chess while eating lunch together across timezones.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-185",
+    "text": "Read absurd Craigslist \"Missed Connections\" or funny local news headlines aloud on call.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-186",
+    "text": "Set up a shared photo widget album of your favorite snapshots together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-187",
+    "text": "Have a \" Pajama Karaoke\" duet singing shamelessly out of sync over video latency.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-188",
+    "text": "Mail two Polaroid frames or stickers tucked inside a birthday/just-because card.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-189",
+    "text": "Watch a sunset timelapse from your window and send the compressed 10-second clip.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-190",
+    "text": "Play \"Desert Island Draft\": snake-draft five albums, five foods, and five movies over voice call.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-191",
+    "text": "Do a 3-minute eye-contact quiet smile at the start of a video call before launching into busy day recaps.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-192",
+    "text": "Browse vintage travel posters online and pick three cities for your someday wall.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-193",
+    "text": "Send an unexpected calendar invite titled \"Mandatory Hug Debt Collection\" on your reunion date.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-194",
+    "text": "Watch funny animal compilation reels saving only the true 10/10 winners to watch live together.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-195",
+    "text": "Do a synchronous Sunday evening stretch and herbal tea wind-down.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-196",
+    "text": "Write a new inside-joke custom Roulette pick into Us right after hanging up.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-197",
+    "text": "Listen to thunderstorm sounds synchronized while reading the same short essay online.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-198",
+    "text": "Compare local grocery prices on three random items like avocados, butter, and chocolate.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-199",
+    "text": "Play \"First Impression Confession\": share one completely wrong assumption you made in week one.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-200",
+    "text": "Watch classic Mr. Bean or Buster Keaton silent slapstick episodes where audio lag never matters.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-201",
+    "text": "Send a voice note right before boarding a train or walking into work saying why you’re grateful for them.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-202",
+    "text": "Design an imaginary café menu owned by the two of you with signature named drinks.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-203",
+    "text": "Play \"Emoji Story\": summarize your entire workday using strictly eight emojis for them to translate.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-204",
+    "text": "Watch a nature documentary ocean episode in dark rooms feeling like you’re at an aquarium date.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-205",
+    "text": "Mail a pressed wildflower taped cleanly onto heavyweight cardstock with a date and coordinates.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-206",
+    "text": "Do a quick Friday cheers across webcams with whatever mug, glass, or water bottle is in reach.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-207",
+    "text": "Read out loud from a favorite childhood chapter book like Roald Dahl or Winnie-the-Pooh.",
+    "category": "Long-Distance / Virtual",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-208",
+    "text": "Play \"Alphabet Gratitude\": trade A-to-Z appreciations about each other until you reach Z.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-209",
+    "text": "Check your partner’s local 7-day weather forecast so you can remind them gently to pack an umbrella.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-210",
+    "text": "Watch a stop-motion short film and rate the tiny background props.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-211",
+    "text": "Do a \"No Complaints, Only Wins\" ten-minute celebration call hyping up even tiny victories.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-212",
+    "text": "Create a shared bucket list note of 15 restaurants and cafés waiting for your next visit.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-213",
+    "text": "Play a gentle evening round of Know-Me in Us and leave a sweet emoji reaction on the reveal.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-214",
+    "text": "Count down 3-2-1 to blow a kiss at the lens before hanging up for sleep.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-ld-215",
+    "text": "End the week picking next weekend’s Watch-Party movie match and adding it to your calendars.",
+    "category": "Long-Distance / Virtual",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  }
+]

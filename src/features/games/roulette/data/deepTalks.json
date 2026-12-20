@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rl-dt-001",
+    "text": "Answer three \"Deep & Thoughtful\" cards in Us Know-Me with phones silenced afterward to unpack your reveals.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-002",
+    "text": "Share three specific moments from the past month when you felt especially loved by your partner.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-003",
+    "text": "Take turns completing \"Something I’ve never thanked you properly for is…\" three times each.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-004",
+    "text": "Walk through the Arthur Aron 36 Questions—picking five from Set II and Set III over candlelight.",
+    "category": "Deep Talks & Connection",
+    "duration": "long",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-005",
+    "text": "Map out your \"Energy Menu\": tell each other what helps most when at 10%, 40%, and 80% social battery.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-006",
+    "text": "Share the story of a childhood teacher, relative, or friend who quietly shaped how you care for people.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-007",
+    "text": "Do a gentle monthly relationship check-in: What felt great lately? What felt rushed? One small wish for next month?",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-008",
+    "text": "Sit knee-to-knee holding hands and maintain soft, unhurried eye contact for two full quiet minutes.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-dt-009",
+    "text": "Tell each other which qualities in your partner you hope never change even fifty years from now.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-010",
+    "text": "Discuss your personal \"Love Maps\": name each other’s current biggest stressor, quiet hope, and comfort craving.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-011",
+    "text": "Write a short appreciation letter by hand for ten minutes in the same room, then trade and read silently.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-012",
+    "text": "Talk about what \"rest\" actually means to each of you when weekend styles differ.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-013",
+    "text": "Share a moment before you met when you went through something hard that secretly made you gentler.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-014",
+    "text": "Ask each other: \"When do you feel proudest of yourself lately—even if nobody else clapped for it?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-015",
+    "text": "Compare your earliest memories of what you thought grown-up romance looked like as ten-year-olds.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-016",
+    "text": "Discuss one fear or hesitation about the future with a strict \"listen to understand, zero fixing\" pact.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-017",
+    "text": "Share the exact moment each of you internally shifted from \"I like them\" to \"Oh, this is serious.\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-018",
+    "text": "Talk through your five love languages ranked 1-to-5 today—and notice how rankings shifted since year one.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-019",
+    "text": "Ask: \"What is a tiny daily stress I could easily lift off your plate once in a while?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-020",
+    "text": "Describe your ideal ordinary Tuesday five years in the future from 7 AM coffee to 10 PM lights out.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-021",
+    "text": "Share three songs from different eras of your life that explain chapters of who you were before meeting.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-022",
+    "text": "Talk about how each of you prefers to repair and reconnect after a grumpy misunderstanding.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-023",
+    "text": "Ask: \"Which dream of yours feels slightly scary to say out loud because you want it so badly?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-024",
+    "text": "Trade three compliments that have zero to do with appearance or productivity.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-025",
+    "text": "Reflect on a hard week you navigated together in the past and name what you did right as teammates.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-026",
+    "text": "Discuss money stories gently: what was the unspoken vibe around saving versus splurging growing up?",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-027",
+    "text": "Share what makes you feel most desired and romantically pursued during busy everyday weeks.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-028",
+    "text": "Ask: \"If we had a protected ritual every Sunday evening for twenty minutes, what would make it sacred?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-029",
+    "text": "Tell the full story behind your middle name, nickname, or a family heirloom you cherish.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-030",
+    "text": "Share one belief you held strongly at twenty that life gently humbled out of you.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-031",
+    "text": "Ask each other: \"When I’m venting, how would you like me to signal whether I want comfort, distraction, or solutions?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-032",
+    "text": "Name three things about your partner’s character that make you trust them when you’re not in the room.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-033",
+    "text": "Talk about which traditions from your upbringing you want to bring forward and which to leave behind.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-034",
+    "text": "Share a moment when your partner surprised you by reacting way calmer or kinder than you braced for.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-035",
+    "text": "Ask: \"What adventure or creative risk would you attempt if you knew I’d cheer just as loud if it flopped?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-036",
+    "text": "Do a \"Rose, Thorn, and Bud\" check-in: one highlight, one tough spot, and one thing you’re looking forward to.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-037",
+    "text": "Discuss what \"adventure\" vs. \"homebody sanctuary\" balance feels healthiest for your shared calendar.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-038",
+    "text": "Share which physical touch—forehead kiss, hand squeeze, back scratch, long hug—grounds your nervous system fastest.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-039",
+    "text": "Ask: \"What part of yourself do you feel emerges only when it’s just the two of us?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-040",
+    "text": "Talk about friendships and community: who in your wider circle energizes you both right now?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-041",
+    "text": "Seal two private Time Capsules in Us telling each other what you admire most during this exact chapter.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-042",
+    "text": "Ask: \"Is there anything small you’ve been holding back from bringing up because you didn’t want to ruin a cozy mood?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-043",
+    "text": "Share three places in the world that made you feel awe and why you want to stand there together.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-044",
+    "text": "Discuss your relationship motto if it had to fit in six warm words.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-045",
+    "text": "Ask: \"When you look at photos of yourself as a little kid, what do you want to tell that kid?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-046",
+    "text": "Name one habit your partner has taught you simply by example that made your life better.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-047",
+    "text": "Talk about how you want to celebrate wins—big promotions and tiny personal breakthroughs alike.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-048",
+    "text": "Share what \"growing old gracefully together\" looks like in your imagination.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-049",
+    "text": "Ask: \"What question have you secretly hoped I would ask you lately?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-050",
+    "text": "Tell each other the exact sensory details—smell, sound, light—you associate with feeling safe together.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-051",
+    "text": "Discuss boundaries with technology: where should phones never be invited in your shared space?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-052",
+    "text": "Share a time someone showed you unexpected grace when you made a real mistake.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-053",
+    "text": "Ask: \"What makes you feel most played-with and lighthearted on a stressful week?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-054",
+    "text": "Reflect on your very first month together—what feels deeper and easier today than back then?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-055",
+    "text": "Talk about travel styles: early-bird museum sprinter or unhurried two-hour café lingerer—and your sweet spot between!",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-056",
+    "text": "Share one insecurity that has softened noticeably because of how your partner loves you.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-057",
+    "text": "Ask: \"If we took a sabbatical month together three years from now, what would nourish us most?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-058",
+    "text": "Name three tiny micro-moments from ordinary weekdays that secretly mean everything to you.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-059",
+    "text": "Talk through your personal definitions of success if nobody outside your front door could ever see or judge.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-060",
+    "text": "Share which book, film, or album cracked your heart open during a formative year.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-061",
+    "text": "Ask: \"How can I better protect your solo recharge time without either of us feeling distant?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-062",
+    "text": "Tell each other what you thought right after your very first goodbye.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-063",
+    "text": "Discuss generosity and legacy: what kind of warmth do you want people to feel after visiting your home?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-064",
+    "text": "Share one lesson about patience that loving each other has gently taught you.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-065",
+    "text": "Ask: \"When you’re quiet in the car or on a walk, what kind of pleasant daydream are you usually inside?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-066",
+    "text": "Trade stories of the bravest decision each of you ever made before meeting.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-067",
+    "text": "Talk about seasonal rhythms: which month of the year tends to drain you and how can the other buffer it?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-068",
+    "text": "Share three ways your partner makes you laugh when nobody else could.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-069",
+    "text": "Ask: \"What does feeling ‘chosen’ every day look like in small actions to you?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-070",
+    "text": "Discuss a value you both share even though you arrived at it from totally different life paths.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-071",
+    "text": "Share one thing you’re actively unlearning right now and ask for gentle cheering along the way.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-072",
+    "text": "Ask: \"Which memory of us would you replay first if your mind were a cinema tonight?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-073",
+    "text": "Talk about holidays and birthdays: what makes a birthday feel genuinely relaxing vs. performative to you?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-074",
+    "text": "Name the exact moment recently when you looked across the room and felt a wave of fondness.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-075",
+    "text": "Ask: \"What kind of curiosity from me makes you feel most seen?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-076",
+    "text": "Share what \"teamwork\" meant during a moment when plans went sideways.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-077",
+    "text": "Discuss one skill or art form you admire from afar and brainstorm a low-stakes way to taste it.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-078",
+    "text": "Ask: \"When you feel overwhelmed by the news or world, what restores your hope fastest?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-079",
+    "text": "Tell each other three things you find quietly magnetic about the way the other moves through a room.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-080",
+    "text": "Talk about forgiveness: what makes letting go of small friction feel clean and complete?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-081",
+    "text": "Share a childhood wish that actually came true in an unexpected sideways form.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-082",
+    "text": "Ask: \"If you could gift me total peace of mind about one worry I carry, which worry would you erase?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-083",
+    "text": "Reflect on distance or time apart: what strength did missing each other build that closeness now enjoys?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-084",
+    "text": "Name three qualities in your partner you hope rub off on you more every year.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-085",
+    "text": "Ask: \"What makes a house feel alive to you—music, cooking smells, plants, books, open windows?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-086",
+    "text": "Share an early vulnerability you risked saying out loud and how relieved you felt afterward.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-087",
+    "text": "Discuss how you can signal \"I need a ten-minute hug with zero questions\" using a single code word.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-088",
+    "text": "Ask: \"What are you quietly proudest of about how the two of us communicate?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-089",
+    "text": "Share three non-material riches currently abundant in your life together.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-090",
+    "text": "Talk about mentorship and elders: whose long marriage or partnership inspired you most growing up?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-091",
+    "text": "Ask: \"Where in your life right now could you use a little gentler self-talk—and how can I echo it?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-092",
+    "text": "Share what first made you trust your partner with your unfiltered weirdness.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-093",
+    "text": "Discuss one bucket-list dream you’d love to move from \"someday\" onto next year’s actual calendar.",
+    "category": "Deep Talks & Connection",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-094",
+    "text": "Ask: \"When you picture waking up beside me ten years from now, what makes you smile first?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-095",
+    "text": "Trade stories of a stranger’s random kindness you have never forgotten.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-096",
+    "text": "Share what song feels most like the emotional anthem of your relationship right now.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-097",
+    "text": "Ask: \"How has our love changed the way you treat yourself?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-098",
+    "text": "Talk about playfulness: what silly ritual of yours keeps heavy weeks buoyant?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-099",
+    "text": "Name one promise you quietly renew to your partner internally without making a speech about it.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-100",
+    "text": "Ask: \"What would make this coming weekend feel truly restorative for your heart?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-101",
+    "text": "Share three moments when you felt deeply respected during a disagreement.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-102",
+    "text": "Discuss which season of your relationship so far taught you the deepest tenderness.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-103",
+    "text": "Ask: \"If we wrote a letter of advice back to ourselves on our very first date, what three lines go in?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-104",
+    "text": "Share one tiny thing your partner did today—or yesterday—that didn’t go unnoticed.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-105",
+    "text": "Talk about dreams while sleeping: what recurring dream landscape shows up for you?",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-106",
+    "text": "Ask: \"When do you feel most creatively alive?\"",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-107",
+    "text": "Name three reasons you’re glad it was specifically the two of you who found each other.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-108",
+    "text": "Hold hands in quiet darkness before sleep and each whisper one hope for tomorrow.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-109",
+    "text": "Write down your favorite takeaway from tonight’s talk as a milestone note in Us.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-dt-110",
+    "text": "End with a thirty-second forehead-to-forehead exhale saying nothing at all.",
+    "category": "Deep Talks & Connection",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": false
+  }
+]

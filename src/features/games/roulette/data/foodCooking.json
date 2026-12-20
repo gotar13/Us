@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "rl-fc-001",
+    "text": "Roll homemade fresh pasta dough using a wine bottle if you don’t own a rolling pin.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-002",
+    "text": "Host a \"Chopped\" pantry challenge: pick three random shelf ingredients the other must work into dinner.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-003",
+    "text": "Bake focaccia bread dimpled with olive oil, flaky sea salt, and rosemary sprigs arranged like flowers.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-004",
+    "text": "Do a blindfolded taste test of five different cheeses or olive oils rating each on a scorecard.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-005",
+    "text": "Make homemade pizza dough and shape your pizzas into crooked hearts with custom half-and-half toppings.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-006",
+    "text": "Fold thirty pan-fried dumplings or gyoza side-by-side at the table while music plays.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-007",
+    "text": "Host a street-taco bar night with homemade pickled red onions, cilantro-lime crema, and charred tortillas.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-008",
+    "text": "Bake warm cinnamon rolls from scratch so the entire apartment smells like a bakery.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-009",
+    "text": "Do a progressive three-stop food crawl: drinks at spot A, main dish at spot B, gelato at spot C.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-010",
+    "text": "Make authentic stovetop risotto taking turns stirring warm broth ladle by ladle with a glass of wine.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-011",
+    "text": "Create a colourful mezze grazing board with hummus, olives, pita triangles, grapes, and roasted peppers.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-012",
+    "text": "Flip Japanese soufflé pancakes or classic buttermilk stacks competing for golden-brown perfection.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-013",
+    "text": "Visit an international grocery market together and buy five unfamiliar snacks and drinks to sample at home.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-014",
+    "text": "Simmer a rich French onion soup topped with broiled Gruyère crostini on a chilly night.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-015",
+    "text": "Make DIY bubble tea at home with brown-sugar tapioca pearls and chilled black or jasmine tea.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-016",
+    "text": "Bake a rustic fruit galette—zero pie-pan stress, just folded flaky crust around spiced apples or berries.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-017",
+    "text": "Host a ramen upgrade lab: dress up instant ramen with jammy 6-minute eggs, scallions, nori, and sesame oil.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-018",
+    "text": "Caramelize onions slowly for forty-five minutes to crown ultimate gourmet smashburgers.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-019",
+    "text": "Make fresh guacamole and pico de gallo in bowls and taste-test three local tortilla chip brands.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-020",
+    "text": "Try baking French macarons or eclairs together—embracing hollow shells with good humor!",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-021",
+    "text": "Build DIY Vietnamese spring rolls in warm rice paper at the table dipping into peanut sauce.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-022",
+    "text": "Have a \"Tapas & Sangria\" kitchen counter night cooking patatas bravas and garlic shrimp.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-023",
+    "text": "Make dark-chocolate molten lava cakes in ramekins timed for a gooey center reveal.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-024",
+    "text": "Order takeout from two different spots, plate everything onto real ceramic dishes, and dine by candlelight.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-025",
+    "text": "Bake homemade chocolate-chip cookies browned-butter style and sprinkle flaky Maldon salt on top.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-026",
+    "text": "Make traditional shakshuka—eggs poached in spiced tomato-pepper sauce—scooped up entirely with crusty bread.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-027",
+    "text": "Host a blind hot-chocolate or iced-coffee taste-off comparing homemade against your favorite local café.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-028",
+    "text": "Roll homemade sushi hand-rolls (temaki) in crisp nori cones right at the dinner table.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-029",
+    "text": "Cook a recipe passed down by one of your grandparents while sharing family kitchen stories.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-030",
+    "text": "Make crispy Korean scallion pancakes (pajeon) with soy-vinegar dipping sauce on a rainy evening.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-031",
+    "text": "Churn no-machine ice cream using whipped cream, sweetened condensed milk, and crushed pistachios or berries.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-032",
+    "text": "Build ultimate gourmet grilled cheeses pairing brie, green apple slices, and hot honey on sourdough.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-033",
+    "text": "Visit a Saturday morning farmers’ market with $20 cash and build lunch strictly from market stalls.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-034",
+    "text": "Make classic tiramisu together the night before so espresso-soaked layers meld into velvet.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-035",
+    "text": "Host an around-the-world spice night trying Ethiopian, Georgian, or Peruvian flavors for the first time.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-036",
+    "text": "Bake mini lemon-curd tarts or key-lime bars for tangy sunshine in winter.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-037",
+    "text": "Make homemade gnocchi from baked potatoes, rolling each pillow across fork tines.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-038",
+    "text": "Set up a waffle brunch board with berry compote, whipped mascarpone, and crispy bacon or fruit.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-039",
+    "text": "Shake zero-proof botanical mocktails using muddled basil, grapefruit juice, ginger beer, and crushed ice.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-040",
+    "text": "Roast a whole garlic bulb until buttery soft to spread onto toasted baguette slices.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-041",
+    "text": "Have a nostalgic \"after-school snack\" platter: apple wedges with peanut butter, cheese cubes, and pretzels.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-042",
+    "text": "Bake banana bread swirled with tahini or dark chocolate chunks using spotty counter bananas.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-043",
+    "text": "Make authentic Cacio e Pepe mastering the pasta-water-and-Pecorino emulsion together.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-044",
+    "text": "Split three different pastries and two coffees at a neighborhood bakery you have never walked into before.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-045",
+    "text": "Cook fragrant Thai green or red coconut curry loaded with snap peas, basil, and jasmine rice.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-046",
+    "text": "Make caramel-dipped crisp autumn apple slices dusted with crushed pecans and sea salt.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-047",
+    "text": "Host a homemade pierogi or empanada crimping assembly line with music turned up.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-048",
+    "text": "Make French crêpes—one savory ham-and-Gruyère round followed by Nutella-and-strawberry folds.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-049",
+    "text": "Test three different salsas or hot sauces ranked mild-to-spicy mini-Hot-Ones style with milk on standby!",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-050",
+    "text": "Bake warm cheddar-chive scones or buttermilk biscuits served straight from the baking sheet.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-051",
+    "text": "Make Spanish tortilla Española (olive-oil potato-and-onion omelet) and execute the brave plate flip together!",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-052",
+    "text": "Create custom granola clusters in the oven with maple syrup, oats, pecans, and dried cherries.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-053",
+    "text": "Have an \"Appetizers Only\" dinner ordering or cooking four fun starters instead of entrées.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-054",
+    "text": "Make chilled Vietnamese iced coffee with sweetened condensed milk dripped slowly over ice.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-055",
+    "text": "Poach pears gently in spiced hibiscus tea or red wine served warm over vanilla ice cream.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-056",
+    "text": "Cook sizzling cast-iron fajitas at home with charred bell peppers and warm flour tortillas.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-057",
+    "text": "Bake chewy everything-bagel pretzel bites boiled in baking-soda water with mustard cheese dip.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-058",
+    "text": "Make Greek tzatziki, lemony potatoes, and warm flatbreads for a Mediterranean kitchen escape.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-059",
+    "text": "Host a blind apple-variety tasting comparing Honeycrisp, Pink Lady, Granny Smith, and Cosmic Crisp.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-060",
+    "text": "Simmer comforting chicken or mushroom congee topped with crispy shallots and chili crisp.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-061",
+    "text": "Make classic bruschetta rubbing raw garlic cloves across grilled sourdough piled with basil tomatoes.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-062",
+    "text": "Bake fudgy olive-oil brownies sprinkled with espresso powder and flaky salt.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-063",
+    "text": "Try making hand-pulled biang-biang belt noodles slapping dough strips loudly against the counter!",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-064",
+    "text": "Put together a DIY yogurt parfait or acai bowl bar with toasted coconut and cacao nibs.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-065",
+    "text": "Cook crispy-skin salmon or glazed tofu bowls over coconut rice with quick-pickled cucumbers.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-066",
+    "text": "Make traditional British scones with clotted cream (or whipped mascarpone) and strawberry jam.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-067",
+    "text": "Do a late-night diner pie-and-decaf run sitting on the same side of a vinyl booth.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-068",
+    "text": "Carve out crusty bread bowls to fill with creamy broccoli-cheddar or roasted tomato soup.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-069",
+    "text": "Make homemade pesto in a mortar-and-pestle or blender with toasted pine nuts and fresh basil leaves.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-070",
+    "text": "Bake miniature Pavlova meringue clouds topped with whipped cream and passionfruit or raspberries.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-071",
+    "text": "Host an Italian aperitivo hour at 6 PM: spritzes, green Castelvetrano olives, and salted potato chips.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-072",
+    "text": "Cook smoky black-bean quesadillas crisped in a skillet with charred corn salsa.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-073",
+    "text": "Make cinnamon-sugar churros or apple cider donut holes tossed warm in a paper bag.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-074",
+    "text": "Try cooking one dish written strictly from memory without checking measurements—then taste the result!",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-075",
+    "text": "Build towering NYC bodega-style breakfast sandwiches on toasted Kaiser rolls.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-076",
+    "text": "Make chilled mango sticky rice drizzled with salted coconut cream.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-077",
+    "text": "Infuse a small jar of honey with crushed chili flakes or fresh rosemary sprigs for future pizzas.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-078",
+    "text": "Cook butter-basted steak or king oyster mushrooms with rosemary and smashed crispy garlic potatoes.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-079",
+    "text": "Bake a Basque burnt cheesecake—impossible to overbake and gloriously caramelized on top.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-080",
+    "text": "Make street-style elote (Mexican grilled corn) slathered with lime mayo, cotija, and chili powder.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-081",
+    "text": "Do a local food-truck hunt splitting one item from two trucks parked at a courtyard.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-082",
+    "text": "Make comforting Japanese curry roux over fluffy short-grain rice on a cold evening.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-083",
+    "text": "Bake almond biscotti twice-baked specifically for dunking into weekend cappuccinos.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-084",
+    "text": "Assemble colorful poke or bibimbap bowls arranging seven vibrant toppings like wheel spokes.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-085",
+    "text": "Make homemade lemonade or limeade squeezed entirely by hand with mint leaves from the window.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-086",
+    "text": "Cook caramelized banana Foster over oatmeal or French toast in five skillet minutes.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-087",
+    "text": "Host a \"Color Dinner\": every ingredient and drink on the plate must match one chosen color!",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-088",
+    "text": "Make flaky puff-pastry tartlets topped with caramelized onions, goat cheese, and thyme.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-089",
+    "text": "Brew cold-brew coffee concentrate overnight in a mason jar for smooth iced mornings.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-090",
+    "text": "Cook garlicky shrimp scampi or white-bean lemon pasta in fifteen minutes flat.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-091",
+    "text": "Bake peanut-butter blossom cookies pressing chocolate kisses into warm centers together.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-092",
+    "text": "Make homemade ricotta cheese in twenty minutes using whole milk, lemon juice, and cheesecloth!",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-093",
+    "text": "Have a late-morning dim sum feast sharing bamboo steamer baskets and chrysanthemum tea.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-094",
+    "text": "Make crispy smashed potatoes brushed with garlic herb oil and dipped into lemon aioli.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-095",
+    "text": "Bake a warm skillet cookie (pizookie) and eat straight from the pan with two spoons and vanilla ice cream.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-096",
+    "text": "Prepare overnight French toast casserole on Saturday night for effortless Sunday oven magic.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-097",
+    "text": "Make refreshing watermelon-feta-mint salad drizzled with balsamic glaze on a warm evening.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-098",
+    "text": "Try rolling homemade cinnamon-sugar soft pretzels shaped into initials.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-099",
+    "text": "Cook Moroccan-spiced chickpea and apricot tagine served over fluffy lemon couscous.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-100",
+    "text": "Do a local gelateria or ice-cream parlor visit where you pick each other’s mystery two-scoop combo.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-101",
+    "text": "Make crispy rice-paper tteokbokki or sesame noodles in spicy gochujang sauce.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-102",
+    "text": "Bake olive-oil citrus cake scented with grated orange zest and powdered sugar.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-103",
+    "text": "Make classic egg-in-a-hole skillet toast stamping heart cutouts from the center bread slices.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-104",
+    "text": "Host a DIY bruschetta flight: tomato-basil, whipped ricotta-honey, and mushroom-thyme.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-105",
+    "text": "Simmer homemade marinara sauce all afternoon from San Marzano tomatoes and whole basil stems.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-106",
+    "text": "Make frozen chocolate-dipped banana bites rolled in crushed almonds for freezer movie treats.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-107",
+    "text": "Cook pad kra pao (Thai basil stir-fry) topped with a crispy lacy fried egg.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-108",
+    "text": "Bake warm blueberry crumble topped with oat streusel straight out of ceramic mugs.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-109",
+    "text": "Make homemade hummus whipped ultra-creamy with ice water and tahini.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-110",
+    "text": "Go out solely for fancy restaurant dessert and espresso at 9:30 PM dressed to the nines.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-111",
+    "text": "Cook creamy Tuscan sun-dried tomato spinach tortellini in one pan.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-112",
+    "text": "Make candied spiced pecans on parchment paper that perfume the whole house.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-113",
+    "text": "Host a hotpot or raclette table dinner simmering veggies, mushrooms, and broth right between you.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-114",
+    "text": "Bake miniature carrot-cake cupcakes piped with tangy cream-cheese frosting.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-115",
+    "text": "Make crispy parmesan polenta fries baked in the oven with marinara dipping bowls.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-116",
+    "text": "Whip Dalgona fluffy coffee foam over chilled oat milk for an afternoon pick-me-up.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-117",
+    "text": "Cook golden pan-seared halloumi tacos with slaw and pomegranate seeds.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-118",
+    "text": "Bake classic shortbread fingers pricked neatly with a fork for tea dipping.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-119",
+    "text": "Make loaded baked sweet potatoes stuffed with black beans, avocado, and chipotle lime yogurt.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-120",
+    "text": "Visit an artisanal chocolate shop and split four single-origin truffles cut cleanly in half.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-121",
+    "text": "Cook comforting Italian wedding or minestrone soup with tiny ditalini pasta and Parmesan rinds.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-122",
+    "text": "Make mango lassi smoothies blended with cardamom and Greek yogurt.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-123",
+    "text": "Bake homemade garlic knots brushed generously with parsley butter.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-124",
+    "text": "Create a breakfast taco bar on Sunday morning with scrambled eggs, avocado, cotija, and charred salsa.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-125",
+    "text": "Make dark-chocolate bark studded with pistachios, dried cranberries, and sea-salt flakes.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-126",
+    "text": "Cook buttery lemon piccata with capers over angel-hair pasta.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-127",
+    "text": "Host a tea-and-toast flight: sourdough topped four ways (cinnamon butter, avocado-chili, jam-ricotta, peanut-banana).",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-128",
+    "text": "Bake Dutch-baby puffy oven pancake dusted with lemon juice and powdered sugar—watch it rise through the oven glass!",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-129",
+    "text": "Make chilled cucumber-dill gazpacho or cold sesame noodles when it’s too warm to heat the kitchen.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-130",
+    "text": "Try flipping authentic Spanish pan con tomate rubbing ripe tomatoes onto crispy garlic toast.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-131",
+    "text": "Bake chewy snickerdoodle cookies rolled in cinnamon sugar.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-132",
+    "text": "Cook fragrant coconut lentil dal tadka tempered with sizzling cumin seeds and garlic.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-133",
+    "text": "Make homemade berry chia jam in ten minutes without pectin jars.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-134",
+    "text": "Share a giant bowl of mussels steamed in white wine and garlic with extra baguette for sopping broth.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "splurge",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-135",
+    "text": "Make crispy air-fryer or oven-baked zucchini fries coated in panko and Parmesan.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-136",
+    "text": "Bake rich Earl-Grey tea loaf cake glazed with bergamot lemon icing.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-137",
+    "text": "Assemble Mediterranean falafel pita pockets drizzled with garlicky tahini sauce.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-138",
+    "text": "Make classic New Orleans beignets or puff-pastry pillows buried under a snowdrift of powdered sugar.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-139",
+    "text": "Cook smoky shoyu ramen broth from kombu, shiitake mushrooms, ginger, and soy.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-140",
+    "text": "Host a blind sparkling-water or craft-root-beer ranking tournament.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-141",
+    "text": "Make warm caramelized onion and Gruyère French dip sandwiches with au jus cups.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-142",
+    "text": "Bake oatmeal raisin-walnut or cranberry-white-chocolate cookies for the week’s lunchboxes.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-143",
+    "text": "Cook vibrant beet-or-butternut squash risotto finished with toasted sage leaves.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-144",
+    "text": "Make homemade tortilla chips fried or baked crisp from cut corn tortillas with fresh lime salt.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-145",
+    "text": "Split a decadent bakery mille-feuille or tiramisu slice at a sidewalk café table.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-146",
+    "text": "Cook Korean bibim-guksu (spicy-sweet cold apple-kimchi noodles) in fifteen minutes.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-147",
+    "text": "Bake savory cheddar-rosemary Dutch-oven no-knead bread.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-148",
+    "text": "Make refreshing affogato floats using pistachio gelato and hot espresso.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-149",
+    "text": "Cook crispy pan-fried gnocchi tossed with brown butter, walnuts, and spinach.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-150",
+    "text": "Bake homemade strawberry shortcake biscuits piled high with macerated berries and whipped cream.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-151",
+    "text": "Make stuffed bell peppers or roasted acorn squash halves filled with herbed wild rice.",
+    "category": "Food & Cooking",
+    "duration": "long",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-152",
+    "text": "Host a midnight cereal-milk milkshake experiment blending toasted cornflakes with vanilla ice cream.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-153",
+    "text": "Cook garlicky clam or mushroom linguine finished with lemon zest and parsley.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-154",
+    "text": "Make three-ingredient peanut-butter cookies cross-hatched neatly with fork tines.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-155",
+    "text": "Try pickling crunchy quick-pickled radishes, carrots, and jalapeños in mason jars.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-156",
+    "text": "Cook fluffy Tunisian or Moroccan couscous salad with roasted chickpeas, mint, and feta.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-157",
+    "text": "Bake gooey pecan-pie bars or blondies cut into bite-size squares.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "low",
+    "remoteFriendly": false
+  },
+  {
+    "id": "rl-fc-158",
+    "text": "Make hot mulled apple juice steeped with star anise, orange wheels, and ginger slices.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "low",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-159",
+    "text": "Plate a humble home-cooked meal using tweezers and chef sauce swooshes while critiquing like Michelin inspectors.",
+    "category": "Food & Cooking",
+    "duration": "medium",
+    "cost": "free",
+    "remoteFriendly": true
+  },
+  {
+    "id": "rl-fc-160",
+    "text": "Write down your top three shared meals ever cooked together and save the recipe notes.",
+    "category": "Food & Cooking",
+    "duration": "quick",
+    "cost": "free",
+    "remoteFriendly": true
+  }
+]

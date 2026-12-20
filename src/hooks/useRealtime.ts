@@ -10,6 +10,12 @@ type RealtimeTable =
   | 'memory_places'
   | 'inside_jokes'
   | 'time_capsules'
+  | 'game_sessions'
+  | 'know_me_rounds'
+  | 'watch_party_swipes'
+  | 'watch_party_matches'
+  | 'roulette_history'
+  | 'roulette_custom_picks'
 export interface RealtimeChange {
   eventType: string
   new: Record<string, unknown>

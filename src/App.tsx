@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from './components/layout/AppShell'
 import { AuthGuard, GuestGuard } from './components/layout/AuthGuard'
@@ -14,6 +15,34 @@ import { PartnerLobby } from './features/pairing/PartnerLobby'
 import { GamesPage } from './features/games/GamesPage'
 import { MemoriesPage } from './features/memories/MemoriesPage'
 import { RelationshipPage } from './features/relationship/RelationshipPage'
+
+const GameLobby = lazy(() =>
+  import('./features/games/little-games/GameLobby').then((m) => ({ default: m.GameLobby })),
+)
+const ActiveGamePage = lazy(() =>
+  import('./features/games/little-games/ActiveGamePage').then((m) => ({
+    default: m.ActiveGamePage,
+  })),
+)
+const KnowMePage = lazy(() =>
+  import('./features/games/know-me/KnowMePage').then((m) => ({ default: m.KnowMePage })),
+)
+const WatchPartyPage = lazy(() =>
+  import('./features/games/watch-party/WatchPartyPage').then((m) => ({
+    default: m.WatchPartyPage,
+  })),
+)
+const RoulettePage = lazy(() =>
+  import('./features/games/roulette/RoulettePage').then((m) => ({ default: m.RoulettePage })),
+)
+
+function GamesRouteLoader() {
+  return (
+    <div className="grid min-h-[40dvh] place-items-center text-sm text-muted">
+      Setting up your game table…
+    </div>
+  )
+}
 
 function PairedGuard() {
   const { profile } = useAuth()
@@ -45,6 +74,46 @@ export function App() {
         <Route index element={<Navigate replace to="home" />} />
         <Route path="home" element={<DailyPage />} />
         <Route path="games" element={<GamesPage />} />
+        <Route
+          path="games/little-games"
+          element={
+            <Suspense fallback={<GamesRouteLoader />}>
+              <GameLobby />
+            </Suspense>
+          }
+        />
+        <Route
+          path="games/little-games/:sessionId"
+          element={
+            <Suspense fallback={<GamesRouteLoader />}>
+              <ActiveGamePage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="games/know-me"
+          element={
+            <Suspense fallback={<GamesRouteLoader />}>
+              <KnowMePage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="games/watch-party"
+          element={
+            <Suspense fallback={<GamesRouteLoader />}>
+              <WatchPartyPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="games/roulette"
+          element={
+            <Suspense fallback={<GamesRouteLoader />}>
+              <RoulettePage />
+            </Suspense>
+          }
+        />
         <Route path="memories" element={<MemoriesPage />} />
         <Route path="us" element={<RelationshipPage />} />
       </Route>

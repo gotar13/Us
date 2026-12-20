@@ -6,6 +6,9 @@ export type PingType = 'thinking_of_you' | 'good_morning' | 'good_night'
 export type MilestoneKind = 'countdown' | 'milestone'
 export type MilestoneCategory = 'reunion' | 'anniversary' | 'trip' | 'first' | 'moment'
 export type PlaceStatus = 'visited' | 'dream' | 'home'
+export type GameSessionStatus = 'active' | 'completed' | 'archived'
+export type WatchSwipeDecision = 'yes' | 'no' | 'super'
+export type RouletteStatus = 'pending' | 'done' | 'skipped'
 
 export type Profile = {
   id: string
@@ -135,6 +138,72 @@ export type PushSubscriptionRow = {
   updated_at: string
 }
 
+export type GameSession = {
+  id: string
+  couple_id: string
+  game_type: string
+  status: GameSessionStatus
+  current_turn_user_id: string | null
+  state_json: Json
+  winner_user_id: string | null
+  created_at: string
+  updated_at: string
+}
+
+export type KnowMeRound = {
+  id: string
+  couple_id: string
+  question_id: string
+  question_text: string
+  category: string
+  asked_by_user_id: string
+  user1_answer: string | null
+  user2_answer: string | null
+  user1_guess: string | null
+  user2_guess: string | null
+  reactions_json: Json
+  revealed_at: string | null
+  created_at: string
+}
+
+export type WatchPartySwipe = {
+  id: string
+  couple_id: string
+  user_id: string
+  item_id: string
+  decision: WatchSwipeDecision
+  created_at: string
+}
+
+export type WatchPartyMatch = {
+  id: string
+  couple_id: string
+  item_id: string
+  watched: boolean
+  matched_at: string
+}
+
+export type RouletteHistoryRow = {
+  id: string
+  couple_id: string
+  activity_id: string
+  activity_text: string
+  category: string
+  spun_by_user_id: string
+  status: RouletteStatus
+  created_at: string
+}
+
+export type RouletteCustomPick = {
+  id: string
+  couple_id: string
+  text: string
+  category: string
+  tags: string[]
+  created_by: string
+  created_at: string
+}
+
 export interface Database {
   public: {
     Tables: {
@@ -198,6 +267,42 @@ export interface Database {
         Update: Partial<Database['public']['Tables']['push_subscriptions']['Insert']>
         Relationships: []
       }
+      game_sessions: {
+        Row: GameSession
+        Insert: { id?: string; couple_id: string; game_type: string; status?: GameSessionStatus; current_turn_user_id?: string | null; state_json?: Json; winner_user_id?: string | null; created_at?: string; updated_at?: string }
+        Update: Partial<Database['public']['Tables']['game_sessions']['Insert']>
+        Relationships: []
+      }
+      know_me_rounds: {
+        Row: KnowMeRound
+        Insert: { id?: string; couple_id: string; question_id: string; question_text: string; category: string; asked_by_user_id: string; user1_answer?: string | null; user2_answer?: string | null; user1_guess?: string | null; user2_guess?: string | null; reactions_json?: Json; revealed_at?: string | null; created_at?: string }
+        Update: Partial<Database['public']['Tables']['know_me_rounds']['Insert']>
+        Relationships: []
+      }
+      watch_party_swipes: {
+        Row: WatchPartySwipe
+        Insert: { id?: string; couple_id: string; user_id: string; item_id: string; decision: WatchSwipeDecision; created_at?: string }
+        Update: Partial<Database['public']['Tables']['watch_party_swipes']['Insert']>
+        Relationships: []
+      }
+      watch_party_matches: {
+        Row: WatchPartyMatch
+        Insert: { id?: string; couple_id: string; item_id: string; watched?: boolean; matched_at?: string }
+        Update: Partial<Database['public']['Tables']['watch_party_matches']['Insert']>
+        Relationships: []
+      }
+      roulette_history: {
+        Row: RouletteHistoryRow
+        Insert: { id?: string; couple_id: string; activity_id: string; activity_text: string; category: string; spun_by_user_id: string; status?: RouletteStatus; created_at?: string }
+        Update: Partial<Database['public']['Tables']['roulette_history']['Insert']>
+        Relationships: []
+      }
+      roulette_custom_picks: {
+        Row: RouletteCustomPick
+        Insert: { id?: string; couple_id: string; text: string; category: string; tags?: string[]; created_by: string; created_at?: string }
+        Update: Partial<Database['public']['Tables']['roulette_custom_picks']['Insert']>
+        Relationships: []
+      }
       keep_alive: {
         Row: { id: number; pinged_at: string }
         Insert: { id?: never; pinged_at?: string }
@@ -227,6 +332,9 @@ export interface Database {
       milestone_kind: MilestoneKind
       milestone_category: MilestoneCategory
       place_status: PlaceStatus
+      game_session_status: GameSessionStatus
+      watch_swipe_decision: WatchSwipeDecision
+      roulette_status: RouletteStatus
     }
     CompositeTypes: Record<string, never>
   }
