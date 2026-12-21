@@ -93,6 +93,6 @@ npm run dev
    - `VAPID_SUBJECT` — e.g. `mailto:you@example.com` (server-only)
    - `SUPABASE_SERVICE_ROLE_KEY` — your Supabase service-role key (server-only, used by `/api/push-notify` and `/api/push-reminders`)
    - `CRON_SECRET` — optional random string to protect `/api/push-reminders` (Vercel Cron automatically sends `Authorization: Bearer $CRON_SECRET`)
-3. Deploy. `vercel.json` routes `/api/*` to serverless functions, sends SPA routes to Vite, and runs `/api/push-reminders` daily at 08:00 UTC for anniversaries, reunion day, milestones, and unlocked time capsules.
+3. Deploy. `vercel.json` routes `/api/*` to serverless functions, excludes `/_vercel/*` for Vercel Web Analytics, sends SPA routes to Vite, and runs `/api/push-reminders` daily at 08:00 UTC for anniversaries, reunion day, milestones, and unlocked time capsules. In your Vercel project dashboard, open the **Analytics** tab and click **Enable** so Vercel serves `/_vercel/insights/script.js`.
 4. On iPhone/iPad (iOS 16.4+), open the deployed URL in Safari, tap **Share → Add to Home Screen**, open **Us** from your Home Screen, and tap **Enable push notifications** in **Home** or **Us → Settings**.
 5. In the GitHub repository, add Actions secrets `SUPABASE_URL` and `SUPABASE_KEY`. Use the project URL and its **service-role** API key for this server-side workflow only. The scheduled workflow inserts a timestamp into `keep_alive` every three days; it never exposes this key to the browser.

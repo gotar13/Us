@@ -56,10 +56,10 @@ clientsClaim()
 cleanupOutdatedCaches()
 precacheAndRoute((self as unknown as SWGlobalScope).__WB_MANIFEST)
 
-// SPA offline fallback (never intercept /api/*)
+// SPA offline fallback (never intercept /api/* or /_vercel/*)
 registerRoute(
   new NavigationRoute(createHandlerBoundToURL('/index.html'), {
-    denylist: [/^\/api\//],
+    denylist: [/^\/api\//, /^\/_vercel\//],
   }),
 )
 
