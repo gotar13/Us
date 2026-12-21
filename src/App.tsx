@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { Navigate, Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { AppShell } from './components/layout/AppShell'
 import { AuthGuard, GuestGuard } from './components/layout/AuthGuard'
 import { useCouple } from './hooks/useCouple'
@@ -15,6 +15,7 @@ import { PartnerLobby } from './features/pairing/PartnerLobby'
 import { GamesPage } from './features/games/GamesPage'
 import { MemoriesPage } from './features/memories/MemoriesPage'
 import { RelationshipPage } from './features/relationship/RelationshipPage'
+import { ProfileSettingsPage } from './features/settings/ProfileSettingsPage'
 
 const GameLobby = lazy(() =>
   import('./features/games/little-games/GameLobby').then((m) => ({ default: m.GameLobby })),
@@ -47,7 +48,15 @@ function GamesRouteLoader() {
 function PairedGuard() {
   const { profile } = useAuth()
   const couple = useCouple()
-  if (couple.isLoading || !profile?.couple_id) return <div className="grid min-h-dvh place-items-center text-sm text-muted">Finding your person…</div>
+  const location = useLocation()
+  const isProfileRoute =
+    location.pathname === '/app/us' || location.pathname.startsWith('/app/us/')
+
+  if (isProfileRoute && (!profile?.couple_id || (!couple.isLoading && !couple.data?.partner))) {
+    return <AppShell />
+  }
+  if (!profile?.couple_id) return <Navigate replace to="/pair" />
+  if (couple.isLoading) return <div className="grid min-h-dvh place-items-center text-sm text-muted">Finding your person…</div>
   if (couple.error) return <div className="grid min-h-dvh place-items-center p-6 text-sm text-red-800">{couple.error.message}</div>
   if (!couple.data?.partner) return <Navigate replace to="/pair" />
   return <AppShell />
@@ -70,7 +79,7 @@ export function App() {
       <Route path="/reset-password" element={<ResetPasswordPage />} />
       <Route path="/setup" element={<AuthGuard allowIncompleteProfile><ProfileSetupPage /></AuthGuard>} />
       <Route path="/pair" element={<AuthGuard><PairingGuard /></AuthGuard>} />
-      <Route path="/app" element={<AuthGuard requireCouple><PairedGuard /></AuthGuard>}>
+      <Route path="/app" element={<AuthGuard><PairedGuard /></AuthGuard>}>
         <Route index element={<Navigate replace to="home" />} />
         <Route path="home" element={<DailyPage />} />
         <Route path="games" element={<GamesPage />} />
@@ -116,6 +125,7 @@ export function App() {
         />
         <Route path="memories" element={<MemoriesPage />} />
         <Route path="us" element={<RelationshipPage />} />
+        <Route path="us/settings" element={<ProfileSettingsPage />} />
       </Route>
       <Route path="*" element={<Navigate replace to="/" />} />
     </Routes>

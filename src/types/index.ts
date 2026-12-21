@@ -100,3 +100,86 @@ export interface RouletteActivity {
   remoteFriendly: boolean
   isCustom?: boolean
 }
+
+// --- Individual & Couple Profile Status Domain Types ---
+
+export type IndividualMoodId =
+  | 'happy'
+  | 'cozy'
+  | 'affectionate'
+  | 'playful'
+  | 'peaceful'
+  | 'missing_you'
+  | 'tired'
+  | 'stressed'
+  | 'anxious'
+  | 'overwhelmed'
+
+export type SocialBatteryLabelId =
+  | 'recharging'
+  | 'low'
+  | 'chill'
+  | 'charged'
+  | 'ready_to_hang'
+
+export type CurrentActivityId =
+  | 'free'
+  | 'working'
+  | 'studying'
+  | 'eating'
+  | 'commuting'
+  | 'gym'
+  | 'chores'
+  | 'gaming'
+  | 'out_with_friends'
+  | 'sleeping'
+
+export type NeedRightNowId =
+  | 'hugs'
+  | 'quiet_company'
+  | 'call_me'
+  | 'vent'
+  | 'distraction'
+  | 'encouragement'
+  | 'space'
+
+export type CoupleMoodId =
+  | 'in_sync'
+  | 'cozy_night'
+  | 'missing_each_other'
+  | 'date_mode'
+  | 'chaotic_fun'
+  | 'supporting_each_other'
+  | 'recharging'
+
+export interface ProfileStatusPatch {
+  individual_mood?: string | null
+  individual_mood_note?: string | null
+  social_battery?: number | null
+  social_battery_label?: string | null
+  current_activity?: string | null
+  need_right_now?: string | null
+}
+
+export interface ProfileDetailsPatch {
+  display_name?: string
+  username?: string
+  avatar_url?: string | null
+  bio?: string | null
+  love_language?: string | null
+  birthday?: string | null
+  city?: string | null
+  timezone?: string
+  quiet_hours_start?: string | null
+  quiet_hours_end?: string | null
+}
+
+export interface CoupleMoodPatch {
+  couple_mood: string | null
+  couple_mood_note?: string | null
+}
+
+export interface CoupleDetailsPatch {
+  couple_name?: string | null
+  anniversary_date?: string | null
+}

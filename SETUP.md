@@ -13,9 +13,10 @@
    - [`supabase/migrations/007_encrypted_media.sql`](./supabase/migrations/007_encrypted_media.sql)
    - [`supabase/migrations/008_games_suite.sql`](./supabase/migrations/008_games_suite.sql)
    - [`supabase/migrations/009_fix_username_search.sql`](./supabase/migrations/009_fix_username_search.sql)
+   - [`supabase/migrations/010_couple_profiles_moods.sql`](./supabase/migrations/010_couple_profiles_moods.sql)
 
-   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories, `005_calendar_sync.sql` for live calendar sync, `006_push_notifications.sql` for Web Push notifications, `007_encrypted_media.sql` for AES-256-GCM encrypted Polaroid images, `008_games_suite.sql` for the Play Together games suite, and `009_fix_username_search.sql` for username search).
-3. In **Database → Publications**, confirm `pings`, `partner_requests`, `couples`, `milestones`, `polaroids`, `memory_places`, `inside_jokes`, `time_capsules`, `game_sessions`, `know_me_rounds`, `watch_party_swipes`, `watch_party_matches`, `roulette_history`, and `roulette_custom_picks` are enabled under `supabase_realtime`.
+   If earlier migrations are already installed, run only the new ones (e.g., `004_memories.sql` for memories, `005_calendar_sync.sql` for live calendar sync, `006_push_notifications.sql` for Web Push notifications, `007_encrypted_media.sql` for AES-256-GCM encrypted Polaroid images, `008_games_suite.sql` for the Play Together games suite, `009_fix_username_search.sql` for username search, and `010_couple_profiles_moods.sql` for individual & couple profiles, live moods, and social battery).
+3. In **Database → Publications**, confirm `profiles`, `pings`, `partner_requests`, `couples`, `milestones`, `polaroids`, `memory_places`, `inside_jokes`, `time_capsules`, `game_sessions`, `know_me_rounds`, `watch_party_swipes`, `watch_party_matches`, `roulette_history`, and `roulette_custom_picks` are enabled under `supabase_realtime`.
 4. In **Authentication → URL Configuration**, set the Site URL to your Vercel domain. Add these Redirect URLs:
    - `https://your-domain.example/setup`
    - `https://your-domain.example/reset-password`

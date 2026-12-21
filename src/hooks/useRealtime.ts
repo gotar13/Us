@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { getSupabaseClient, isSupabaseConfigured } from '../lib/supabase'
 
 type RealtimeTable =
+  | 'profiles'
   | 'pings'
   | 'partner_requests'
   | 'couples'

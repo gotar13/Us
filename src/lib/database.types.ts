@@ -15,24 +15,38 @@ export type Profile = {
   username: string | null
   display_name: string
   avatar_url: string | null
+  bio: string | null
+  individual_mood: string | null
+  individual_mood_note: string | null
+  social_battery: number | null
+  social_battery_label: string | null
+  current_activity: string | null
+  need_right_now: string | null
+  love_language: string | null
+  birthday: string | null
   timezone: string
   city: string | null
   mood_status: string | null
-  social_battery: number | null
   support_mode: SupportMode
   cool_down_until: string | null
   quiet_hours_start: string | null
   quiet_hours_end: string | null
   couple_id: string | null
+  status_updated_at: string | null
   updated_at: string
 }
 
 export type Couple = {
   id: string
   invite_code: string
+  couple_name: string | null
   anniversary_date: string | null
   next_reunion_at: string | null
   theme_preset: string
+  couple_mood: string | null
+  couple_mood_note: string | null
+  couple_mood_updated_by: string | null
+  couple_mood_updated_at: string | null
   calendar_token?: string | null
   media_encryption_key?: string | null
   created_at: string
@@ -209,13 +223,51 @@ export interface Database {
     Tables: {
       couples: {
         Row: Couple
-        Insert: { id?: string; invite_code: string; anniversary_date?: string | null; next_reunion_at?: string | null; theme_preset?: string; calendar_token?: string; media_encryption_key?: string; created_at?: string }
+        Insert: {
+          id?: string
+          invite_code: string
+          couple_name?: string | null
+          anniversary_date?: string | null
+          next_reunion_at?: string | null
+          theme_preset?: string
+          couple_mood?: string | null
+          couple_mood_note?: string | null
+          couple_mood_updated_by?: string | null
+          couple_mood_updated_at?: string | null
+          calendar_token?: string
+          media_encryption_key?: string
+          created_at?: string
+        }
         Update: Partial<Database['public']['Tables']['couples']['Insert']>
         Relationships: []
       }
       profiles: {
         Row: Profile
-        Insert: { id: string; username?: string | null; display_name?: string; avatar_url?: string | null; timezone?: string; city?: string | null; mood_status?: string | null; social_battery?: number | null; support_mode?: SupportMode; cool_down_until?: string | null; quiet_hours_start?: string | null; quiet_hours_end?: string | null; couple_id?: string | null; updated_at?: string }
+        Insert: {
+          id: string
+          username?: string | null
+          display_name?: string
+          avatar_url?: string | null
+          bio?: string | null
+          individual_mood?: string | null
+          individual_mood_note?: string | null
+          social_battery?: number | null
+          social_battery_label?: string | null
+          current_activity?: string | null
+          need_right_now?: string | null
+          love_language?: string | null
+          birthday?: string | null
+          timezone?: string
+          city?: string | null
+          mood_status?: string | null
+          support_mode?: SupportMode
+          cool_down_until?: string | null
+          quiet_hours_start?: string | null
+          quiet_hours_end?: string | null
+          couple_id?: string | null
+          status_updated_at?: string | null
+          updated_at?: string
+        }
         Update: Partial<Database['public']['Tables']['profiles']['Insert']>
         Relationships: []
       }
