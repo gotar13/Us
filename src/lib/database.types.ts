@@ -322,6 +322,7 @@ export interface Database {
       open_time_capsule: { Args: { capsule_id: string }; Returns: TimeCapsule }
       regenerate_calendar_token: { Args: {}; Returns: string }
       search_profiles: { Args: { search_term: string }; Returns: Array<Pick<Profile, 'id' | 'username' | 'display_name' | 'avatar_url'>> }
+      search_users_by_username: { Args: { search_term: string }; Returns: Array<Pick<Profile, 'id' | 'username' | 'display_name' | 'avatar_url'>> }
       send_partner_request: { Args: { receiver_id: string }; Returns: string }
       unpair_couple: { Args: {}; Returns: undefined }
     }

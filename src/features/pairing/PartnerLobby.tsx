@@ -29,12 +29,8 @@ export function PartnerLobby() {
           </Card>
         )}
         <InviteCodeCard />
-        {!profile?.couple_id && (
-          <>
-            <UsernameSearch />
-            <PendingRequests />
-          </>
-        )}
+        <UsernameSearch />
+        <PendingRequests />
       </div>
     </main>
   )
